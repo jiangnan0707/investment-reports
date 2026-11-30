@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-11-30T10:08:05+08:00"><title>长鑫科技 2026-11-30 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+.mobile-contents { display:none }
+figure.chart { margin-inline:0 }
+figure.chart svg { display:block;width:100%;height:auto }
+.source-note { margin-top:12px;font-size:.85rem;color:var(--text-secondary);overflow-wrap:anywhere }
+.market-mobile-summary { border-left:3px solid var(--accent);padding:10px 14px;background:var(--accent-subtle) }
+@media(max-width:768px) {
+ .sidebar {display:none}
+ .mobile-contents {display:block;background:white;border:1px solid var(--border);padding:12px;margin-bottom:12px}
+ .mobile-contents a {display:block;padding:6px}
+ .stacked-bar span {font-size:11px}
+}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/688825/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E9%95%BF%E9%91%AB%E7%A7%91%E6%8A%80%EF%BC%88688825%EF%BC%89%20%7C%202026-11-30&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E9%95%BF%E9%91%AB%E7%A7%91%E6%8A%80%EF%BC%88688825%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-11-30%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">688825 <span>·</span> 2026-11-30 <span>·</span> PC 完整版</div><h1>长鑫科技</h1><p>DRAM 涨幅可能收窄，归母利润如何穿越周期</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、DRAM 的量、价与单位成本</a></li><li><a href="#financials">四、财务与核心跟踪指标</a></li><li><a href="#market-expectations">五、市场预期发生了什么变化</a></li><li><a href="#events">六、长协、量产与回购</a></li><li><a href="#policy">七、政策风险</a></li><li><a href="#valuation">八、估值 | 现价隐含多少常态现金流</a></li><li><a href="#debate">九、多空核心分歧</a></li><li><a href="#analysts">十、券商分析师全景</a></li><li><a href="#community">十一、个人投资者讨论</a></li><li><a href="#conclusion">十二、综合判断与验证日历</a></li><li><a href="#method">十三、数据说明</a></li></ul></aside><main class="main-content report-body">
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p>研究日期为 2026 年 11 月 30 日，北京时间。估值以 11 月 27 日完整收盘为基准。11 月 30 日 10:02 腾讯盘中快照为 38.03 元，涨 2.98%。财务截至 9 月 30 日，三季报未经审计。</p>
+<p><span class="src-badge src-s">一手</span> 交易所、发行人及监管文本。<span class="src-badge src-3">三方</span> 腾讯行情、TrendForce 行业调查。<span class="src-badge src-2">二手</span> 具名研报转载与会议报道。<span class="src-badge src-e">推算</span> 根据披露复算的比率和估值情景。</p>
+<p class="source-note"><a href="https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260724_10826610.shtml">上交所上市公告</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF">巨潮三季报原件</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20260829.pdf">2026 年半年报</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="../../../sources/688825/Filings/688825_%E5%9B%9E%E8%B4%AD%E4%BA%8B%E9%A1%B9%E5%89%8D%E5%8D%81%E5%90%8D%E8%82%A1%E4%B8%9C%E6%8C%81%E8%82%A1%E5%85%AC%E5%91%8A_2026-11-25.pdf">11 月 25 日持股公告</a> · <a href="../../../sources/688825/Filings/688825_%E8%B6%85%E9%A2%9D%E9%85%8D%E5%94%AE%E9%80%89%E6%8B%A9%E6%9D%83%E5%AE%9E%E6%96%BD%E7%BB%93%E6%9E%9C_2026-08-29.pdf">超额配售实施结果</a></p>
+</section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2><div class="summary-grid"><div class="summary-item"><div class="label">11/27 收盘</div><div class="value">36.93 元</div></div><div class="summary-item"><div class="label">总市值</div><div class="value">2.507 万亿元</div></div><div class="summary-item"><div class="label">滚动市盈率</div><div class="value">18.01 倍</div></div><div class="summary-item"><div class="label">Q3 综合毛利率</div><div class="value">89.53%</div></div><div class="summary-item"><div class="label">Q3 归母净利</div><div class="value">544.35 亿元</div></div><div class="summary-item"><div class="label">Q3 净利润归母占比</div><div class="value">61.17%</div></div></div>
+<p>长鑫科技集团股份有限公司的人民币普通股于 2026 年 7 月 27 日在上交所科创板上市。超额配售全额行使后总股本为 678.841 亿股。公司是 DRAM 设计、制造与销售一体化企业，估值敞口来自其自身业务及子公司权益。</p>
+<p>11 月 27 日收涨 12.97%，较 11 月 20 日收盘高 5.03%。一周内股价先下探至 32.69 元收盘再回升。期间最新公司公告披露股东名单，财务分母仍沿用三季报，单日行情的驱动无法从已核证据归因。</p>
+<figure class="chart"><figcaption class="chart-title">近六个交易日未复权收盘价 <small>人民币元，按自然日定位</small></figcaption><svg aria-label="11月20日35.16元，11月26日32.69元，11月27日36.93元" role="img" viewbox="0 0 620 180"><path d="M45 142H570" stroke="var(--border)"></path><text fill="currentColor" font-size="13" x="10" y="146">32</text><path d="M45 96H570" stroke="var(--border)"></path><text fill="currentColor" font-size="13" x="10" y="100">34</text><path d="M45 50H570" stroke="var(--border)"></path><text fill="currentColor" font-size="13" x="10" y="54">36</text><path d="M45 4H570" stroke="var(--border)"></path><text fill="currentColor" font-size="13" x="10" y="8">38</text><polyline fill="none" points="45.0,69.32 270.0,52.30 345.0,44.02 420.0,105.20 495.0,126.13 570.0,28.61" stroke="var(--accent)" stroke-width="3"></polyline><circle cx="45.0" cy="69.32" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="45.0" y="165">11/20</text><text fill="currentColor" font-size="14" text-anchor="start" x="50.0" y="59.32">35.16</text><circle cx="270.0" cy="52.30" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="270.0" y="165">11/23</text><circle cx="345.0" cy="44.02" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="345.0" y="165">11/24</text><circle cx="420.0" cy="105.20" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="420.0" y="165">11/25</text><circle cx="495.0" cy="126.13" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="495.0" y="165">11/26</text><text fill="currentColor" font-size="14" text-anchor="middle" x="495.0" y="116.13">32.69</text><circle cx="570.0" cy="28.61" fill="var(--accent)" r="4"></circle><text fill="currentColor" font-size="13" text-anchor="middle" x="570.0" y="165">11/27</text><text fill="currentColor" font-size="14" text-anchor="middle" x="570.0" y="18.61">36.93</text></svg><p class="source-note"><a href="https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688825,day,2026-11-19,2026-11-28,30,">腾讯未复权日 K</a></p></figure><p class="source-note"><a href="https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260724_10826610.shtml">上交所上市公告</a> · <a href="../../../sources/688825/Filings/688825_%E8%B6%85%E9%A2%9D%E9%85%8D%E5%94%AE%E9%80%89%E6%8B%A9%E6%9D%83%E5%AE%9E%E6%96%BD%E7%BB%93%E6%9E%9C_2026-08-29.pdf">超额配售实施结果</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a></p>
+</section>
+<section class="card" id="business"><h2>三、DRAM 的量、价与单位成本</h2>
+<h3>3.1 产品结构和客户验证</h3>
+<p><strong>DDR 系列</strong>覆盖服务器与 PC。<strong>LPDDR 系列</strong>面向移动和其他低功耗设备。上半年两类收入分别约为 694.72 亿、781.91 亿元，占营业收入约 46.2%、52.0%。10 月 30 日公司称 DDR 系列占比继续上升，服务器 DDR5 的销量和价格表现优于部分消费产品。DDR5 的商业化证据来自当前供货，HBM 的商业贡献仍待订单与交付披露。</p>
+<div class="chart"><div class="chart-title">上半年收入结构</div><div aria-label="DDR 46.2%，LPDDR 52.0%，余项约1.8%" class="stacked-bar"><span style="width:46.2%;background:var(--accent)">DDR 46.2%</span><span style="width:52%;background:#3c6f84">LPDDR 52.0%</span><span style="width:1.8%;background:#a3aca8"></span></div></div>
+<h3>3.2 工艺进展如何变成现金</h3>
+<p>第五代平台已量产，公告所称单片裸片数量提升至少 50% 是物理产出指标。每片良品数量还受良率、设备产能和测试损耗影响。第六代平台已通过工程样片验证，后续依次看客户认证、批量交付和单位成本。头部客户验证与规模制造形成进入门槛，采购仍会受价格、交付和第二供应来源约束。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20260829.pdf">2026 年半年报</a> · <a href="../../../sources/688825/Filings/688825_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6_20260517.pdf">招股说明书</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="../../../sources/688825/Filings/688825_%E7%AC%AC%E4%BA%94%E4%BB%A3%E5%B7%A5%E8%89%BA%E6%8A%80%E6%9C%AF%E5%B9%B3%E5%8F%B0%E9%87%8F%E4%BA%A7%E8%87%AA%E6%84%BF%E6%80%A7%E6%8A%AB%E9%9C%B2_20260921.pdf">第五代工艺量产公告</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a></p>
+</section>
+<section class="card" id="financials"><h2>四、财务与核心跟踪指标</h2>
+<h3>4.1 每百元合并净利润有多少归属母公司股东</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">2026 年单季</th><th scope="col">营收（亿元）</th><th scope="col">合并净利（亿元）</th><th scope="col">归母净利（亿元）</th><th scope="col">归母占比</th></tr></thead><tbody><tr><td>Q2</td><td>995.10</td><td>745.38</td><td>528.43</td><td>70.9%</td></tr><tr><td>Q3</td><td>1,187.14</td><td>889.83</td><td>544.35</td><td>61.2%</td></tr></tbody></table></div>
+<p>Q3 综合毛利率环比上升 1.94 个百分点，合并净利环比增长 19.38%，归母净利仅增长 3.01%。新增合并利润约 144.45 亿元，其中新增归母约 15.92 亿元。若高利润集中到上市公司持股较低的经营主体，盈利对股东的传导会变弱。逐厂利润桥仍待披露。</p>
+<h3>4.2 回款、扩产与资产负债表</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">项目</th><th scope="col">本期</th><th scope="col">对照</th><th scope="col">解释</th></tr></thead><tbody><tr><td>营业收入，前三季</td><td>2,690.24 亿</td><td>320.84 亿，上年同期</td><td>同比 +738.51%</td></tr><tr><td>经营活动现金净流入，前三季</td><td>2,547.51 亿</td><td>129.68 亿，上年同期</td><td>约为同期合并净利润的 1.30 倍</td></tr><tr><td>购建长期资产付现，前三季</td><td>369.98 亿</td><td>361.91 亿，上年同期</td><td>与经营现金流相减约为 2,177.53 亿元，属于合并口径</td></tr><tr><td>应收账款，期末</td><td>93.10 亿</td><td>15.24 亿，年初</td><td>增长约 511%，按季度营收观察回款和账龄</td></tr><tr><td>存货，期末</td><td>392.27 亿</td><td>285.68 亿，年初</td><td>增长约 37%，继续核对周转与跌价准备</td></tr><tr><td>归母净资产，期末</td><td>2,568.76 亿</td><td>567.54 亿，年初</td><td>增量含盈利及发行融资</td></tr></tbody></table></div>
+<p>前三季合并回款强于同期合并利润。规模扩张和跨期比较使应收及存货余额的增幅难以单独定性。若合约价趋平，关注库存周转、应收回款和固定资产投入能否同步改善。研发及后道测试的超募资金安排合计 180 亿元，计划金额和实际付现分期核验。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20260829.pdf">2026 年半年报</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF">7 月 22 日正式招股书及一季度数据</a> · <a href="../../../sources/688825/Filings/688825_%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E8%B6%85%E5%8B%9F%E8%B5%84%E9%87%91%E6%8A%95%E8%B5%84%E5%BB%BA%E8%AE%BE%E6%96%B0%E9%A1%B9%E7%9B%AE%E5%85%AC%E5%91%8A_20260929.pdf">超募资金投资公告</a></p>
+</section>
+<section class="card" id="market-expectations"><h2>五、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">相较 11 月 21 日，TrendForce 在 11 月 25 日和 27 日仍预计 2027 年 DRAM 供应偏紧，同时将传统 DRAM 合约价路径细化为涨幅逐步收窄、下半年可能趋平。北美云厂商吸收了部分中国云厂商释放的供应，支持服务器端需求。下一步用 TrendForce 服务器 DDR5 合约价及长鑫四季报毛利率、归母净利润占比验证。当前缺少两期可配对的个股卖方、散户原帖及公司新增长协条款，行业变化还需传导到公司实际售价和交付才能确认。</p>
+<h3>5.1 最近七天，新信息集中在价格路径</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">来源与日期</th><th scope="col">上期假设</th><th scope="col">新增证据与影响</th><th scope="col">反证及跟踪指标</th></tr></thead><tbody><tr><td>TrendForce，11/25 与 11/27</td><td>Q4 毛利率可能相对稳定，短缺仍托住售价</td><td>下调 2027 年全球 DRAM 行业收入预测至 1.15 万亿美元，仍预计同比 +69%。基准情形下 2027 年合约价涨幅逐季收窄，下半年或趋平，2028 年或下降。对长鑫，压缩单价继续扩张的假设，交付和成本变得更重要。</td><td>北美云厂商已吸收不少转移供给，2027 年供应仍偏紧。用服务器 DDR5 合约价、订单配额及国内客户交货验证。</td></tr><tr><td>TrendForce 现货调查，11/25</td><td>服务器产品强于消费端</td><td>同规格主流 DDR4 现货报价由 11/18 的 44.03 美元降至 11/24 的 43.32 美元，周降 1.61%。消费链补货意愿偏弱。</td><td>DDR4 现货与服务器 DDR5 合约属于不同市场。对照两者，同看长鑫 DDR 系列出货和营收结构。</td></tr><tr><td>长鑫公告，11/25</td><td>调整回购待 12/09 股东会</td><td>公告披露 11/19 股东名册快照，推进程序性披露。金额与经营判断沿用原基线。</td><td>股东会表决及首次实施公告才验证授权与成交。跟踪实际股数、成交金额和注销。</td></tr></tbody></table></div>
+<p class="source-note"><a href="https://www.trendforce.com/presscenter/news/20261125-13321.html">TrendForce 11 月 25 日行业展望</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 11 月 27 日情景</a> · <a href="https://www.trendforce.com/news/2026/11/25/insights-memory-spot-price-update-ddr4-ddr3-bear-the-brunt-of-weak-consumer-demand-mainstream-ddr4-down-1-61/">TrendForce 11 月 25 日现货更新</a> · <a href="../../../sources/688825/Filings/688825_%E5%9B%9E%E8%B4%AD%E4%BA%8B%E9%A1%B9%E5%89%8D%E5%8D%81%E5%90%8D%E8%82%A1%E4%B8%9C%E6%8C%81%E8%82%A1%E5%85%AC%E5%91%8A_2026-11-25.pdf">11 月 25 日持股公告</a></p>
+<h3>5.2 前三十天对照及现有覆盖</h3>
+<p>10 月 30 日管理层表示四季度毛利率预计相对稳定，9 月 30 日 TrendForce 预计传统 DRAM 的 2026Q4 合约价环比上涨 10%–15%。SK 海力士 10 月 28 日表示其 2027–2028 年产能逾半已由长协锁定，为供应偏紧提供产业旁证。该比例属于 SK 海力士。长鑫的签约规模、价格重议窗口与最低采购量仍待核实。</p>
+<p>11 月 25 日和 27 日观点来自同一家机构，按一条研究线处理。卖方摘录在此前 30 天内发布，属于本期新纳入的历史材料。近七天缺少可复核的新增长鑫同机构修订和连续的中文个人投资者原帖。11 月 17 日说明会公告可核，完整官方问答尚未取得。用后续长协公告、Q4 毛利率和净利润归母占比验证行业信号是否落到公司。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649704.PDF">11 月 17 日说明会通知</a> · <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce 9 月 30 日 Q4 合约价预测</a> · <a href="https://news.skhynix.com/en/q3-2026-business-results/">SK 海力士三季报新闻稿</a> · <a href="https://www.cninfo.com.cn/new/fulltextSearch?keyWord=688825">巨潮公告查询</a></p>
+</section>
+<section class="card" id="events"><h2>六、长协、量产与回购</h2>
+<div class="timeline">
+<div class="tl-item"><div class="tl-date">9 月 21 日</div><div class="tl-text">披露第五代工艺量产。观察批量良率及产品成本。</div></div>
+<div class="tl-item"><div class="tl-date">10 月 30 日</div><div class="tl-text">电话或网络交流。管理层讨论 DDR5 放量和四季度毛利率，三季报披露第六代样片验证。</div></div>
+<div class="tl-item"><div class="tl-date">11 月 17 日</div><div class="tl-text">另场公开说明会。现场报道提供长协沟通线索，签约、采购量及生效日期需公司进一步披露。</div></div>
+<div class="tl-item"><div class="tl-date">11 月 20 日、25 日</div><div class="tl-text">披露回购调整及相关股东名册。25 日文件以 19 日为基准。</div></div>
+<div class="tl-item"><div class="tl-date">12 月 9 日</div><div class="tl-text">拟召开股东会审议回购方案。通过后仍需看执行和注销。</div></div>
+</div>
+<p>拟回购 25–50 亿元，约为 11 月 27 日市值的 0.10%–0.20%。其中 5–10 亿元用于激励或员工持股，5–10 亿元直接注销减资，15–30 亿元用于维护股东权益、回购后拟注销。63.78 元/股为方案授权上限。股东名册中第一名持 19.21%，股东身份与购销合同需分别核验。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_%E7%AC%AC%E4%BA%94%E4%BB%A3%E5%B7%A5%E8%89%BA%E6%8A%80%E6%9C%AF%E5%B9%B3%E5%8F%B0%E9%87%8F%E4%BA%A7%E8%87%AA%E6%84%BF%E6%80%A7%E6%8A%AB%E9%9C%B2_20260921.pdf">第五代工艺量产公告</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649704.PDF">11 月 17 日说明会通知</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34492505">11 月 17 日说明会报道</a> · <a href="../../../sources/688825/Filings/688825_%E5%85%B3%E4%BA%8E%E8%B0%83%E6%95%B4%E4%BB%A5%E9%9B%86%E4%B8%AD%E7%AB%9E%E4%BB%B7%E4%BA%A4%E6%98%93%E6%96%B9%E5%BC%8F%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E6%96%B9%E6%A1%88%E7%9A%84%E5%85%AC%E5%91%8A_2026-11-20.pdf">回购方案调整公告</a> · <a href="../../../sources/688825/Filings/688825_%E5%9B%9E%E8%B4%AD%E4%BA%8B%E9%A1%B9%E5%89%8D%E5%8D%81%E5%90%8D%E8%82%A1%E4%B8%9C%E6%8C%81%E8%82%A1%E5%85%AC%E5%91%8A_2026-11-25.pdf">11 月 25 日持股公告</a> · <a href="../../../sources/688825/Filings/688825_%E5%85%B3%E4%BA%8E%E5%8F%AC%E5%BC%802026%E5%B9%B4%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%B4%E6%97%B6%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%9A%84%E9%80%9A%E7%9F%A5_2026-11-20.pdf">12 月 9 日股东会通知</a></p>
+</section>
+<section class="card" id="policy"><h2>七、政策风险</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">来源与阶段</th><th scope="col">经营传导</th><th scope="col">观察指标</th></tr></thead><tbody><tr><td>美国 EAR §744.23 与 BIS 规则。已有设备、先进节点终端用途与 HBM 相关限制。</td><td>设备、软件、服务及备件取得受货品分类、终端厂址与许可影响。若交期延长，良率爬坡及扩产现金支出可能先受影响。</td><td>设备交付、许可公告、产线验收与良率</td></tr><tr><td>中国本地供应链与产业资本</td><td>本土客户的供应多元化有利于验证和采购。产业资金可缓释建设融资压力，新增股权安排也改变经济归属。</td><td>本土量产交付、项目增资条款和净利润归母比例</td></tr><tr><td>客户的先进算力采购条件</td><td>限制可能通过云客户项目进度传到 DDR5 服务器订单。海外需求也可能吸收行业供给，支撑行业报价。</td><td>国内云客户资本开支、服务器 DRAM 订单及长协锁量</td></tr></tbody></table></div>
+<p>直接传导先看生产设备与维保，其次看客户服务器部署节奏。季度披露缺少逐台设备许可、受限零件和合同定价，财务模型保留对交付及折现率的情景检验。</p>
+<p class="source-note"><a href="https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-744/section-744.23">美国 EAR §744.23</a> · <a href="https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military">BIS 2024 年 12 月规则概要</a> · <a href="../../../sources/688825/Filings/688825_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6_20260517.pdf">招股说明书</a> · <a href="../../../sources/688825/Filings/688825_%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E8%B6%85%E5%8B%9F%E8%B5%84%E9%87%91%E6%8A%95%E8%B5%84%E5%BB%BA%E8%AE%BE%E6%96%B0%E9%A1%B9%E7%9B%AE%E5%85%AC%E5%91%8A_20260929.pdf">超募资金投资公告</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 11 月 27 日情景</a></p>
+</section>
+<section class="card" id="valuation"><h2>八、估值 | 现价隐含多少常态现金流</h2>
+<h3>8.1 滚动倍数与周期压力</h3>
+<p>基于 11 月 27 日收盘，市值约 25,070 亿元，按滚动归母净利 1,391.95 亿元计算为 18.01 倍，按三季末归母权益为 9.76 倍。若用 20 倍市盈率检验，全年归母净利需 1,253.48 亿元。600、1,000、1,600 亿元三档假设分别对应约 41.78、25.07、15.67 倍。</p>
+
+<h3>8.2 从企业价值反推稳态收入</h3>
+<p>以市值约 25,070 亿元、净调整约 -444 亿元估算企业价值约 24,626 亿元。人民币模型设折现率 10%、永续增长 2.5%，均为研究假设。前四个年末企业自由现金流设为 1,000、1,100、1,200、1,300 亿元，假设重投资阶段现金逐年增长。第五年需约 <strong>2,308 亿元</strong>企业自由现金流。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">稳态企业自由现金流率假设</th><th scope="col">对应第五年收入</th><th scope="col">相对滚动收入</th></tr></thead><tbody><tr><td>25%</td><td>9,232 亿元</td><td>3.09 倍</td></tr><tr><td>35%</td><td>6,594 亿元</td><td>2.21 倍</td></tr><tr><td>45%</td><td>5,129 亿元</td><td>1.72 倍</td></tr></tbody></table></div>
+<p>滚动确认收入约 2,987 亿元，Q3 单季年化约 4,749 亿元。若取 35% 现金流率，所需收入约为 Q3 年化的 1.39 倍。折现率取 8% 或 12%、其余输入相同，第五年现金流门槛约为 1,560 亿或 3,165 亿元。折现率区间用于检验资本密集和周期波动，缺少逐厂投资计划和可动用现金数据，结果用于比较经营门槛。</p>
+<p class="source-note"><a href="https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688825,day,2026-11-19,2026-11-28,30,">腾讯未复权日 K</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="../../../sources/688825/Filings/688825_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6_20260517.pdf">招股说明书</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20260829.pdf">2026 年半年报</a> · <a href="https://news.skhynix.com/en/q3-2026-business-results/">SK 海力士三季报新闻稿</a> · <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx">美光 FY2026 业绩</a> · 估值底稿</p>
+</section>
+<section class="card" id="debate"><h2>九、多空核心分歧</h2>
+<div class="two-col">
+<div class="box-green"><h4><span class="tag tag-bull">多方证据</span></h4><ul><li>费雪视角下，服务器 DDR5 出货爬坡和五代平台量产为客户验证与成本改善提供了可检查的起点。</li><li>北美云厂商吸收了部分供给，SK 海力士长协锁量印证供给缺口可能持续。</li><li>若长期采购协议带最低采购量并允许价格随行就市，产能利用率与回款可见度有望提高。</li></ul></div>
+<div class="box-red"><h4><span class="tag tag-bear">空方证据</span></h4><ul><li>马克斯视角下，Q3 毛利率与相对低的滚动倍数都受同一轮涨价影响，回落时分母会同步变化。</li><li>国内部分云厂商需求转弱。传统 DRAM 涨幅收窄叠加新增位元产出，量增需更大才能抵消价格压力。</li><li>巴菲特视角下，工艺和规模创造的现金还需覆盖再投资并按权益分配。归母占比 Q3 环比下降。</li></ul></div>
+</div>
+<p>争议在于服务器交付与良率改善能否抵消合约价减速，以及抵消后的利润有多少归属上市股东。用 DDR5 合约价、归母占比及购建付现后的现金结果裁决。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="../../../sources/688825/Filings/688825_%E7%AC%AC%E4%BA%94%E4%BB%A3%E5%B7%A5%E8%89%BA%E6%8A%80%E6%9C%AF%E5%B9%B3%E5%8F%B0%E9%87%8F%E4%BA%A7%E8%87%AA%E6%84%BF%E6%80%A7%E6%8A%AB%E9%9C%B2_20260921.pdf">第五代工艺量产公告</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 11 月 27 日情景</a> · <a href="https://news.skhynix.com/en/q3-2026-business-results/">SK 海力士三季报新闻稿</a></p>
+</section>
+<section class="card" id="analysts"><h2>十、券商分析师全景</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">机构及日期</th><th scope="col">观点与估值输入</th><th scope="col">分歧</th></tr></thead><tbody><tr><td>华泰证券，11/04</td><td>转载摘录显示维持买入评级，机构目标价 59 元，前值 75.4 元。</td><td>2027 年估值倍数从 14.5 倍降至 11 倍。盈利与估值倍数是两个变量。</td></tr><tr><td>华安证券，11/13</td><td>2027 年归母净利预测 2,164.47 亿元，旧预测 1,336.47 亿元。</td><td>预测同一财年时重点看产能、价格与权益归属。其摘录误写 Q3 合并净利，本文采用财报原数。</td></tr><tr><td>招商证券，11/13</td><td>初次覆盖评级为增持。2027 年归母净利预测 2,680.61 亿元。</td><td>比华安高约 24%，两者的 2027 年营收预测分别为 6,081.85 亿、4,127.98 亿元。</td></tr></tbody></table></div>
+<p>这三项是具名卖方材料的转载摘录，日期早于上次报告截止，归为本期新增研究覆盖。样本不足以给出市场一致预期或近七天净修订方向。机构估值数字属于原发表者。</p>
+<p class="source-note"><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/847096025522/index.phtml">华泰证券报告摘录</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/847884139263/index.phtml">华安证券报告摘录</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/847885569251/index.phtml">招商证券报告摘录</a></p>
+</section>
+<section class="card" id="community"><h2>十一、个人投资者讨论</h2>
+<p>用长鑫科技、长鑫存储、DDR5、服务器 DRAM 四类词检索雪球和微博。公开索引中可回溯的个股原帖不足以做两期对照。境外行业讨论可见对“2027 年趋平、2028 年回落”的关注，但 11 月 29 日样本转引同一 TrendForce 研究，作为话题样本，不独立计入反证。可验证分歧仍是合约价是否跟随现货走弱，以及国内需求能否被新增服务器交付弥补。</p>
+<p class="source-note"><a href="https://www.reddit.com/r/HighVRAMHardwareWatch/comments/1y8br8d/trendforce_sees_dram_contract_prices_leveling_off/">11 月 29 日行业讨论原帖</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 11 月 27 日情景</a></p>
+</section>
+<section class="card" id="conclusion"><h2>十二、综合判断与验证日历</h2>
+<h3>12.1 上期判断复核</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">原判断</th><th scope="col">最新状态</th><th scope="col">下一证据</th></tr></thead><tbody><tr><td>Q4 毛利率较稳时仍需看净利润归母占比</td><td>待验证。四季财务未取得，产业展望使价增减速成为更明显的变量。</td><td>四季数据，归母占比是否较 Q3 的 61.2% 回升，经营现金是否跟上</td></tr><tr><td>长协需从沟通走到可核验履约</td><td>待验证。北美补量与同行长协提供旁证。长鑫新增签约条件未取得。</td><td>公告中的采购量、价格重议机制和起始交付日</td></tr><tr><td>回购待授权与执行</td><td>新增股东名册。未核实成交或注销。</td><td>12 月 9 日股东会表决，之后看实施和注销公告</td></tr></tbody></table></div>
+<h3>12.2 四种可检验情景</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">情景</th><th scope="col">成立条件</th><th scope="col">改变判断的证据</th></tr></thead><tbody><tr><td>偏强</td><td>服务器合约价延续上涨，长鑫签署并履行可核验长协</td><td>合约价转平且交付不及约定</td></tr><tr><td>涨幅收窄</td><td>售价放缓，DDR5 出货与良率部分弥补</td><td>公司单位成本无改善或回款明显放慢</td></tr><tr><td>供需转弱</td><td>传统 DRAM 合约价与稼动率同步下滑</td><td>北美吸收量持续增加且国内交货恢复</td></tr><tr><td>工艺驱动</td><td>高密度产品客户验证通过，单位成本与现金流率提高</td><td>样片后量产延期，新增折旧快于良品出货</td></tr></tbody></table></div>
+<p>长期竞争力取决于多代工艺的良率、客户复购与建设投入后的可分配现金。若高毛利持续而归母比例继续走低，或者扩产支出持续吞噬归属现金，原有规模复利假设需要重估。个股、行业集中度与替代标的应采用一致的现金流口径比较。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_%E5%85%B3%E4%BA%8E%E5%8F%AC%E5%BC%802026%E5%B9%B4%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%B4%E6%97%B6%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%9A%84%E9%80%9A%E7%9F%A5_2026-11-20.pdf">12 月 9 日股东会通知</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 11 月 27 日情景</a></p>
+</section>
+<section class="card" id="method"><h2>十三、数据说明</h2>
+<h3>13.1 数据口径与方法论</h3>
+<p>滚动归母净利润＝2025 全年约 18.75 亿 − 2025 年前三季约 −52.80 亿 ＋ 2026 年前三季约 1,320.40 亿。滚动收入用同法。Q2 营收、合并净利和归母净利以半年报累计减 7 月 22 日正式招股书披露的一季度数据，并与三季报环比校对。Q3 采用三季报单季数据。</p>
+<p>反推企业价值采用三季报短期借款 220.52 亿、长期借款 977.66 亿、一年内到期的非流动负债 178.52 亿、租赁负债 2.70 亿及少数股东权益账面代理 1,712.74 亿，扣除货币资金 2,851.65 亿与交易性金融资产 684.57 亿。该情景把两项流动资产全额扣减，可能高估超额现金。若只扣其中半数，按同一折现和增长设定，第五年现金流门槛增加约 194 亿元。金额为人民币。四个年末现金流按期末折现。第五年现金流＝（企业价值减显式期现值）×(1＋折现率)<sup>4</sup>×（折现率减永续增速）。</p>
+<h3>13.2 与上期报告的变化</h3>
+<p>11 月 21 日版以 11 月 20 日收盘为估值基准。延续其 Q4 归母占比、长协从谈判到履约的两个观察项。本期加入 11 月 25 日股东名册、11 月 25 日与 27 日行业展望，以及 11 月 27 日完整收盘。卖方摘录系历史补查。超额配售实施结果为补归档的历史文件。</p>
+<h3>13.3 取数更正记录</h3>
+<p>华安转载中 Q3 合并净利写作 89.83 亿元，三季报列示 889.83 亿元。盘中快照和收盘分别展示。11 月 25 日公告的上交所静态原始地址此次直取失败，本地存档采用发行人公告的公开镜像 PDF，按公告编号、证券代码与正文核对。上交所及巨潮的公告入口都已核查。</p>
+<h3>13.4 已知局限</h3>
+<p>尚缺 11 月 17 日正式逐字稿、分厂利润及少数权益估值、长协条款、实际每比特量价和可用现金。样本不足以测量个股一致预期或社区情绪变化。合约价预测和压力设定保留不确定性。</p>
+<p class="source-note"><a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_20261030.pdf">2026 年三季报</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF">巨潮三季报原件</a> · <a href="../../../sources/688825/Filings/688825_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20260829.pdf">2026 年半年报</a> · <a href="../../../sources/688825/Filings/688825_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6_20260517.pdf">招股说明书</a> · <a href="../../../sources/688825/Filings/688825_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E4%BA%A4%E6%B5%81%E4%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95_2026-10-30.pdf">10 月 30 日公司业绩交流记录</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649704.PDF">11 月 17 日说明会通知</a> · <a href="https://www.cninfo.com.cn/new/fulltextSearch?keyWord=688825">巨潮公告查询</a> · <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-25/688825_20261125_XIIW.pdf">上交所公告原始地址</a> · <a href="https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12722176&amp;stockid=688825">发行人公告镜像</a> · <a href="../../../sources/688825/Filings/688825_%E8%B6%85%E9%A2%9D%E9%85%8D%E5%94%AE%E9%80%89%E6%8B%A9%E6%9D%83%E5%AE%9E%E6%96%BD%E7%BB%93%E6%9E%9C_2026-08-29.pdf">超额配售实施结果</a></p>
+</section>
+<div class="footnote"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></div>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E9%95%BF%E9%91%AB%E7%A7%91%E6%8A%80%EF%BC%88688825%EF%BC%89%20%7C%202026-11-30&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E9%95%BF%E9%91%AB%E7%A7%91%E6%8A%80%EF%BC%88688825%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-11-30%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
