@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-01T16:29:16+08:00"><title>灰度迷你比特币信托 2026-12-01 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+.table-scroll{overflow-x:auto}.market-constituents th,.market-constituents td{white-space:normal;overflow-wrap:anywhere}.mobile-toc{display:none}@media(max-width:640px){.mobile-toc{display:block}.mobile-toc a{display:block}.sidebar{display:none}}</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/btc/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%81%B0%E5%BA%A6%E8%BF%B7%E4%BD%A0%E6%AF%94%E7%89%B9%E5%B8%81%E4%BF%A1%E6%89%98%EF%BC%88BTC%EF%BC%89%20%7C%202026-12-01&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%81%B0%E5%BA%A6%E8%BF%B7%E4%BD%A0%E6%AF%94%E7%89%B9%E5%B8%81%E4%BF%A1%E6%89%98%EF%BC%88BTC%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-01%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">BTC <span>·</span> 2026-12-01 <span>·</span> PC 完整版</div><h1>灰度迷你比特币信托</h1><p>行情：2026-11-30 美东收盘 · NYSE Arca · USD</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#overview">二、产品速览</a></li><li><a href="#structure">三、信托结构与底层供需</a></li><li><a href="#market-expectations">四、市场预期发生了什么变化</a></li><li><a href="#tracking">五、折溢价、跟踪差与费用</a></li><li><a href="#financials">六、信托财务与仓位变化</a></li><li><a href="#policy">七、政策风险与外汇</a></li><li><a href="#judgment">八、多空分歧与验证框架</a></li><li><a href="#data">九、数据说明</a></li></ul></aside><main class="main-content report-body">
+<details class="card mobile-toc"><summary>报告目录</summary><a href="#reliability">一、数据可靠性声明</a>
+<a href="#overview">二、产品速览</a>
+<a href="#structure">三、信托结构与底层供需</a>
+<a href="#market-expectations">四、市场预期发生了什么变化</a>
+<a href="#tracking">五、折溢价、跟踪差与费用</a>
+<a href="#financials">六、信托财务与仓位变化</a>
+<a href="#policy">七、政策风险与外汇</a>
+<a href="#judgment">八、多空分歧与验证框架</a>
+<a href="#data">九、数据说明</a></details>
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p>研究截止：2026-12-01 16:24:13（北京时间）；市价与官方估值截至 2026-11-30 美东常规收盘；财务季报截至 2026-09-30，11 月 5 日提交。不同截止日不得混用。</p>
+<p><span class="src-badge src-s">一手</span>SEC、灰度、基准编制方、政府及企业披露。Farside 是机构对行业申赎的汇总，可能修订；CoinShares 是具名机构观点，不是卖方对本信托的评级。自行加总与复算标注「推算」。</p>
+<p><a href="../../../sources/btc/SEC_Filings/BTC_2026-Q3_10-Q_2026-11-05.htm">三季报（本地）</a> · <a href="../../../sources/btc/SEC_Filings/BTC_8-K_2026-03-16.htm">基准切换 8-K（本地）</a> · <a href="#data">完整披露索引</a></p></section>
+<section class="card" id="overview"><h2>二、产品速览</h2>
+<p><strong>11 月 20 日到 30 日，官方每股净值仅降 0.19%，发行份额却减少 487 万股（−3.47%）。</strong>这比单看净资产下降更能说明问题：底层美元价格在两个端点间变化有限，产品规模的下降主要来自净赎回。同期末收盘仅溢价 0.04%，没有出现与赎回规模相称的日终折价。</p>
+<div class="summary-grid">
+<div class="summary-item"><div class="label">市价 · USD/股</div><div class="value">25.75</div></div>
+<div class="summary-item"><div class="label">运营净值 · USD/股</div><div class="value">25.74</div></div>
+<div class="summary-item"><div class="label">日终溢价</div><div class="value">+0.04%</div></div>
+<div class="summary-item"><div class="label">官方基准 · USD/BTC</div><div class="value">58,249.11</div></div>
+<div class="summary-item"><div class="label">运营净资产 · 亿美元</div><div class="value">34.86</div></div>
+<div class="summary-item"><div class="label">每股含币 · BTC</div><div class="value">0.00044193</div></div>
+</div><p class="sources"><a href="https://etfs.grayscale.com/btc">灰度官方产品页 · 11/30</a> · <a href="../../../reports/btc/2026-11-21/index.html">上期报告 · 11/20 估值点</a></p></section>
+<section class="card" id="structure"><h2>三、信托结构与底层供需</h2>
+<h3>3.1 持有的是币，不是持币公司的股票</h3>
+<p>Grayscale Bitcoin Mini Trust ETF（NYSE Arca：BTC）是特拉华州法定信托，在美国联邦所得税口径下按委托人信托处理；它是现货比特币交易所交易产品（ETP），未按《1940 年投资公司法》注册。它不是 GBTC、不是联接基金，也不是一个叫 BTC-USD 的现货交易对。SEC 三季报列示比特币占期末净资产 100%。</p>
+<p>2026 年 4 月 1 日起，运营净值改以 CoinDesk Bitcoin Benchmark Rate（CBBR）为参考，不再用旧 XBX。估值按纽约时间 16:00 的披露口径；GAAP 另用主要市场价格。CBBR 的输入是交易平台报价，不是信托投资了多家交易所或多种币。灰度列示 Coinbase Custody 和 Anchorage 为托管机构，双托管名单不等于已知资产分配或保险全覆盖。</p>
+<h3>3.2 发行受协议约束，价格由边际成交决定</h3>
+<p>比特币没有应由持有人分享的营业利润。协议每 210,000 块减半；当前补贴 3.125 BTC/块，按平均十分钟一块约 450 BTC/日（推算，并非每日实际产量）。新增发行与存量持有人愿意卖出的数量是两回事；不能把矿工新增供应、ETP 美元净流量和单家企业购币直接相加。需求同时来自现货、交易产品和企业购币，衍生品去杠杆可使短期卖压与协议发行脱钩。</p>
+<p class="sources"><a href="https://www.sec.gov/Archives/edgar/data/2015034/000201503426000010/btc-20260930.htm">SEC 10-Q</a> · <a href="https://indices.coindesk.com/indices/coindesk-benchmark-rates">CoinDesk 基准原文</a> · <a href="https://github.com/bitcoin/bips/blob/master/bip-0042.mediawiki">Bitcoin BIP 42</a></p></section>
+<section class="card" id="market-expectations"><h2>四、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">11 月下旬美国现货比特币 ETP 净流出延续；灰度 BTC 份额较 11/20 减少 3.47%，但 11/30 收盘仅溢价 0.04%。CoinShares 未改 6 万–9 万美元的宽区间，灰度同日基准 58,249.11 美元已低于下沿；反证是 Strategy 当周仍披露增加 1,195 枚。社区及卖方原文覆盖不足，不能代表市场共识。后续用 Farside 五个交易日的净流量、灰度每日份额与 CBBR、12/8–9 美联储决议检验。</p>
+<div class="table-scroll"><table class="market-constituents"><caption>底层敞口 · 权重日期 2026-09-30（SEC 三季报）</caption><thead><tr><th scope="col">成分股</th><th scope="col">权重</th><th scope="col">跟踪指标</th></tr></thead><tbody><tr><td>现货比特币（Bitcoin；非股票）</td><td>100% 净资产</td><td>灰度日终 CBBR（11/30：58,249.11 美元/BTC）</td></tr></tbody></table></div>
+<h3>4.1 赎回并未随两端币价趋平而停止</h3>
+<p><strong>上期对照：</strong>11/21 报告已观察到产品与行业共同流出，但 11/20 行业初值未齐。<strong>增量：</strong>据 Farside，补齐后的 11/16–20 行业合计净流出 17.90 亿美元；11/23–27 四个交易日又净流出 16.43 亿美元，信托单列净流出 1.172 亿美元（加总推算）。11/30 行业 −4.235 亿美元，BTC 单列为零；不能由行业数推断当日本产品赎回。感恩节 11/26 休市，11/27 美东 13:00 提前收盘，比较时不把休市计作零流量。</p>
+<p><strong>反证与跟踪：</strong>Strategy 11/30 报告购入 1,195 枚、11/23 报告购入 457 枚；这说明 ETP 之外仍有个别需求，不代表全市场资金回流。今后用完整五个交易日的行业净流量与灰度份额是否同时回稳检验。<a href="https://farside.co.uk/bitcoin-etf-flow-all-data/">Farside 原始汇总</a> · <a href="https://www.strategy.com/ledger">Strategy 台账</a> · <a href="https://www.nyse.com/trade/hours-calendars">NYSE 日历</a></p>
+<h3>4.2 机构区间没变，收盘落到区间下方</h3>
+<p><strong>上期对照：</strong>CoinShares 研究主管 James Butterfill 11/20 已把 6 万–9 万美元视作宽区间。<strong>新增观点：</strong>11/27 仍保留该区间，但更强调年底做市深度收缩、磨底而非迅速反弹；其援引的动量和链上估值是观察，不是底部证明。<strong>反证：</strong>11/30 CBBR 比 6 万美元低约 2.9%，且上期 11/20 端点也已低于 6 万美元；不能把 11/30 写成首次跌破，单个估值点也不足以否定一个宽区间假设。验证看连续美东估值点能否回到区间、申赎是否转稳。<a href="https://etp.coinshares.com/insights/research-data/market-update-20-11-2026/">11/20 原文</a> · <a href="https://etp.coinshares.com/dk-en/insights/research-data/market-update-27-11-2026/">11/27 原文</a> · <a href="https://etfs.grayscale.com/btc">灰度基准</a></p>
+<h3>4.3 通胀黏性更明确，下一次利率仍待决</h3>
+<p><strong>上期对照：</strong>11/21 已知 10 月 FOMC 会议纪要偏紧。<strong>增量：</strong>BEA 11/25 公布 10 月核心 PCE 同比由 3.1% 到 3.3%，环比仍为 0.3%；这提高了将流动性快速改善视作基准的证据门槛。<strong>反证与跟踪：</strong>10 月会议实际维持 3.75%–4.00%；通胀读数不是加息决定。跟踪 12/8–9 FOMC 与十年实际利率是同向上行还是背离。<a href="https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy">BEA</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">美联储纪要</a> · <a href="https://fred.stlouisfed.org/series/DFII10">FRED 实际利率</a></p>
+<p><strong>覆盖缺口：</strong>公开订阅只用于发现线索；Reddit 两路 RSS 分别返回 404 与 429，未使用登录浏览器。未取得可代表整个市场的 Reddit/X 样本，也未获取对本信托可比的新增卖方评级或目标价。跟踪指标为发行份额、申赎及持续基准读数，不以帖子数量衡量资金方向。</p></section>
+<section class="card" id="tracking"><h2>五、折溢价、跟踪差与费用</h2>
+<h3>5.1 收盘偏离不等于成交摩擦</h3>
+<p>11/30 市价 25.75 美元、运营 NAV 25.74 美元，按公布精度复算溢价约 +4 基点；11/20 为 −4 基点。灰度最新 30 日中位买卖价差为 0.03%。前者是一个收盘点，后者是价差统计；都不能衡量极端时点或大单冲击。现货市场 24/7，而信托只在交易所时段成交，隔夜及周末波动不应算作持久跟踪偏差。</p>
+<h3>5.2 长期持币损耗与基准残差</h3>
+<p>发起人费 0.15%/年，按日计提并用比特币支付。灰度官网截至 <strong>10/31</strong> 的一年回报：基准 −30.05%、运营 NAV −30.17%、市价 −30.23%；NAV 相对落后 0.12 个百分点，市价再落后 0.06 个百分点（推算）。这是区间回报差，并非每日超额收益的波动率；不能将 −0.12 个百分点逐项归因于费用。</p>
+<p>11/30 官方 GAAP AUM 为 34.8568 亿美元，运营 AUM 为 34.8620 亿美元，相差约 52.3 万美元，两种每股数均显示 25.74 美元。主要市场与多市场基准的价差不是二级市场折溢价。<a href="https://etfs.grayscale.com/btc">灰度价格与回报</a> · <a href="../../../sources/btc/SEC_Filings/BTC_2026-Q3_10-Q_2026-11-05.htm">10-Q 估值口径</a></p></section>
+<section class="card" id="financials"><h2>六、信托财务与仓位变化</h2>
+<div class="table-scroll"><table><caption>季报与运营快照（持币量按枚四舍五入）</caption><thead><tr><th scope="col">时点</th><th scope="col">持币量</th><th scope="col">发行份额</th><th scope="col">每股含币（推算）</th></tr></thead><tbody><tr><td>2025-12-31</td><td>48,475</td><td>109,539,963</td><td>0.00044253</td></tr><tr><td>2026-09-30</td><td>63,087</td><td>142,719,963</td><td>0.00044204</td></tr><tr><td>2026-11-20</td><td>62,005</td><td>140,299,963</td><td>0.00044194</td></tr><tr><td>2026-11-30</td><td>59,850</td><td>135,429,963</td><td>0.00044193</td></tr></tbody></table></div>
+<p>三季度净增 1,997 万股且期内无赎回，11/30 较季末却少了 729 万股。季末 GAAP 净资产 52.71 亿美元，每股 36.93 美元；这既不等于 11 月运营净值，也不能把信托公允价值损益解释为企业盈利。11/20–30 运营净资产约减少 1.315 亿美元；按先份额后净值的固定顺序拆分，约 1.256 亿对应份额减少，约 0.060 亿对应单位净值下降（推算，非实收现金）。</p>
+<p class="sources"><a href="../../../sources/btc/SEC_Filings/BTC_2026-Q3_10-Q_2026-11-05.htm">SEC 三季报</a> · <a href="https://reporting-prod-20231113144948145500000003.s3.amazonaws.com/product-performance/9ba286d6-3067-4153-b430-81d9d7a25696.xlsx">灰度日度工作簿</a> · <a href="https://etfs.grayscale.com/btc">灰度 11/30 快照</a></p></section>
+<section class="card" id="policy"><h2>七、政策风险与外汇</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">风险</th><th scope="col">阶段与传导</th><th scope="col">观察</th></tr></thead><tbody>
+<tr><td>申赎与托管<br/>直接 · 高</td><td>SEC 2025/7/29 批准授权参与人实物申赎；信托已披露现金及实物路径。融资、结算或托管中断会限制套利，普通投资者不能直接按 NAV 兑币。</td><td>份额变化、持续价差、申赎公告</td></tr>
+<tr><td>利率与美元<br/>间接 · 高</td><td>10/28 利率维持 3.75%–4.00%，FRED 11/25 十年实际收益率 2.73%。无现金收益资产面临更高机会成本；这不是币价必然下跌的因果律。</td><td>12/8–9 FOMC、实际利率与资金流</td></tr>
+<tr><td>MSCI 调整<br/>间接 · 中</td><td>11/11 公布，11/30 收盘实施、12/1 生效；Strategy 等证券被剔除。影响的是相关股票的指数资金及潜在融资条件，不要求本信托卖币。Strategy 最新购币是对立即传导的反证。</td><td>后续融资、购币是否持续；不拿被动卖股额当卖币额</td></tr>
+<tr><td>人民币计价<br/>换算敞口</td><td>基金以美元计价。FRED DEXCHUS 已核记录：11/20 为 6.6770，11/23 为 6.6643；未用该滞后读数换算 11/30 同日回报。人民币走强会压低同等美元回报换算后的人民币收益。</td><td>同起讫日 USD/CNY；与美元基金跟踪差分列</td></tr>
+</tbody></table></div><p class="sources"><a href="https://www.sec.gov/newsroom/press-releases/2025-101-sec-permits-kind-creations-redemptions-crypto-etps">SEC 实物申赎</a> · <a href="https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf">MSCI 审议原文</a> · <a href="https://fred.stlouisfed.org/series/DEXCHUS">FRED USD/CNY</a> · <a href="https://fred.stlouisfed.org/series/DFII10">FRED 实际利率</a></p></section>
+<section class="card" id="judgment"><h2>八、多空分歧与验证框架</h2>
+<div class="two-col"><div class="box-green"><h4>多方证据</h4><p>发行规则约束新增供应；企业购币尚未全面停止；申赎压力下仍可观察到贴近 NAV 的收盘。</p></div><div class="box-red"><h4>空方证据</h4><p>短期边际需求收缩，币价没有现金流托底；实际利率、薄市深度与托管集中可分别放大风险。</p></div></div>
+<p><strong>芒格：</strong>把网络稀缺与二级成交深度分开，前者无法保证后者。<strong>达利欧：</strong>实际利率、美元与人民币回报分别记录，不预设比特币能复制黄金。<strong>马克斯：</strong>区分币价跌幅与产品机制失灵；前者可在后者正常时发生。争议是需求能否重新吸收存量卖盘，而非价格是否回到某个整数。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">情景</th><th scope="col">支持或推翻的读数</th></tr></thead><tbody>
+<tr><td>底层回暖</td><td>CBBR 连续回升且完整五个交易日行业净流改善；若只有价格反弹而份额继续收缩，需求恢复未获确认。</td></tr>
+<tr><td>需求磨底</td><td>币价横盘、净赎回收敛；若新的净赎回仍持续，横盘不足以证明兑现压力消退。</td></tr>
+<tr><td>底层继续下探</td><td>CBBR 与份额同降、实际利率走高且发行人收盘仍贴近 NAV，说明损失主要来自底层敞口。</td></tr>
+<tr><td>产品特异性压力</td><td>多日同向偏离 NAV、价差扩张，并出现篮子结算或托管异常；仅单日溢价不构成证据。</td></tr>
+</tbody></table></div><p>以 11/30 的每股含币量计，底层每变动 10,000 美元，理论每股净值约变动 4.42 美元（推算，持币量和应计费用不变）；这不是目标价。该信托不适用 PE、PEG、DCF 与股息模型。</p></section>
+<section class="card" id="data"><h2>九、数据说明</h2>
+<h3>9.1 复算口径</h3><p>每股含币＝持币量÷份额；运营 NAV 以 CBBR 估值扣负债后除以份额。规模分解为 (S₁−S₀)V₀ + S₁(V₁−V₀)，V 为未按美分舍入的运营 AUM/份额。人民币收益＝(1＋美元收益)×(期末 USD/CNY÷期初 USD/CNY)−1；无对冲及交易成本假设。</p>
+<h3>9.2 与上期报告的变化</h3><p>上期 11/21（行情至 11/20）提示行业初值未齐、份额转为收缩、MSCI 调整待实施。本期补齐流量、复核收盘折溢价与份额，并将 MSCI 区分为公告、实施和生效，未认定剔除已经造成比特币抛售。</p>
+<h3>9.3 取数差异</h3><p>市价优先使用灰度同日刊载的 25.75 美元，未用第三方 25.76 美元替代。运营净值与 GAAP 不混用；11/27 提早收盘，不据其交易所收盘和 16:00 基准自行构造同步盘中折溢价。</p>
+<h3>9.4 已知局限与披露索引</h3><p>候选订阅输出 7 天窗口 90 条、此前窗口 15 条，主要来源为四路媒体及频道滚动订阅；它们不是相关内容样本量。关键词命中主要是其他加密项目或安全话题，未采用为本期观点证据。未检得本信托单独的业绩电话会原文。SEC 提交列表查至截止时间，无晚于 11/16 的新文件；补归档两份当日营销 FWP，不作资金或业务变化证据。</p>
+<ul><li><a href="../../../sources/btc/SEC_Filings/BTC_2026-Q3_10-Q_2026-11-05.htm">2026 Q3 10-Q</a> · <a href="../../../sources/btc/SEC_Filings/BTC_2026-Q3_10-Q_EX-10.3_2026-11-05.htm">关联方代理协议附件</a> · <a href="../../../sources/btc/SEC_Filings/BTC_FY2025_10-K_2026-02-25.htm">2025 10-K</a> · <a href="https://www.sec.gov/edgar/browse/?CIK=2015034&amp;owner=exclude">SEC 文件索引</a></li>
+<li>11/16 FWP：<a href="../../../sources/btc/SEC_Filings/BTC_FWP_2026-11-16_0001193125-26-463354.html">463354（原有）</a> · <a href="../../../sources/btc/SEC_Filings/BTC_FWP_2026-11-16_0001193125-26-463346.html">463346（补归档）</a> · <a href="../../../sources/btc/SEC_Filings/BTC_FWP_2026-11-16_0001193125-26-463434.html">463434（补归档）</a></li></ul></section>
+<footer class="card"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%81%B0%E5%BA%A6%E8%BF%B7%E4%BD%A0%E6%AF%94%E7%89%B9%E5%B8%81%E4%BF%A1%E6%89%98%EF%BC%88BTC%EF%BC%89%20%7C%202026-12-01&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%81%B0%E5%BA%A6%E8%BF%B7%E4%BD%A0%E6%AF%94%E7%89%B9%E5%B8%81%E4%BF%A1%E6%89%98%EF%BC%88BTC%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-01%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>

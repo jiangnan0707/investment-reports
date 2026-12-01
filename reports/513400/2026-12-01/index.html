@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-01T16:29:54+08:00"><title>道琼斯ETF鹏华 2026-12-01 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+figure{margin:1rem 0} figcaption{font-size:.88rem} .stacked-bar{display:flex;min-height:16px} .stacked-bar span{display:block}
+.mobile-toc{display:none} .mobile-toc a{display:block;padding:.25rem 0} td,th{overflow-wrap:anywhere}
+@media(max-width:640px){.mobile-toc{display:block} .market-constituents{width:100%;table-layout:fixed} .market-constituents th:nth-child(2){width:19%}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/513400/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E9%81%93%E7%90%BC%E6%96%AFETF%E9%B9%8F%E5%8D%8E%EF%BC%88513400%EF%BC%89%20%7C%202026-12-01&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E9%81%93%E7%90%BC%E6%96%AFETF%E9%B9%8F%E5%8D%8E%EF%BC%88513400%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-01%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">513400 <span>·</span> 2026-12-01 <span>·</span> PC 完整版</div><h1>道琼斯ETF鹏华</h1><p>2026-12-01 · 跨境 ETF 研究｜A 股行情：12 月 1 日；权重：11 月 27 日；基金财务：2026 年三季度</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览：513400 是什么</a></li><li><a href="#market-expectations">三、市场预期发生了什么变化</a></li><li><a href="#mechanics">四、基金溢价、跟踪偏差和费用</a></li><li><a href="#policy">五、行业、汇率与政策风险</a></li><li><a href="#scenarios">六、多空分歧与跟踪框架</a></li><li><a href="#notes">七、数据说明</a></li></ul></aside><main class="main-content report-body">
+
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p><span class="src-badge src-s">一手</span> 产品结构与业绩以鹏华披露为准，指数方法以标普道琼斯指数公司为准。底层资产的市场预期不等于基金场内价格：本文分别标注指数权重日、净值估值日和收盘日。<span class="src-badge src-3">三方</span> 行情取腾讯，参考净值用 QDII Lens 对照（同为腾讯来源，并非独立报价）。</p>
+<p>本地原件：<a href="../../../sources/513400/Filings/513400_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-26.pdf">基金三季报</a> · <a href="../../../sources/513400/Filings/513400_2026%E5%B9%B4_%E4%B8%AD%E6%9C%9F%E6%8A%A5%E5%91%8A_2026-08-28.pdf">基金中期报告</a> · <a href="../../../sources/513400/Filings/513400_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A_2026-11-13.pdf">11 月 13 日溢价风险公告</a> · <a href="../../../sources/513400/Filings/513400_%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E8%B5%8E%E5%9B%9E%E5%85%AC%E5%91%8A_2026-11-24.pdf">感恩节申赎公告</a> · <a href="../../../sources/513400/Filings/HD_2026Q3_%E4%B8%9A%E7%BB%A9%E7%94%B5%E8%AF%9D%E4%BC%9A_2026-11-17.pdf">家得宝业绩会逐字稿</a>。</p></section>
+<section class="card" id="snapshot"><h2>二、公司速览：513400 是什么</h2>
+<div class="summary-grid"><div class="summary-item"><div class="label">12 月 1 日上交所收盘</div><div class="value">¥1.260</div></div><div class="summary-item"><div class="label">同一收盘快照参考溢价</div><div class="value">+1.51%</div></div><div class="summary-item"><div class="label">11 月 27 日单位净值</div><div class="value">¥1.2400</div></div></div>
+<p>513400 是上交所挂牌、人民币交易的鹏华道琼斯工业平均交易型开放式指数证券投资基金（QDII），不是联接基金。三季报确认采用完全复制为主，9 月 30 日普通股占总资产 96.12%，基金投资为零；另有 72 张 YM2612 道指期货，名义市值约 1.24 亿元，不等于资产负债表上的期货净值。比较基准是<strong>经汇率调整的道琼斯工业平均指数收益率</strong>。</p>
+<p><a href="https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/">指数编制方</a>：道指由 30 家美国蓝筹组成，按股价而非市值加权。拆股可改变相对权重；高价股的同幅百分比涨跌影响更大。它和标普 500 有成分重叠，但改变了金融、工业与科技的相对敞口，不等于多一个独立市场。</p></section>
+<section class="card" id="market-expectations"><h2>三、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">11 月美国消费者信心从 91.9 升至 103.3，但 BEA 公布 10 月实际消费微降、总体 PCE 通胀同比 3.8%；信心改善尚未证实消费或道指盈利全面加速。跟踪 12 月 23 日 BEA 实际 PCE、家得宝同店销售及美债 10 年期收益率；出处：The Conference Board、BEA、美国财政部和家得宝 IR。当前仅核实 11 月 27 日指数前十权重；未取得其余 20 股同日权重和可比较的卖方、散户样本，不能据此认定市场一致预期。</p>
+<h3>3.1 消费信心回升，实际支出尚未跟上</h3>
+<p><strong>上期对照：</strong>11 月 21 日报告把金融与工业权重、利率路径列为主要变量，并未建立消费全面复苏基线。<strong>新增证据：</strong><a href="https://www.conference-board.org/topics/consumer-confidence/">The Conference Board，11 月 24 日</a>：11 月消费者信心从 91.9 升至 103.3，预期分项为 83.6。若随后支出走强，家装零售同店销售、支付交易额才可能受益。</p>
+<p><strong>反证：</strong><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">BEA，11 月 25 日</a>：10 月实际 PCE 小幅下降（表中四舍五入为 0.0%），9 月为 +0.1%；调查与支出月份不同，不能互相替代。家得宝三季度同店 +2.2%，全年指引约 +1.4%；<a href="../../../sources/513400/Filings/HD_2026Q3_%E4%B8%9A%E7%BB%A9%E7%94%B5%E8%AF%9D%E4%BC%9A_2026-11-17.pdf">11 月 17 日电话会</a>属于本期补纳的历史证据，管理层称 11 月头几周表现与指引一致，并非上期以来的新披露。<strong>验证：</strong>12 月 23 日 BEA 的 11 月实际 PCE及下一季家得宝同店销售。</p>
+<h3>3.2 通胀仍约束利率，但长端未出现单向重定价</h3>
+<p><strong>上期对照：</strong>继续用利率辨别估值变化与盈利变化。<strong>新增证据：</strong>BEA 的 10 月总体/核心 PCE 同比为 3.8%/3.3%；<a href="https://www.conference-board.org/podcasts/c-suite-perspectives/The-State-of-the-Economy-for-November-2026/">The Conference Board 11 月 24 日访谈</a>提出 12 月加息 25 个基点的机构预测，不是期货隐含概率或一致预期。<strong>反证：</strong>10 月总体 PCE 环比从 0.5% 降至 0.3%，核心环比维持 0.3%；<a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve">美国财政部</a> 10 年期从 11 月 20 日的 4.92% 到 30 日的 4.93%，只升 1 个基点。<strong>验证：</strong>12 月 FOMC 声明、核心 PCE 和 10 年期收益率是否同向上行。</p>
+<h3>3.3 权重告诉我们该验证哪些盈利，而不是谁市值最大</h3>
+<p>权重日期：<strong>2026-11-27</strong>，取 <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-dow-jones-industrial-average-etf-trust-dia">State Street 产品页的 Index Top Holdings</a>，不是 DIA 基金权重，也不是 513400 持仓。前十合计 54.02%；其余 20 只约 45.98%，未核实同日逐股权重。权重每日漂移。</p>
+<div class="table-scroll"><table class="market-constituents"><thead><tr><th>成分股</th><th>权重</th><th>跟踪指标</th></tr></thead><tbody>
+<tr><td>高盛 Goldman Sachs（GS，投行与交易）</td><td>9.52%</td><td>投资银行费用同比</td></tr>
+<tr><td>卡特彼勒 Caterpillar（CAT，工程与动力设备）</td><td>6.58%</td><td>Power &amp; Energy 销售同比</td></tr>
+<tr><td>微软 Microsoft（MSFT，云与软件）</td><td>5.77%</td><td>Azure 及其他云服务固定汇率收入增速</td></tr>
+<tr><td>安进 Amgen（AMGN，生物制药）</td><td>5.55%</td><td>产品销售额同比</td></tr>
+<tr><td>维萨 Visa（V，支付网络）</td><td>5.03%</td><td>不含欧洲内部交易的跨境交易额固定汇率增速</td></tr>
+<tr><td>旅行者 Travelers（TRV，财产与意外险）</td><td>4.77%</td><td>综合成本率</td></tr>
+<tr><td>宣伟 Sherwin-Williams（SHW，涂料）</td><td>4.25%</td><td>Paint Stores Group 同店销售增速</td></tr>
+<tr><td>家得宝 Home Depot（HD，家装零售）</td><td>4.24%</td><td>同店销售同比</td></tr>
+<tr><td>苹果 Apple（AAPL，设备与服务）</td><td>4.20%</td><td>iPhone 净销售额同比</td></tr>
+<tr><td>联合健康 UnitedHealth（UNH，医保与医疗服务）</td><td>4.11%</td><td>医疗成本率</td></tr>
+</tbody></table></div>
+<p><strong>盈利基线（均为历史披露，不是新增盈利预测）：</strong><a href="https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results">高盛</a>三季度净营收 186.8 亿美元、稀释 EPS 17.01 美元；交易活动能支撑营收，但不能替代投行费用验证。<a href="https://investors.caterpillar.com/financials/quarterly-results/">卡特彼勒</a>三季度营收 206.82 亿美元、同比 +17%，Power &amp; Energy 销售 74.63 亿美元；不能把集团增长全部归给数据中心。<a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">微软业绩会</a>：FY27 Q1 Microsoft Cloud 营收 639 亿美元、同比 +30%，但云毛利率同比降至 66%，资本支出为 452 亿美元；收入增长与回报率需分别验证。</p>
+<p><strong>样本范围：</strong>近 7 天重点核对 BEA、利率、权重及场内数据；此前 30 天回查成分股业绩会、鹏华公告及上期报告，也补纳 10 月的财报基线。DJIA／Dow Jones／DIA 的 Reddit 检索与 RSS 未取得足以对照的可核原帖；未核实 X、公开卖方修订序列或完整高权重盈利一致预期，不把单一机构意见当成市场共识。</p></section>
+<section class="card" id="mechanics"><h2>四、基金溢价、跟踪偏差和费用</h2>
+<h3>4.1 溢价：相同快照才能比较</h3>
+<p>12 月 1 日收盘参考溢价为 1.260 ÷ 1.2412 − 1 = <strong>+1.51%</strong>，比上期 11 月 20 日的 +0.75% 高约 0.76 个百分点。<a href="https://qdiilens.com/fund/513400">收盘参考净值</a>仍可能采用滞后境外价格与汇率；1.260 对 11 月 27 日的 1.2400 相差 1.61%，跨估值日，<strong>不是</strong> 12 月 1 日官方净值溢价。若同口径底层净值不变且参考溢价由 1.51% 回到零，场内价格约少 1.49%（机械情景，非预测）。</p>
+<h3>4.2 跟踪差：看净值，不用场内价格</h3>
+<p>三季报：2026Q3 净值 −3.65%，人民币基准 −3.78%，差 +0.13 个百分点；过去一年分别 +4.72% 与 +4.00%，差 +0.72 个百分点；成立以来分别 +24.76% 与 +29.01%，差 −4.25 个百分点。它们是区间收益差，不是日度跟踪误差的年化波动。没有更新的同口径日收益序列，不确认近期跟踪误差改善。</p>
+<h3>4.3 费用：合同费率不等于总拖累</h3>
+<p>中期报告核实年管理费 0.50%、托管费 0.15%，合计 0.65%；佣金、买卖价差、税费、现金和期货基差另计。股息、汇兑时点与复制偏差也会改变区间收益差，不能把成立以来的差额全归因于费用。</p></section>
+<section class="card" id="policy"><h2>五、行业、汇率与政策风险</h2>
+<figure><figcaption>11 月 27 日指数行业权重（从左至右）：金融 26.80% · 科技 18.09% · 医疗 14.54% · 工业 13.45% · 可选消费 10.96% · 其余 16.16%。来源：State Street 指数行业明细。</figcaption></figure>
+<p>相较市值加权的标普 500，分析道指时不能用超大市值科技股单独代替盈利；尚未核实同日日收益序列，未估计相关性。<a href="https://www.spglobal.com/spdji/en/additional-reports/all-returns/index.dot?parentIdentifier=f33eb5c2-5231-4c16-bc59-38407c3d2f2f&amp;sourceIdentifier=home-page">指数公司 11 月 30 日口径</a>：道指美元总回报 11 月 −1.69%、年内 +7.23%，标普 500 同口径 −3.00%、+8.41%。道指 11 月相对领先 1.31 个百分点、年内落后 1.18 个百分点；这不是两者的相关性，也不直接等于人民币基金回报。</p>
+<div class="table-scroll"><table><thead><tr><th>变量</th><th>已核实状态</th><th>传导与待验证项</th></tr></thead><tbody>
+<tr><td>美国利率</td><td><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">10 月 28 日 FOMC</a>维持 3.75%–4.00%，两票支持加息；11 月 30 日 10 年期 4.93%。</td><td>长端上行可压缩估值，也可能压抑房屋翻修和投行业务；若增长驱动利率上涨，盈利可能抵消部分压力。</td></tr>
+<tr><td>美元兑人民币</td><td><a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国货币网</a>：12 月 1 日中间价 6.7069 元/美元，不是基金估值汇率。</td><td>美元回落会抵消美股上涨。例如指数 +5%、美元兑人民币 −3%，未计摩擦的人民币回报约 +1.85%。跟踪同日即期和基金估值口径。</td></tr>
+<tr><td>申赎与额度</td><td><a href="https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-24/513400_20261124_FRCK.pdf">上交所公告</a>：11 月 26 日暂停一级申赎，27 日恢复。<a href="https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-25/510040_20261125_P698.pdf">11 月 25 日新增长江证券代理</a>；<a href="https://dataclouds.cninfo.com.cn/sjother2/fund/2026/20261012/9544e866095605c3d9aaa2ee69cd7848.pdf">巨潮原件</a>证实此前亦有溢价公告。</td><td>代理增加不等于外汇额度增加；节假日暂停也不是永久限购。12 月 1 日适用的一级净申购上限未独立核实，以当日申赎清单为准。</td></tr>
+</tbody></table></div></section>
+<section class="card" id="scenarios"><h2>六、多空分歧与跟踪框架</h2>
+<p><span class="tag tag-bull">多方</span> 金融交易活动、发电设备和云收入若同步增长，盈利改善可以吸收部分利率压力；消费者信心回升也为家装与支付提供后续验证方向。</p>
+<p><span class="tag tag-bear">空方</span> 若名义销售增量主要来自提价、实际支出仍弱，且资本开支侵蚀现金回报，指数反弹不能证明盈利改善；人民币升值和溢价回落可进一步压低场内表现。</p>
+<p><strong>核心分歧：</strong>目前能观察到信心与部分公司收入改善，但未验证盈利扩散。用三组指标裁决：① 十年期收益率、核心 PCE 与美元兑人民币；② 卡特彼勒 Power &amp; Energy、微软 Azure、家得宝同店；③ 同时点 IOPV 溢价、每日申赎上限与净值基准差。达利欧框架解释利率和汇率传导；费雪框架以实际支出和订单验证叙事；马克斯框架区分底层风险与场内溢价回吐。</p>
+</section>
+<section class="card" id="notes"><h2>七、数据说明</h2>
+<h3>7.1 数据口径与方法论</h3><p>人民币未扣费回报约等于（1＋美元资产回报）×（1＋美元兑人民币变动）−1。资金净申购、净值涨跌和场内成交不是同一个指标。10 年期采用美国财政部名义恒定期限收益率。</p>
+<h3>7.2 与上期报告的变化</h3><p>基线为 <a href="../../../reports/513400/2026-11-21/index.html">11 月 21 日报告</a>（场内行情截至 11 月 20 日）。更新场内收盘、11 月 27 日指数权重、感恩节申赎以及消费与通胀证据；三季报跟踪数据未滚动。</p>
+<h3>7.3 取数更正记录</h3><p>本期不把滞后净值价差标为当日溢价，也不把区间基准差称作年化跟踪误差。</p>
+<h3>7.4 已知局限</h3><p>未取得 12 月 1 日单位净值、当日交易所申赎限额、其余 20 只同日指数权重及完整一致预期序列。未用第三方滚动页的后续数值回填本期。<a href="https://qt.gtimg.cn/q=sh513400">腾讯行情</a>取数时间戳为北京时间 12 月 1 日 16:14:58；<a href="https://fund.eastmoney.com/513400.html">净值历史对照</a>。巨潮检索可确认历史公告，未用其索引空白推断没有新公告。</p></section>
+<footer class="card">不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E9%81%93%E7%90%BC%E6%96%AFETF%E9%B9%8F%E5%8D%8E%EF%BC%88513400%EF%BC%89%20%7C%202026-12-01&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E9%81%93%E7%90%BC%E6%96%AFETF%E9%B9%8F%E5%8D%8E%EF%BC%88513400%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-01%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
