@@ -61,3 +61,9 @@ https://www.pddholdings.com/
 SPCX SpaceX　2026 年第三季度业绩公告页眉中的黑色 SpaceX 字标。保留字标比例，裁去白边，缩小为灰度 PNG。
 https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm
 https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spacex-wordmark1.jpg
+
+KXIAY 铠侠　Kioxia Holdings 官网的矢量字标。
+https://www.kioxia-holdings.com/etc.clientlibs/kioxia-libs/clientlibs/kioxia/resources/component/kioxia_logo.svg
+
+000660 SK 海力士　SK hynix 官方新闻中心的彩色组合标，已裁去多余白边。
+https://news.skhynix.com/en/sk-hynix_ci-corporate-identity/
