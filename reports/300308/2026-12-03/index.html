@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-03T18:26:55+08:00"><title>中际旭创 2026-12-03 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+  .scroll-table { overflow-x:auto; margin:12px 0; }
+  .scroll-table table { margin:0; min-width:30rem; }
+  .mobile-toc { display:none; }
+  @media(max-width:900px) { .sidebar { display:none; } .mobile-toc { display:block; margin:12px 0; } .mobile-toc a { display:block; padding:5px 0; } }
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/300308/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E4%B8%AD%E9%99%85%E6%97%AD%E5%88%9B%EF%BC%88300308%EF%BC%89%20%7C%202026-12-03&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%B8%AD%E9%99%85%E6%97%AD%E5%88%9B%EF%BC%88300308%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-03%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">300308 <span>·</span> 2026-12-03 <span>·</span> PC 完整版</div><h1>中际旭创</h1><p>2026-12-03 研究更新 · 深港行情截至 12-03 收盘 · 财务截至 09-30</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#sources">一、数据可靠性声明</a></li><li><a href="#overview">二、公司速览</a></li><li><a href="#business">三、商业模式与护城河</a></li><li><a href="#core-metric">四、核心指标与交付</a></li><li><a href="#financials">五、财务与现金转化</a></li><li><a href="#capital">六、回购与股本</a></li><li><a href="#market-expectations">七、市场预期发生了什么变化</a></li><li><a href="#policy">八、政策风险</a></li><li><a href="#valuation">九、估值与现价要求</a></li><li><a href="#debate">十、多空分歧与情景</a></li><li><a href="#conclusion">十一、综合判断与下一期验证</a></li><li><a href="#data-notes">十二、数据说明</a></li></ul></aside><main class="main-content report-body">
+
+<section class="card" id="sources"><h2>一、数据可靠性声明</h2>
+<p>研究截至 2026 年 12 月 3 日傍晚。行情采用深交所和港交所 12 月 3 日常规收盘，财务截至 9 月 30 日，三季报未经审计。回购执行核至 12 月 2 日交易。新增一手材料见<a href="https://disc.static.szse.cn/disc/disk03/finalpage/2026-12-02/5949416b-074f-4a65-a47d-d0ec632cbab6.PDF">深交所 2026-117</a>、<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E9%A6%96%E6%AC%A1%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">首次回购公告</a>、<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%AE%8C%E6%88%90%E5%B7%A5%E5%95%86%E5%8F%98%E6%9B%B4%E7%99%BB%E8%AE%B0%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">工商变更公告</a>、<a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E6%88%AA%E8%87%B32026%E5%B9%B411%E6%9C%8830%E6%97%A5%E6%AD%A2%E8%82%A1%E4%BB%BD%E5%8F%91%E8%A1%8C%E4%BA%BA%E7%9A%84%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-02.pdf">11 月证券变动月报</a>和三份翌日披露。</p>
+<p><span class="src-badge src-s">一手</span> 公司原始披露、交易所、官方中间价和产业参与方公告。<span class="src-badge src-3">三方</span> 行情、行业研究及券商模型。<span class="src-badge src-e">推算</span> 自算比率和估值假设。</p>
+<p>深交所<a href="https://www.szse.cn/disclosure/notice/company/t20120409_500927.html">创业板上市公告</a>确认代码 300308。港交所<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501422_c.pdf">股东会投票公告</a>确认当前公司简称、H 股代码 03308 及 A/H 股本。300308 是深交所创业板挂牌的人民币普通股。发行人为经营性公司中际旭创股份有限公司，其 H 股为 03308。<a href="../../../sources/300308/Filings/300308_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-10-30.pdf">2026 年三季报</a> · <a href="../../../sources/300308/Filings/300308_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-03-31.pdf">2025 年年报</a> · <a href="../../../sources/300308/Filings/300308_2026Q3_%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95%E8%A1%A8_2026-10-29.pdf">10 月 29 日投资者问答原件</a></p></section>
+<section class="card" id="overview"><h2>二、公司速览</h2>
+<div class="summary-grid"><div class="summary-item"><div class="value">484.13 元</div><div class="label">A 股收盘</div></div><div class="summary-item"><div class="value">572.00 港元</div><div class="label">H 股收盘</div></div><div class="summary-item"><div class="value">-1.10%</div><div class="label">A/H 溢价</div></div><div class="summary-item"><div class="value">22.02 倍</div><div class="label">A 股等价 PE TTM</div></div><div class="summary-item"><div class="value">90.18 亿元</div><div class="label">单季扣非归母净利润</div></div><div class="summary-item"><div class="value">1.50 亿元</div><div class="label">新方案累计回购</div></div></div>
+<figure class="chart"><figcaption class="chart-title">A 股收盘价（元）</figcaption>
+<svg aria-label="11月27日516.15，11月30日532.19，12月1日494.81，12月2日494.61，12月3日484.13元" role="img" style="display:block;width:100%;height:auto" viewbox="0 0 480 156">
+<path d="M40 114H444 M40 72H444 M40 30H444" stroke="var(--border)"></path>
+<polyline fill="none" points="48,52 240,25 304,89 368,90 432,108" stroke="var(--accent)" stroke-width="3"></polyline>
+<g fill="var(--accent)"><circle cx="48" cy="52" r="4"></circle><circle cx="240" cy="25" r="4"></circle><circle cx="304" cy="89" r="4"></circle><circle cx="368" cy="90" r="4"></circle><circle cx="432" cy="108" r="4"></circle></g>
+<g fill="var(--text-primary)" font-size="14"><text x="48" y="42">516.15</text><text text-anchor="middle" x="240" y="17">532.19</text><text text-anchor="end" x="432" y="99">484.13</text><text text-anchor="middle" x="48" y="140">11-27</text><text text-anchor="middle" x="240" y="140">11-30</text><text text-anchor="middle" x="432" y="140">12-03</text></g></svg></figure>
+<p>12 月 3 日 A 股下跌 2.12%，创业板指下跌 0.80%。A 股较上期取值下跌 6.20%，H 股较上期的 597.50 港元下跌 4.27%。三季报仍是最新定期财务披露。<a href="https://qt.gtimg.cn/q=sz300308,hk03308,sz399006">腾讯行情接口</a> · <a href="https://www.xinhuanet.com/20261203/4ce18b18d14748809629be8b5f35fa08/c.html">12 月 3 日汇率中间价</a></p></section>
+<section class="card" id="business"><h2>三、商业模式与护城河</h2>
+<p><strong>光通信收发模块</strong>是正式产品分类。2025 年贡献 374.57 亿元收入，占总收入 97.95%，产品毛利率 42.61%。境外销售占 90.58%，前五大客户占 75.98%，体现进入头部客户体系后的规模，也意味着少数客户的认证节奏、议价和二供策略能够改变利润。</p>
+<p>可插拔模块把交换机电信号转换成光信号。高速率升级增加硅光、光源、DSP 和封装测试的要求，量产良率与交付可靠性影响客户取得同等带宽的总成本。巴菲特框架看认证和规模能否持续带来定价能力。费雪框架看客户验证、量产和回款分别何时发生。马克斯框架看供给紧张引发的提前备料何时转为库存压力。十年维度的检验是客户切换封装架构后，公司还能否凭良率、交期与成本保持供应份额。<a href="../../../sources/300308/Filings/300308_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-03-31.pdf">2025 年年报</a></p></section>
+<section class="card" id="core-metric"><h2>四、核心指标与交付</h2>
+<p>追踪高端光模块的已确认收入。它同时受到出货量、售价和速率结构影响。公司 11 月 6 日确认 1.6T 收入增长进一步加快，并确认 800G 与 1.6T 放量支撑 Q3。分速率收入、ASP 和毛利无可复核序列，暂以季度营收、毛利率及管理层产品结构说明作为代理。</p>
+<p>10 月 29 日电话会上，财务总监王晓丽和董秘王军参与答疑。公司在 Q13 明确区分确定性采购订单（PO）与仍待转化的需求指引，并称主要客户订单已基本覆盖 2027 年。公开材料缺少 PO 金额、交货批次、取消条款及最终验收，后续以年报、订单交付与回款验证。近封装光学（NPO）将光引擎移近交换芯片，共封装光学（CPO）把两者集成在同一封装。公司预计下一代产品自 2027 年下半年逐步上量，仍须验证客户导入、良率与实际收入。<a href="../../../sources/300308/Filings/300308_2026Q3_%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95%E8%A1%A8_2026-10-29.pdf">10 月 29 日投资者问答原件</a> · <a href="../../../sources/300308/Filings/300308_2026Q3_%E4%B8%9A%E7%BB%A9%E7%94%B5%E8%AF%9D%E4%BC%9A%E8%AE%B0%E5%BD%95_2026-10-29.html">公司公开问答文字版</a> · <a href="../../../sources/300308/Filings/300308_%E5%9B%9E%E8%B4%AD%E4%BA%8B%E9%A1%B9%E5%85%AC%E5%91%8A_2026-11-06.pdf">11 月 6 日公司业务说明</a></p></section>
+<section class="card" id="financials"><h2>五、财务与现金转化</h2><div class="scroll-table"><div class="table-scroll"><table><thead><tr><th scope="col">单季，亿元</th><th scope="col">营业收入</th><th scope="col">归母净利润</th><th scope="col">归母利润率</th></tr></thead><tbody><tr><td>2026 Q1</td><td>194.96</td><td>57.35</td><td>29.42%</td></tr><tr><td>2026 Q2</td><td>222.82</td><td>79.17</td><td>35.53%</td></tr><tr><td>2026 Q3</td><td>277.69</td><td>85.87</td><td>30.92%</td></tr></tbody></table></div></div>
+<p>Q3 收入同比增长 171.83%、环比增长 24.63%。归母净利润同比增长 173.74%、环比增长 8.46%，扣非归母 90.18 亿元、同比增长 190.13%。三季报解释了港元募资的汇兑损失和股权投资的公允价值波动。季度扣非与归母相差 4.31 亿元，不能将各项披露的税前损失直接加回。</p>
+<div class="chart"><div class="chart-title">前三季现金和利润（亿元）</div><div class="summary-grid"><div class="summary-item"><div class="value">222.38</div><div class="label">归母净利润</div></div><div class="summary-item"><div class="value">80.08</div><div class="label">经营净现金流</div></div><div class="summary-item"><div class="value">91.61</div><div class="label">购建长期资产现金支出</div></div></div></div>
+<p>经营现金流同比增长约 46.81%，低于同期归母利润增速。现金流相当于合并净利润约 33.2%，购建长期资产后约为 −11.52 亿元。应收账款 173.09 亿元、存货 238.78 亿元，分别较年初增长 175.76% 和 88.30%。这是期末存量比较，判断周转需同期间平均余额及季度收入成本。备料与预付款能保障交付，回款和库存出售滞后时会延长资金占用。公司称 Q3 单季自由现金流已转正，年内累计仍需看到回款覆盖扩产。<a href="../../../sources/300308/Filings/300308_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-10-30.pdf">2026 年三季报</a> · <a href="../../../sources/300308/Filings/300308_2026%E5%B9%B4%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-08-22.pdf">2026 年半年报</a> · <a href="../../../sources/300308/Filings/300308_2026%E5%B9%B4%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-04-17.pdf">2026 年一季报</a></p></section>
+<section class="card" id="capital"><h2>六、回购与股本</h2>
+<p>董事会 11 月 23 日通过 20–40 亿元 A 股新回购方案，限价 600 元，期限不超过三个月。首批股票先计入库存股，用于股权激励或员工持股及维护公司价值，实施完成后 36 个月内未用完部分将注销。<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E9%A6%96%E6%AC%A1%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">首次回购公告</a> · <a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E7%9A%84%E8%BF%9B%E5%B1%95%E5%85%AC%E5%91%8A_2026-12-02.pdf">回购进展公告</a> · <a href="https://disc.static.szse.cn/disc/disk03/finalpage/2026-12-02/5949416b-074f-4a65-a47d-d0ec632cbab6.PDF">深交所 2026-117</a></p>
+<div class="scroll-table"><div class="table-scroll"><table><thead><tr><th>交易日</th><th>回购股数</th><th>支付金额（万元）</th><th>成交来源</th></tr></thead><tbody>
+<tr><td>11 月 30 日</td><td>99,162</td><td>5,009.16</td><td><a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-01.pdf">11 月 30 日交易</a></td></tr>
+<tr><td>12 月 1 日</td><td>99,500</td><td>4,998.23</td><td><a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-02.pdf">12 月 1 日交易</a></td></tr>
+<tr><td>12 月 2 日</td><td>101,100</td><td>4,999.37</td><td><a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a></td></tr>
+<tr><td>合计</td><td>299,762</td><td>15,006.76</td><td>据三份翌日披露计算</td></tr>
+</tbody></table></div></div>
+<p>加权成交均价 500.62 元，累计支付约占方案下限的 7.50%，购回股数约占总股本 0.025%。旧库存股 5,653,063 股获准注销减资，公司于 11 月 30 日完成工商变更，注册资本为 1,172,256,578 元。12 月 2 日交易对应的翌日披露仍列 A 股已发行 1,115,234,641 股，含库存 5,952,825 股，H 股月报列 62,675,000 股。证券股本更新以注销实施和随后股本披露为验证。旧库存股已剔除出有表决权股数，注销对加权 EPS 的增量需按库存股原先的会计处理判断。<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%AE%8C%E6%88%90%E5%B7%A5%E5%95%86%E5%8F%98%E6%9B%B4%E7%99%BB%E8%AE%B0%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">工商变更公告</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E6%88%AA%E8%87%B32026%E5%B9%B411%E6%9C%8830%E6%97%A5%E6%AD%A2%E8%82%A1%E4%BB%BD%E5%8F%91%E8%A1%8C%E4%BA%BA%E7%9A%84%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-02.pdf">11 月证券变动月报</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a></p></section>
+<section class="card" id="market-expectations"><h2>七、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">新回购从方案进入成交，截至 12 月 2 日累计 1.50 亿元，A 股等价 PE 从上期 23.47 倍回落至 22.02 倍。Marvell 12 月 2 日上游观点强化集群内光互连的需求线索，架构迁移也可能压缩独立模块份额。近 7 日缺少可核的同机构盈利修订和代表性个人投资者样本，公司分速率成交价、销量与回款仍待验证。下期看回购累计额、注销后的证券股本、1.6T 交付及现金转化。<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E7%9A%84%E8%BF%9B%E5%B1%95%E5%85%AC%E5%91%8A_2026-12-02.pdf">回购进展公告</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a> · <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm">Marvell 12 月 2 日业绩会 SEC 申报</a></p>
+<h3>7.1 最近七日，回购兑现与指数调仓</h3>
+<p>11 月 30 日稿的待验证项是首笔成交和旧库存股注销。本期前三笔成交兑现，工商登记已更新。反证条件是后续累计投入持续偏离方案进度，或新回购与扩产、备料同期发生时经营现金不足。跟踪公司月初回购进展、股本月报及经营现金流。<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E9%A6%96%E6%AC%A1%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">首次回购公告</a> · <a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%AE%8C%E6%88%90%E5%B7%A5%E5%95%86%E5%8F%98%E6%9B%B4%E7%99%BB%E8%AE%B0%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">工商变更公告</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a></p>
+<p>12 月 2 日富时罗素宣布中际旭创 H 股将纳入富时中国 50 指数，12 月 18 日收盘后调整，12 月 21 日生效。可能改变 H 股被动交易需求。主动资金反向交易或预先调仓可冲淡生效日影响。跟踪实际生效及同日 A/H 折溢价，盈利预期仍以订单与交付核验。<a href="https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-china-index-series-quarterly-review-q4-2026">富时罗素 12 月季审</a></p>
+<h3>7.2 上游对集群内光互连的预期</h3>
+<p>上期用 NVIDIA 11 月 17 日 Rubin 开始出货支持设备端部署。本期新增 Marvell 管理层 12 月 2 日预期，集群内扩展（scale-up）光互连收入年化运行率到下一财年末可达 10 亿美元。拟与 Lumentum 合并的协议签于 11 月 1 日，12 月 1 日提交 S-4，交易仍处于拟议阶段。光进入集群内部可以增加总光连接量，但集成架构可能把利润移向光引擎、DSP 和封装供应商。裁决指标是中际旭创的 NPO 客户认证、量产时点和收入确认，以及可插拔产品的交付和毛利。<a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm">Marvell 12 月 2 日业绩会 SEC 申报</a> · <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133358/tm2630233-1_s4.htm">合并登记文件</a></p>
+<p>补纳历史行业证据，Cignal AI 二季度摘要已观察到 1.6TbE 批量出货，同时 800GbE 仍是数据通信增长主力。两代并行支持出货量增长，也留下供应放量后 ASP 下滑的反证。行业统计覆盖多家供应商。下一步看 800G 和 1.6T 的量价组合及公司毛利。<a href="https://cignal.ai/2026/09/2q26-optical-component-report/">Cignal AI 二季度行业摘要</a></p>
+<h3>7.3 券商模型与个人投资者覆盖</h3>
+<p>此前约 30 天可见的材料以公司公告和产业参与方为主。10 月 30 日券商报告作为窗口前基准，将 2027 年归母净利润预测从 475.87 亿元上调到 634.38 亿元，同稿 2026 年为 312.22 亿元。本期按 A 股等价市值重算，对应 18.26 倍和 8.99 倍预测 PE。近 7 日缺少同机构可核原文的新修订。该模型的反证是 2027 年交付、议价或毛利偏离利润翻倍所需路径。<a href="https://pdf.dfcfw.com/pdf/H3_AP202610301831217305_1.pdf">10 月 30 日券商报告原文</a></p>
+<p>公开检索覆盖中际旭创、300308、800G、1.6T、硅光及市场讨论。此前约 30 天前缘可回溯的雪球帖子提出降价风险，缺少实际合同支撑。微博、X 和雪球近七日样本不足以确认观点是否转向。待公司业绩说明会和行业出货摘要验证合同价、产品组合与交付。<a href="https://www.xueqiu.com/3822936275/414941429">雪球公开讨论</a></p></section>
+<section class="card" id="policy"><h2>八、政策风险</h2><div class="scroll-table"><div class="table-scroll"><table><thead><tr><th scope="col">风险与强度</th><th scope="col">已知状态</th><th scope="col">传导及验证</th></tr></thead><tbody><tr><td>美国政府采购｜直接范围待量化</td><td>6 月 10 日美国联邦公报将中际旭创列入 1260H 名单。11 月 10 日公开移除通知涉及药明康德。<a href="https://www.govinfo.gov/content/pkg/FR-2026-06-10/pdf/2026-11625.pdf">6 月名录</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22918.pdf">11 月移除通知</a></td><td>跟踪适用采购和名单更新、客户采购资格条款。商业云订单的传导需客户或合同证据。</td></tr><tr><td>市场准入｜潜在高</td><td>媒体报道可能限制中国光模块。未取得对应 FCC 拟议文本或生效规则。</td><td>跟踪正式案卷、产品范围及原产地条件。海外工厂的覆盖范围取决于将来条款。</td></tr><tr><td>先进计算出口｜间接中高</td><td>美国 11 月 19 日生效的临时最终规则涉及先进半导体和部分境外数据中心远程算力，覆盖泰国等目的地。<a href="https://public-inspection.federalregister.gov/2026-23529.pdf">美国联邦公报 2026-23529</a></td><td>客户服务器部署若推迟，光模块验收可能后移。规则覆盖对象和客户终端用途比工厂所在国家更有解释力。</td></tr><tr><td>汇率与资金｜中</td><td>Q3 港元募集资金产生约 3.9 亿元税前汇兑损失；境外收入比例较高。</td><td>区分外币资产重估、销售成本币种与套保效果。核对客户账期及年报外汇敏感性。</td></tr></tbody></table></div></div>
+<p>风险先经准入范围和客户部署传导，再体现在发货、验收与回款。2025 年境外收入含多个市场，公开披露不足以量化受限的美国收入。<a href="../../../sources/300308/Filings/300308_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-10-30.pdf">2026 年三季报</a> · <a href="../../../sources/300308/Filings/300308_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_2026-03-31.pdf">2025 年年报</a> · <a href="https://www.tomshardware.com/tech-industry/policy/microsoft-lobbies-against-potential-ban-on-chinese-optical-networking-gear-for-ai-data-centers-as-fcc-mulls-restricting-imports-industry-group-says-move-could-grind-data-center-rollout-to-a-halt">潜在限制的媒体线索</a></p></section>
+<section class="card" id="valuation"><h2>九、估值与现价要求</h2>
+<h3>9.1 两地定价与股息覆盖</h3>
+<p>取截至 12 月 2 日已发行证券股本，A 股 11.1523 亿股、H 股 0.62675 亿股。12 月 3 日 H 股按 0.85583 折合人民币 489.53 元，A 股折价 1.10%。A 股价乘总股本为 5,702.61 亿元，对应 22.02 倍 TTM PE 和 6.04 倍 PB，两地分开定价合计 5,706.00 亿元。<a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E6%88%AA%E8%87%B32026%E5%B9%B411%E6%9C%8830%E6%97%A5%E6%AD%A2%E8%82%A1%E4%BB%BD%E5%8F%91%E8%A1%8C%E4%BA%BA%E7%9A%84%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-02.pdf">11 月证券变动月报</a> · <a href="https://qt.gtimg.cn/q=sz300308,hk03308,sz399006">腾讯行情接口</a> · <a href="https://www.xinhuanet.com/20261203/4ce18b18d14748809629be8b5f35fa08/c.html">12 月 3 日汇率中间价</a></p>
+
+<h3>9.2 现价对应的现金流水平</h3>
+<p>两地合计股权价值对应企业价值约 5,238.75 亿元。显式期第 1–5 年企业自由现金流（FCFF）假设为 100、180、280、380、480 亿元。折现率 10% 与永续增速 3% 是人民币名义情景参数，对应第 6 年 FCFF 约 477.00 亿元，低于上期同假设的 518.80 亿元。</p>
+<div class="scroll-table"><div class="table-scroll"><table><thead><tr><th>稳态 FCFF 率</th><th>第 6 年收入（亿元）</th><th>相对 TTM 年增速</th><th>相对 Q3 年化年增速</th></tr></thead><tbody><tr><td>15%</td><td>3,180</td><td>25.1%</td><td>19.2%</td></tr><tr><td>20%</td><td>2,385</td><td>19.3%</td><td>13.6%</td></tr><tr><td>25%</td><td>1,908</td><td>14.9%</td><td>9.4%</td></tr></tbody></table></div></div>
+<p>折现率取 9% 或 11% 时，第 6 年 FCFF 分别为 387.56 和 574.63 亿元。若扩产和备料使稳态现金流率从 20% 降至 15%，同期收入门槛增加约 795 亿元。前三季经营净现金流扣购建长期资产为负，显式期首年 100 亿元仍需回款和支出数据验证。<a href="#valuation-input">估值输入与口径</a></p></section>
+<section class="card" id="debate"><h2>十、多空分歧与情景</h2>
+<div class="two-col"><div class="box-green"><strong>多方</strong><p>主要客户 PO 覆盖与高端出货方向得到公司确认，行业部署先于收入。供应紧张时，量产规模、良率和备料能力可以带来交付份额。持续兑现需看到现金率改善。</p></div><div class="box-red"><strong>空方</strong><p>客户集中和下一代互连架构削弱现有产品的份额外推。即使有订单，元件供应、议价和验收仍会影响交付和回款。现金不及利润使盈利倍数对周期下修敏感。</p></div></div>
+<div class="scroll-table"><div class="table-scroll"><table><thead><tr><th scope="col">场景</th><th scope="col">裁决指标</th></tr></thead><tbody><tr><td>需求和回款同步改善</td><td>高端收入增长，经营现金覆盖购建支出</td></tr><tr><td>需求强而资金继续占用</td><td>收入增长，应收及库存周转继续承压</td></tr><tr><td>集群内光连接增加，产品份额重分配</td><td>NPO 客户认证与量产，独立可插拔模块收入和毛利</td></tr><tr><td>资本开支或验收放慢</td><td>订单交期调整、存货周转下降及减值上升</td></tr><tr><td>架构替换改变份额</td><td>NPO、CPO 的实际认证、量产份额和单位价值</td></tr></tbody></table></div></div>
+<p>上述情景没有赋予概率。若高端出货与现金转化持续偏离、估值扩张超出同口径历史观察范围，或同类机会的经营门槛更低，可重新对比原假设。单股与单行业 35% 上限是独立的组合约束。</p></section>
+<section class="card" id="conclusion"><h2>十一、综合判断与下一期验证</h2>
+<div class="scroll-table"><div class="table-scroll"><table><thead><tr><th>上期问题</th><th>本期判断与反证</th><th>下一验证点</th></tr></thead><tbody>
+<tr><td>高端订单转为现金</td><td>待验证。产业放量有旁证，三季报仍是最新财务基线。</td><td>下一定期报告的交付、毛利、应收回款及资本开支</td></tr>
+<tr><td>20–40 亿元进入执行</td><td>已开始。截至 12 月 2 日约 1.50 亿元。<a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a></td><td>后续进展公告的累计金额、均价及用途</td></tr>
+<tr><td>旧库存股注销</td><td>工商变更已完成，最新已发行股本仍按原数列示。<a href="../../../sources/300308/Filings/300308_%E5%85%B3%E4%BA%8E%E5%AE%8C%E6%88%90%E5%B7%A5%E5%95%86%E5%8F%98%E6%9B%B4%E7%99%BB%E8%AE%B0%E7%9A%84%E5%85%AC%E5%91%8A_2026-12-01.pdf">工商变更公告</a> · <a href="../../../sources/300308/Filings/300308_H%E8%82%A1%E5%85%AC%E5%91%8A%EF%BC%88%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8%EF%BC%89_2026-12-03.pdf">12 月 2 日交易</a></td><td>证券注销实施和股本月报</td></tr>
+<tr><td>需求、架构与准入能否支持交付</td><td>设备部署及上游展望支持行业需求。集成架构、准入和验收进度可能改变公司份额或收入确认时点。<a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm">Marvell 12 月 2 日业绩会 SEC 申报</a></td><td>NPO 认证及出货、监管案卷、客户项目进度</td></tr>
+</tbody></table></div></div></section>
+<section class="card" id="data-notes"><h2>十二、数据说明</h2>
+<h3>12.1 数据口径与方法论</h3>
+<p>TTM 归母净利润以 2025 年年报加 2026 年前三季减 2025 年前三季，约 259.033 亿元。TTM 营收约 827.82 亿元，Q3 年化营收 1,110.77 亿元为运行率。Q2 由半年累计减 Q1。现金覆盖率 33.2% 采用同期合并净利润口径。A/H 比价用同日中间价，两地市场收盘相隔约一小时。</p>
+<p>企业价值沿用上期全额抵减三季末 535.32 亿元货币资金的假设，加有息负债、租赁负债及少数股权账面值。季度后现金变化待新一期报表更新。若保留 100 亿元经营现金，现金门槛增加约 11.27 亿元。若按证券公告剔除全部 595.28 万股库存股，按 A 股价计算股权价值减少约 28.82 亿元，10% 折现下现金门槛下降约 3.25 亿元。</p>
+<details id="valuation-input"><summary>估值计算器输入（JSON）</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元（股数为亿股）",
+  "price": 484.41758006659353,
+  "shares": 11.77909641,
+  "net_debt": -467.2524845536,
+  "cash_flows": [
+    100,
+    180,
+    280,
+    380,
+    480
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 827.8219251144,
+    "Q3x4": 1110.7678370824
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "quote_date": "2026-12-03",
+  "financial_period": "2026-09-30",
+  "share_classes": {
+    "A": 11.15234641,
+    "H": 0.62675,
+    "A_close_CNY": 484.13,
+    "H_close_HKD": 572,
+    "HKD_CNY": 0.85583
+  },
+  "sources": [
+    "https://qt.gtimg.cn/q=sz300308,hk03308",
+    "https://www.xinhuanet.com/20261203/4ce18b18d14748809629be8b5f35fa08/c.html",
+    "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704527.PDF",
+    "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+  ]
+}</pre></details>
+<h3>12.2 与上期报告的变化</h3>
+<p>11 月 30 日稿采用 11 月 27 日两地收盘。A 股从 516.15 元变为 484.13 元，A/H 溢价从 0.94% 转为折价 1.10%。公司披露增加新回购成交、工商登记和最新股本，外部增加指数调仓及上游产业预期。</p>
+<h3>12.3 取数更正记录</h3>
+<p>区分成交日、公告日、工商登记日及证券登记口径。11 月 30 日首笔成交在首次回购、月度进展、月报和翌日披露中同时出现，累计只计一次。</p>
+<h3>12.4 已知局限</h3>
+<p>当前与前两期同口径 A 股等价 PE 为 22.02、23.47 和 17.88 倍。可复核样本不足以估计长期滚动历史分位。券商单一模型 2027 年相对 2026 年增长约 103.2%，按 2026 年预测 PE 作增长率敏感性参照，PEG 约 0.18。缺少最新同机构修订、可比同业同步估值、可代表投资者观点的公开样本及公司分速率季度收入和报价。后续以定期报告、业绩会原件和公开行业样本更新。</p></section>
+<footer class="card"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E4%B8%AD%E9%99%85%E6%97%AD%E5%88%9B%EF%BC%88300308%EF%BC%89%20%7C%202026-12-03&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%B8%AD%E9%99%85%E6%97%AD%E5%88%9B%EF%BC%88300308%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-03%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
