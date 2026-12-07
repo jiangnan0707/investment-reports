@@ -50,7 +50,8 @@
       card.hidden = (scope === 'recent' && period === 'older')
         || (market.value !== '' && market.value !== data.market)
         || (sector.value !== '' && sector.value !== data.sector)
-        || ![data.ticker, data.name, data.sector].some(s => s.toLowerCase().includes(query));
+        || ![data.ticker, data.name, data.sector, data.ticker === 'SKHY' ? '000660' : '']
+          .some(s => s.toLowerCase().includes(query));
       if (!card.hidden) {
         counts.set(key, (counts.get(key) || 0) + 1);
         total++;
