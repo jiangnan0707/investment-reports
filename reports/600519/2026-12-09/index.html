@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-09T19:12:59+08:00"><title>贵州茅台 2026-12-09 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+header .meta{opacity:.85}h2,h3{scroll-margin-top:18px}.card p{margin:10px 0}.card .references,.source-key{font-size:12.5px;color:var(--text-secondary);line-height:1.9}.references{overflow-wrap:anywhere}.card a,.mobile-toc a{color:var(--accent);text-underline-offset:3px}.summary-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.summary-item small{display:block;font-size:12px;color:var(--text-secondary)}.chart svg{display:block;width:100%;height:auto;max-width:720px;margin:auto}.chart svg text{font-family:inherit}.chart figure,.chart figcaption{margin:0}.table-wrap{overflow-x:auto;max-width:100%;margin:14px 0}.table-wrap table{margin:0}.card tbody th{text-align:left;padding:10px 13px;font-weight:600;border-bottom:1px solid var(--border-light)}.card tbody tr:nth-child(even) th{background:var(--bg-stripe)}.card th{white-space:normal}.market-mobile-summary{padding:16px 20px;border-left:4px solid var(--accent);background:var(--bg-stripe)}.evidence,.mobile-toc{padding:12px 16px;border:1px solid var(--border);border-radius:8px;margin:15px 0}.evidence summary,.mobile-toc summary{font-weight:600;color:var(--accent);cursor:pointer}.evidence pre{max-height:24em;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}.mobile-toc{display:none}.two-col .box-red,.two-col .box-green{min-width:0}.footnote{padding:12px 4px}.table-wrap th,.table-wrap td{vertical-align:top}.card{overflow-wrap:break-word}
+@media(max-width:960px){.sidebar{display:none}.main-content{width:100%;max-width:100%}.mobile-toc{display:block;background:white}.mobile-toc a{display:inline-block;padding:5px 10px 5px 0}.container{padding-top:8px}.card{padding:24px 19px}.table-wrap table{display:table}.table-wrap tbody th{min-width:5em}.card>table{max-width:100%}.two-col{grid-template-columns:1fr}.summary-grid{gap:8px}}@media(max-width:640px){.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.summary-item .value{font-size:18px}.container{padding-left:12px;padding-right:12px}.chart-legend{gap:8px;flex-wrap:wrap}.card h2{font-size:19px}.table-wrap thead th,.table-wrap tbody th,.table-wrap tbody td{padding:7px 8px}.evidence{padding:10px}.chart{padding:10px 5px}.card .market-mobile-summary{padding:12px}.card .bar-label{flex-basis:68px}.card .bar-value{flex-basis:54px}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/600519/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%EF%BC%88600519%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%EF%BC%88600519%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">600519 <span>·</span> 2026-12-09 <span>·</span> PC 完整版</div><h1>贵州茅台</h1><p>2026 年 12 月 9 日收盘 · 上海证券交易所 A 股 · 财报截至 2026 年 9 月 30 日</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、商业模式</a></li><li><a href="#core-metric">四、飞天价盘、王子酒调价与现金股息</a></li><li><a href="#financials">五、最新财务数据</a></li><li><a href="#channels">六、渠道重构与产品分化</a></li><li><a href="#policy">七、政策风险</a></li><li><a href="#valuation">八、估值分析</a></li><li><a href="#bull-bear">九、多空核心分歧</a></li><li><a href="#analysts">十、券商分析师全景</a></li><li><a href="#community">十一、雪球与个人投资者讨论</a></li><li><a href="#market-expectations">十二、市场预期发生了什么变化</a></li><li><a href="#conclusion">十三、综合判断框架</a></li><li><a href="#notes">十四、数据说明</a></li></ul></aside><main class="main-content report-body"><details class="mobile-toc"><summary>报告目录</summary></details>
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2><p>研究更新于 2026 年 12 月 9 日上交所收盘后。证券价格取当日不复权收盘价，最近财报期为 9 月 30 日。三季报未经审计。11 月酒类居民消费价格于今天发布，11 月零售额仍待公布。</p><div class="source-key"><span class="src-badge src-s">一手</span>公司、交易所及政府原文　<span class="src-badge src-2">二手</span>媒体走访、载录的研报　<span class="src-badge src-3">三方</span>行情、报价与个人观点　<span class="src-badge src-e">推算</span>本文计算或设定　<span class="src-badge src-t">时效</span>数据日期</div><details class="evidence"><summary>查看本地披露与说明会资料</summary><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%BB%E8%A6%81%E7%BB%8F%E8%90%A5%E6%95%B0%E6%8D%AE%E5%85%AC%E5%91%8A_2026-10-31.pdf">三季度主要经营数据公告</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-15.pdf">2026 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2025-10-30.pdf">2025 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2025-08-13.pdf">2025 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E8%AE%B0%E5%BD%95_2026-11-10.html">11 月 10 日说明会集中答复</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%B0%83%E6%95%B4%E9%A3%9E%E5%A4%A9%E8%8C%85%E5%8F%B0%E9%94%80%E5%94%AE%E5%90%88%E5%90%8C%E4%BB%B7%E6%A0%BC_2026-03-31.pdf">3 月飞天调价公告</a> · <a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%B0%83%E6%95%B4%E9%A3%9E%E5%A4%A9%E8%8C%85%E5%8F%B0%E9%94%80%E5%94%AE%E5%90%88%E5%90%8C%E4%BB%B7%E6%A0%BC_2026-07-18.pdf">7 月飞天调价公告</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E9%85%92%E5%B8%82%E5%9C%BA%E5%8C%96%E8%BF%90%E8%90%A5%E6%96%B9%E6%A1%88_2026-01-14.pdf">2026 年市场化运营方案董事会决议</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E5%88%A9%E6%B6%A6%E5%88%86%E9%85%8D%E6%96%B9%E6%A1%88_2026-11-28.pdf">2026 年中期分红方案</a> · <a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%BA%94%E5%B1%8A%E8%91%A3%E4%BA%8B%E4%BC%9A2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E5%85%AB%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%86%B3%E8%AE%AE_2026-11-28.pdf">11 月董事会决议</a> · <a href="../../../sources/600519/Filings/600519_2024%E8%87%B32026%E5%B9%B4%E5%BA%A6%E7%8E%B0%E9%87%91%E5%88%86%E7%BA%A2%E5%9B%9E%E6%8A%A5%E8%A7%84%E5%88%92_2024-08-09.pdf">2024—2026 年现金分红回报规划</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2025-12-11.pdf">2025 年中期权益分派实施公告</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2026-06-22.pdf">2025 年年度权益分派实施公告</a></p></details><p class="references"><a href="https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519">上交所公司公告</a> · <a href="https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600519&amp;stockCode=600519">巨潮公告目录</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF">巨潮三季报</a> · <a href="https://www.moutai.com.cn/mtgf/2026-11/10/article_2026111021184532076.html">公司三季报说明会</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html">国家统计局 11 月 CPI 分类表</a></p></section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2><p>贵州茅台酒股份有限公司发行上海证券交易所人民币普通股（600519）。公司生产销售<strong>茅台酒</strong>和<strong>系列酒</strong>，前三季度分别实现收入 1,129.25 亿元和 179.69 亿元。本期两类产品给出的信号不同：飞天流通报价持平，系列酒中一款王子酒的线上标价下调。</p><div class="summary-grid"><div class="summary-item"><div class="label">A 股收盘</div><div class="value">1,523.00 元</div><small>12 月 9 日，日涨 1.40%</small></div><div class="summary-item"><div class="label">总市值</div><div class="value">1.90 万亿元</div><small>总股本 12.5008 亿股</small></div><div class="summary-item"><div class="label">滚动市盈率</div><div class="value">23.17 倍</div><small>近五年日频 42.16% 分位</small></div><div class="summary-item"><div class="label">滚动归母净利润</div><div class="value">821.61 亿元</div><small>截至 2026 年第三季度</small></div><div class="summary-item"><div class="label">已派股息率</div><div class="value">3.41%</div><small>过去十二个月，税前</small></div><div class="summary-item"><div class="label">中期分红方案</div><div class="value">25.60 元/股</div><small>董事会已通过，实施日待公告</small></div></div><figure class="chart"><figcaption class="chart-title">12 月 1 日至 9 日的 A 股收盘价（元/股）</figcaption><svg aria-label="收盘价从1481.06元升至1523元，12月7日收1532.88元" role="img" viewbox="0 0 580 172"><line stroke="#d4e3d8" x1="62" x2="521" y1="120.5" y2="120.5"></line><text text-anchor="end" x="53" y="124.5">1480</text><line stroke="#d4e3d8" x1="62" x2="521" y1="91.5" y2="91.5"></line><text text-anchor="end" x="53" y="95.5">1500</text><line stroke="#d4e3d8" x1="62" x2="521" y1="62.5" y2="62.5"></line><text text-anchor="end" x="53" y="66.5">1520</text><line stroke="#d4e3d8" x1="62" x2="521" y1="33.5" y2="33.5"></line><text text-anchor="end" x="53" y="37.5">1540</text><polyline fill="none" points="64,118.96 120,117.92 176,113.25 232,72.65 400,43.82 456,88.60 512,58.15" stroke="#2d6a4f" stroke-width="3.5"></polyline><circle cx="64" cy="118.96" fill="#2d6a4f" r="4"><title>12 月 1 日，1,481.06 元</title></circle><text text-anchor="middle" x="64" y="158">12/01</text><text font-weight="bold" text-anchor="middle" x="64" y="109.0">1,481.06</text><circle cx="120" cy="117.92" fill="#2d6a4f" r="4"><title>12 月 2 日，1,481.78 元</title></circle><circle cx="176" cy="113.25" fill="#2d6a4f" r="4"><title>12 月 3 日，1,485.00 元</title></circle><circle cx="232" cy="72.65" fill="#2d6a4f" r="4"><title>12 月 4 日，1,513.00 元</title></circle><text text-anchor="middle" x="232" y="158">12/04</text><circle cx="400" cy="43.82" fill="#2d6a4f" r="4"><title>12 月 7 日，1,532.88 元</title></circle><text text-anchor="middle" x="400" y="158">12/07</text><text font-weight="bold" text-anchor="middle" x="400" y="33.8">1,532.88</text><circle cx="456" cy="88.60" fill="#2d6a4f" r="4"><title>12 月 8 日，1,502.00 元</title></circle><circle cx="512" cy="58.15" fill="#2d6a4f" r="4"><title>12 月 9 日，1,523.00 元</title></circle><text text-anchor="middle" x="512" y="158">12/09</text><text font-weight="bold" text-anchor="middle" x="512" y="48.2">1,523.00</text></svg></figure><p class="references"><a href="https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600519">上交所证券资料</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=sh600519,day,2026-11-30,2026-12-09,15">腾讯不复权日线</a> · <a href="https://quoteimg.cfi.cn/quote.aspx?contenttype=outline&amp;jzrq=&amp;stockid=1243">12 月 9 日收盘交叉核对</a> · <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/600519_20261128_3ZUX.pdf">上交所中期分配方案原件</a></p></section>
+<section class="card" id="business"><h2>三、商业模式</h2><h3>3.1 茅台酒贡献多少收入和毛利</h3><p>飞天与年份、精品等产品归入茅台酒；茅台王子酒、茅台 1935 等归入系列酒。三季报只按产品披露收入。最近完整年度的收入和成本可以用来衡量两条产品线对利润的不同影响。</p><div class="table-wrap"><table><thead><tr><th scope="col">产品档次</th><th scope="col">2025 年收入（亿元）</th><th scope="col">毛利率</th><th scope="col">酒类收入占比</th><th scope="col">酒类毛利占比</th></tr></thead><tbody><tr><th scope="row">茅台酒</th><td>1,465.00</td><td>93.53%</td><td>86.80%</td><td>89.0%</td></tr><tr><th scope="row">其他系列酒（年报项目名）</th><td>222.75</td><td>76.11%</td><td>13.20%</td><td>11.0%</td></tr></tbody></table></div><p>系列酒在 2025 年贡献约 11% 的酒类毛利。调价集中在其中一款产品，影响大小取决于该款收入权重、销量弹性及经销合同结算价。三季报未细分到单品。</p><h3>3.2 五年的生产周期与一个季度的销售节奏</h3><p>年报披露茅台酒从生产到出厂至少五年，勾兑还需不同年份和轮次的基酒。2025 年末酒类库存中，半成品酒（含基础酒）31.52 万吨，已包装成品酒 2.48 万吨。王莉在 11 月 10 日现场答复中表示，2027 生产年度下沙已结束，本轮未新增茅台酒基酒产能。当期成品可使用往年陈酿，新增基酒产能与下一季成品销量之间隔着贮存和勾兑。厂内库存主要承载陈酿环节，经销商库存则取决于进货、售出和退货，两本账要分开看。</p><p>长期工艺和产区约束使优质供给难以迅速复制。消费者是否愿意持续承担品牌溢价，则可由同规格成交价、复购及单位销售费用验证。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%BB%E8%A6%81%E7%BB%8F%E8%90%A5%E6%95%B0%E6%8D%AE%E5%85%AC%E5%91%8A_2026-10-31.pdf">三季度主要经营数据公告</a> · <a href="https://www.moutai.com.cn/mtgf/2026-11/10/article_2026111021184532076.html">公司三季报说明会</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E9%85%92%E5%B8%82%E5%9C%BA%E5%8C%96%E8%BF%90%E8%90%A5%E6%96%B9%E6%A1%88_2026-01-14.pdf">2026 年市场化运营方案董事会决议</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a></p></section>
+<section class="card" id="core-metric"><h2>四、飞天价盘、王子酒调价与现金股息</h2><h3>4.1 飞天散瓶一周持平，原箱每瓶较前日低 10 元</h3><div class="table-wrap"><table><thead><tr><th scope="col">53 度 500 毫升、2026 年产</th><th scope="col">元/瓶</th><th scope="col">谁以这个价格交易</th></tr></thead><tbody><tr><th scope="row">飞天销售合同价</th><td>1,369</td><td>公司 7 月 18 日起执行的合同价</td></tr><tr><th scope="row">飞天 i 茅台零售价</th><td>1,639</td><td>公司公告的平台价，成交量另查</td></tr><tr><th scope="row">飞天散瓶调货参考</th><td>1,670</td><td>百荣 12 月 9 日酒商间报价，与 12 月 1 日相同</td></tr><tr><th scope="row">飞天原箱调货参考（折每瓶）</th><td>1,680</td><td>百荣 12 月 9 日，较 12 月 8 日下调 10 元</td></tr></tbody></table></div><p>3 月 31 日和 7 月 18 日，飞天合同价先后从 1,169 元调至 1,269 元、1,369 元。12 月 1—9 日，百荣已记录的八个日期散瓶均报 1,670 元，12 月 4 日缺记录。12 月 9 日散瓶高出平台价 31 元（1.89%），高出合同价 301 元。进货组合、资金成本、配送与税费尚未扣除。</p><p class="references"><a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%B0%83%E6%95%B4%E9%A3%9E%E5%A4%A9%E8%8C%85%E5%8F%B0%E9%94%80%E5%94%AE%E5%90%88%E5%90%8C%E4%BB%B7%E6%A0%BC_2026-03-31.pdf">3 月飞天调价公告</a> · <a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%B0%83%E6%95%B4%E9%A3%9E%E5%A4%A9%E8%8C%85%E5%8F%B0%E9%94%80%E5%94%AE%E5%90%88%E5%90%8C%E4%BB%B7%E6%A0%BC_2026-07-18.pdf">7 月飞天调价公告</a> · <a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du">百荣当年飞天散瓶调货序列</a> · <a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-yuan-53du">百荣当年飞天原箱调货序列</a></p><h3>4.2 一瓶王子酒降价，要多卖多少才能补回</h3><p>12 月 1 日，i 茅台将 53 度 500 毫升茅台王子酒（酱香经典 2026 版）由 258 元调到 218 元。12 月 4 日，新京报记者向公司客服求证，并观察到部分电商平台的多数报价在 195—210 元。这些报价当天比新挂牌价低 8—23 元。调价前缺少相同门店、相同规格的成交记录，无法量出消费者实际少花了多少钱。</p><p><strong>同一单品在同一渠道全部按挂牌价成交，要维持原销售额，销量需增加 18.35%。</strong>例如原来 100 瓶合计 25,800 元，按 218 元需卖出至少 119 瓶。渠道返利、公司实现价和单瓶成本会改变利润的盈亏平衡点。量的验证应看持续补货和售出，单次促销可提前释放消费。<span class="src-badge src-e">推算</span></p><p class="references"><a href="https://www.nbd.com.cn/articles/2026-12-03/4667029.html">每日经济新闻 12 月 3 日走访</a> · <a href="https://www.bjnews.com.cn/detail/1796386987169558.html">新京报 12 月 4 日询价</a></p><h3>4.3 已到账股息与新分配方案</h3><div class="table-wrap"><table><thead><tr><th scope="col">归属与状态</th><th scope="col">含税每股</th><th scope="col">实施节点</th></tr></thead><tbody><tr><th scope="row">2025 年中期，已派</th><td>23.957 元</td><td>2025 年 12 月 19 日发放</td></tr><tr><th scope="row">2025 年度末期，已派</th><td>28.02423 元</td><td>2026 年 6 月 26 日发放</td></tr><tr><th scope="row">2026 年中期，已审议</th><td>25.60 元</td><td>拟合计 320.02 亿元。11 月 26 日董事会通过，11 月 28 日公告落款</td></tr></tbody></table></div><p>12 月 9 日往前十二个月，实际已派合计 51.98123 元/股。公司 11 月说明会表示拟年内完成本次中期分红；截至本期核验，上交所及巨潮公告尚未列出登记日、除息日或派发日。股东会已授权董事会制定方案。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2025-12-11.pdf">2025 年中期权益分派实施公告</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2026-06-22.pdf">2025 年年度权益分派实施公告</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E5%88%A9%E6%B6%A6%E5%88%86%E9%85%8D%E6%96%B9%E6%A1%88_2026-11-28.pdf">2026 年中期分红方案</a> · <a href="../../../sources/600519/Filings/600519_%E7%AC%AC%E4%BA%94%E5%B1%8A%E8%91%A3%E4%BA%8B%E4%BC%9A2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E5%85%AB%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%86%B3%E8%AE%AE_2026-11-28.pdf">11 月董事会决议</a> · <a href="https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519">上交所公司公告</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E8%AE%B0%E5%BD%95_2026-11-10.html">11 月 10 日说明会集中答复</a></p></section>
+<section class="card" id="financials"><h2>五、最新财务数据</h2><h3>5.1 系列酒支撑三季度收入增量，累计归母利润仍略降</h3><div class="table-wrap"><table><thead><tr><th scope="col">指标（亿元）</th><th scope="col">2025 Q3</th><th scope="col">2026 Q3</th><th scope="col">同比</th><th scope="col">2025 前三季</th><th scope="col">2026 前三季</th><th scope="col">同比</th></tr></thead><tbody><tr><th scope="row">营业收入</th><td>390.64</td><td>402.67</td><td>+3.08%</td><td>1,284.54</td><td>1,309.71</td><td>+1.96%</td></tr><tr><th scope="row">归母净利润</th><td>192.24</td><td>199.51</td><td>+3.78%</td><td>646.27</td><td>644.67</td><td>−0.25%</td></tr><tr><th scope="row">扣非归母净利润</th><td>192.90</td><td>198.61</td><td>+2.96%</td><td>646.81</td><td>643.25</td><td>−0.55%</td></tr><tr><th scope="row">茅台酒收入</th><td>349.24</td><td>352.01</td><td>+0.79%</td><td>1,105.14</td><td>1,129.25</td><td>+2.18%</td></tr><tr><th scope="row">系列酒收入</th><td>41.22</td><td>50.34</td><td>+22.14%</td><td>178.84</td><td>179.69</td><td>+0.47%</td></tr></tbody></table></div><p>两种酒合计的单季收入增加约 11.90 亿元，其中系列酒增加约 9.13 亿元。王子酒调价后能否维持销量，关系到这部分增长的持续性。三季报覆盖到 9 月，12 月的价格调整尚未进入这组数字。</p><p>按合并营业收入与营业成本计算，前三季度毛利率由 91.29% 降至 89.58%。同期销售费用从 44.79 亿元增至 48.31 亿元。王莉在 11 月 10 日现场答复中确认，前三季度产品销售量同比增加，全系产品综合吨酒收入同比下降。第三季度归母利润恢复增长，前三季度的毛利率与渠道获客成本仍需跟踪。</p><figure class="chart"><figcaption class="chart-title">2026 年第三季度酒类收入同比增量来自哪里</figcaption><div aria-label="系列酒占同比增量76.7%，茅台酒占23.3%" class="stacked-bar" role="img"><div class="c-main" style="width:76.7%">系列酒 76.7%</div><div class="c-sub" style="width:23.3%">23.3%</div></div><p class="caveat-inline">系列酒增加 9.13 亿元，茅台酒增加 2.77 亿元。金额取两年各自的三季报减半年报。</p></figure><h3>5.2 销售收现增长 3.41%，合并经营现金流增长 120.07%</h3><p>前三季度销售商品、提供劳务收到的现金从 1,387.92 亿元增至 1,435.23 亿元，合并经营现金净额则从 381.97 亿元增至 840.59 亿元。财务公司收回同业定期存款、吸收集团成员存款的净额发生变化，放大了合并现金流波动。判断消费者是否多买酒，优先核销售收现和酒类收入。</p><div class="table-wrap"><table><thead><tr><th scope="col">监测项</th><th scope="col">2025 年末 → 2026 年 9 月末</th><th scope="col">经济含义与反证</th></tr></thead><tbody><tr><th scope="row">合同负债</th><td>80.07 → 20.84 亿元</td><td>代售保留货权、投放前才收款，都会减少预收。若与此同时售出、补货也下降，应重估需求。</td></tr><tr><th scope="row">应收账款</th><td>0.026 → 3.65 亿元</td><td>管理层解释，自 7 月起平台货款清分延至下一交易日。检查期后回款和逾期账龄。</td></tr><tr><th scope="row">存货</th><td>614.27 → 613.91 亿元</td><td>账面接近持平；年度成品酒和基酒数量有助于识别积压。</td></tr><tr><th scope="row">关联资金与控制权</th><td>集团直接持股 54.50%（9 月末）</td><td>财务公司吸收存款及同业存放 172.72 亿元。观察关联方资金调度、风险评估与可用于派息的现金。</td></tr></tbody></table></div><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2025-10-30.pdf">2025 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-15.pdf">2026 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2025-08-13.pdf">2025 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%BB%E8%A6%81%E7%BB%8F%E8%90%A5%E6%95%B0%E6%8D%AE%E5%85%AC%E5%91%8A_2026-10-31.pdf">三季度主要经营数据公告</a> · <a href="https://www.moutai.com.cn/mtgf/2026-11/10/article_2026111021184532076.html">公司三季报说明会</a> · <a href="https://roadshow.sseinfo.com/activityDetails/43129">上证路演中心现场问答</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a></p></section>
+<section class="card" id="channels"><h2>六、渠道重构与产品分化</h2><h3>6.1 平台收入增加 458.71 亿元，全渠道增加 24.96 亿元</h3><div class="chart"><div class="chart-title">主营业务各渠道收入（亿元）<span class="src-badge src-e">推算</span></div><div class="chart-legend"><span><i style="background:var(--accent)"></i>i 茅台</span><span><i style="background:#9ec3ad"></i>其他直销</span><span><i style="background:#ead6b9"></i>批发代理</span></div><svg aria-label="前三季度各渠道收入对比，i茅台增长361.4%，其他直销下降64.5%，批发代理下降21.6%" role="img" viewbox="0 0 640 288"><line stroke="var(--border)" x1="62" x2="588" y1="235.0" y2="235.0"></line><text fill="var(--text-secondary)" font-size="13" text-anchor="end" x="55" y="240.0">0</text><line stroke="var(--border)" x1="62" x2="588" y1="184.2" y2="184.2"></line><text fill="var(--text-secondary)" font-size="13" text-anchor="end" x="55" y="189.2">350</text><line stroke="var(--border)" x1="62" x2="588" y1="133.5" y2="133.5"></line><text fill="var(--text-secondary)" font-size="13" text-anchor="end" x="55" y="138.5">700</text><line stroke="var(--border)" x1="62" x2="588" y1="82.8" y2="82.8"></line><text fill="var(--text-secondary)" font-size="13" text-anchor="end" x="55" y="87.8">1,050</text><line stroke="var(--border)" x1="62" x2="588" y1="32.0" y2="32.0"></line><text fill="var(--text-secondary)" font-size="13" text-anchor="end" x="55" y="37.0">1,400</text><rect fill="var(--accent)" height="18.4" rx="1" width="110" x="118" y="216.6"></rect><rect fill="#9ec3ad" height="62.2" rx="1" width="110" x="118" y="154.4"></rect><rect fill="#ead6b9" height="105.6" rx="1" width="110" x="118" y="48.8"></rect><rect fill="var(--accent)" height="84.9" rx="1" width="110" x="412" y="150.1"></rect><rect fill="#9ec3ad" height="22.1" rx="1" width="110" x="412" y="128.0"></rect><rect fill="#ead6b9" height="82.8" rx="1" width="110" x="412" y="45.2"></rect><line stroke="var(--text-muted)" stroke-dasharray="4 4" stroke-width="1.1" x1="228" x2="412" y1="216.60" y2="150.08"></line><line stroke="var(--text-muted)" stroke-dasharray="4 4" stroke-width="1.1" x1="228" x2="412" y1="154.44" y2="128.03"></line><line stroke="var(--text-muted)" stroke-dasharray="4 4" stroke-width="1.1" x1="228" x2="412" y1="48.82" y2="45.20"></line><text fill="#fff" font-size="15" font-weight="700" text-anchor="middle" x="173" y="230.6">126.9</text><text fill="var(--text-primary)" font-size="15" font-weight="700" text-anchor="middle" x="173" y="190.3">428.6</text><text fill="var(--text-primary)" font-size="15" font-weight="700" text-anchor="middle" x="173" y="106.4">728.4</text><text fill="var(--text-secondary)" font-size="15" text-anchor="middle" x="173" y="258">2025 年 1—9 月</text><text fill="var(--text-muted)" font-size="13" text-anchor="middle" x="173" y="278">合计 1,284.0</text><text fill="#fff" font-size="15" font-weight="700" text-anchor="middle" x="467" y="197.3">585.6</text><text fill="var(--text-primary)" font-size="15" font-weight="700" text-anchor="middle" x="467" y="143.9">152.1</text><text fill="var(--text-primary)" font-size="15" font-weight="700" text-anchor="middle" x="467" y="91.4">571.2</text><text fill="var(--text-secondary)" font-size="15" text-anchor="middle" x="467" y="258">2026 年 1—9 月</text><text fill="var(--text-muted)" font-size="13" text-anchor="middle" x="467" y="278">合计 1,308.9</text><text fill="var(--text-primary)" font-size="16" font-weight="700" text-anchor="middle" x="320" y="214.2">+361.4%</text><text fill="var(--text-primary)" font-size="16" font-weight="700" text-anchor="middle" x="320" y="167.3">-64.5%</text><text fill="var(--text-primary)" font-size="16" font-weight="700" text-anchor="middle" x="320" y="99.1">-21.6%</text></svg></div><details class="evidence"><summary>查看渠道图表数值（亿元）</summary><div class="table-wrap"><table><thead><tr><th scope="col">年份（1—9 月）</th><th scope="col">i 茅台</th><th scope="col">其他直销</th><th scope="col">批发代理</th></tr></thead><tbody><tr><th scope="row">2025 年</th><td>126.92</td><td>428.64</td><td>728.42</td></tr><tr><th scope="row">2026 年</th><td>585.62</td><td>152.11</td><td>571.20</td></tr></tbody></table></div></details><p>前三季度 i 茅台酒类不含税收入由 126.92 亿元增至 585.62 亿元。同期其他直销减少 276.52 亿元、批发代理减少 157.22 亿元。加总后酒类主营收入增长约 1.94%。消费者把原本在线下买的一瓶酒转到平台，也会推高平台收入。要辨认新增需求，必须看全渠道销量。</p><p>直销收入含 i 茅台，直销占酒类主营收入的比例由 43.27% 升至 56.36%。公司披露国内经销商前三季度新增 220 家、减少 288 家，期末 2,285 家，变动主要来自系列酒；国外酒类收入 16.41 亿元，占比 1.25%。从收入分布看，近期渠道变化对报表的影响主要取决于国内消费。</p><h3>6.2 门店的货权和获客方式同时改变</h3><p>董事会年初通过市场化运营方案，经销商买断的货物发生物权转移；代售和寄售保留货权，由公司按服务和成本确定佣金。余思明在 11 月现场说明，4 月起收取代售履约保证金使其他应付款上升。两种模式下，酒从库房进入门店，对预收、库存和收入确认的含义不同。</p><p>12 月 3 日，茅台集团在博鳌再次披露 i 茅台累计用户突破一亿，提出强化会员服务。累计用户可以衡量历史触达，尚缺当期付费人数、复购率与客单价。11 月底上架的五星与飞天同处 1,600 元价格带，合计售量能进一步检验平台是否增加了需求。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2025-10-30.pdf">2025 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%BB%E8%A6%81%E7%BB%8F%E8%90%A5%E6%95%B0%E6%8D%AE%E5%85%AC%E5%91%8A_2026-10-31.pdf">三季度主要经营数据公告</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E9%85%92%E5%B8%82%E5%9C%BA%E5%8C%96%E8%BF%90%E8%90%A5%E6%96%B9%E6%A1%88_2026-01-14.pdf">2026 年市场化运营方案董事会决议</a> · <a href="https://www.moutai.com.cn/mtgf/2026-12/03/article_2026120319344679673.html">茅台集团博鳌发言</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/849310980222/index.phtml">华创证券个股报告</a></p></section>
+<section class="card" id="policy"><h2>七、政策风险</h2><div class="table-wrap"><table><thead><tr><th scope="col">事项</th><th scope="col">已核实的条款或阶段</th><th scope="col">影响与验证</th></tr></thead><tbody><tr><th scope="row">公务接待工作餐｜直接约束</th><td>2025 年修订的《党政机关厉行节约反对浪费条例》第二十三条要求适用机关的国内公务接待工作餐不上酒。</td><td>对适用场景约束强。上市公司未单列公务需求，观察其他场景的复购与销售。</td></tr><tr><th scope="row">消费税申报｜已实施</th><td>税务总局 2026 年第 9 号公告自 6 月 1 日起实施，新增白酒消费税计算明细表、生产企业关联销售单位信息报告表。</td><td>对关联分销有直接申报要求。核对税金及附加率、产品结构和计税依据；新表本身未规定调高税率。</td></tr><tr><th scope="row">扩大内需｜政策方向</th><td>12 月 7 日中央政治局会议讨论 2027 年经济工作，提出突出扩大内需和就业优先。</td><td>即时传导弱。收入和消费意愿改善才可能带动宴请、礼赠、自饮，观察烟酒零售、终端销量与回款。</td></tr></tbody></table></div><p>近期首先影响公司的是哪些消费场景可以用酒，以及成交后能否收款；宏观政策对销量的影响须由终端交易检验。</p><p class="references"><a href="https://www.beijing.gov.cn/ywdt/dzyjs/202505/t20250519_4091780.html">《党政机关厉行节约反对浪费条例》第二十三条</a> · <a href="https://fgk.chinatax.gov.cn/zcfgk/c100012/c5249181/content.html">税务总局 2026 年第 9 号公告</a> · <a href="https://www.miit.gov.cn/xwfb/szyw/art/2026/art_156184f11a894e8d8d7567456e108b58.html">12 月 7 日中央政治局会议</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965839.html">国家统计局 10 月零售表</a></p></section>
+<section class="card" id="valuation"><h2>八、估值分析</h2><h3>8.1 现价对应近五年第 42 百分位</h3>
+<p>12 月 9 日收盘 1,523.00 元，总市值 19,038.74 亿元。过去四季归母净利润 821.61 亿元，对应滚动市盈率 <strong>23.17 倍</strong>。近五年 1,212 个交易日中，有 511 日的倍数低于或等于当前水平，分位为 42.16%，中位数为 25.84 倍，第 90 百分位为 42.03 倍。12 月 1 日以同一方法回看五年，分位为 37.38%。这段时间两次估值使用同一份季报，变化来自股价与滚动观察窗口。<a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&amp;columns=TRADE_DATE%2CPE_TTM&amp;filter=%28SECURITY_CODE%3D%22600519%22%29%28TRADE_DATE%3E%3D%272021-12-01%27%29%28TRADE_DATE%3C%3D%272026-12-09%27%29&amp;pageSize=2000&amp;sortTypes=1&amp;sortColumns=TRADE_DATE&amp;source=WEB&amp;client=WEB">东方财富日频市盈率</a> · <a href="https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=sh600519,day,2026-11-30,2026-12-09,15">腾讯未复权日线</a></p>
+<div class="chart"><p class="chart-title">同日白酒企业滚动市盈率 <small>12 月 9 日，倍</small></p><div class="bar-row"><span class="bar-label">五粮液</span><div class="bar-track"><div class="bar-fill" style="width:81.73%;background:#81a897"></div></div><span class="bar-value">24.52×</span></div><div class="bar-row"><span class="bar-label">贵州茅台</span><div class="bar-track"><div class="bar-fill" style="width:77.23%;background:var(--accent)"></div></div><span class="bar-value">23.17×</span></div><div class="bar-row"><span class="bar-label">泸州老窖</span><div class="bar-track"><div class="bar-fill" style="width:75.43%;background:#81a897"></div></div><span class="bar-value">22.63×</span></div><div class="bar-row"><span class="bar-label">山西汾酒</span><div class="bar-track"><div class="bar-fill" style="width:66.80%;background:#81a897"></div></div><span class="bar-value">20.04×</span></div></div>
+<p>四家公司中，五粮液为 24.52 倍，山西汾酒为 20.04 倍。比较相近倍数的公司时，还要看各自酒类收入、毛利与回款能否同步。茅台按三季末归母净资产计算的市净率为 7.02 倍，按过去四季营业收入 1,713.55 亿元计算的市销率为 11.11 倍。若将未来利润年增速设为 3% 或 6%，按 23.17 除以增长率的百分数，PEG 分别为 7.72 或 3.86；两组增速只用于检验 PEG 对增长假设的敏感度。<a href="https://qt.gtimg.cn/q=sh600519,sz000858,sz000568,sh600809">同批行情</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">三季报</a></p>
+<h3>8.2 已派股息与融资成本</h3>
+
+<p>公司 2026 年中期已审议每股 25.60 元分配方案，核算已派股息以实施公告的发放日为准。若以 75% 派息，覆盖上述利息需要年归母净利润约 710.78 亿元。公司公布的 75% 分红下限覆盖 2024—2026 年度，后续年度仍待披露。<a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E5%88%A9%E6%B6%A6%E5%88%86%E9%85%8D%E6%96%B9%E6%A1%88_2026-11-28.pdf">中期分配方案</a> · <a href="https://www.moutai.com.cn/mtjt/2024-11/27/article_2024112721203337241.html">股东大会分红规划</a></p>
+<h3>8.3 股东将来要收到多少分红</h3>
+<p>沿用上期的人民币股息模型，假设未来五个年末各派 52 元/股，股权回报要求为 8%，第六年起股息每年增长 3%。要使这些股息的现值等于 1,523 元，第六年每股股息需达到 <strong>96.64 元</strong>。以股本不变、届时派息率 75% 计，归母净利润需达 <strong>1,611 亿元</strong>，约为目前滚动利润的 1.96 倍。若前五年股息已随利润增长，后续所需水平会下降。模型中的增长和回报要求均为研究假设。<span class="src-badge src-e">推算</span></p>
+<div class="table-scroll"><table><thead><tr><th>股权回报要求</th><th>永续增长 2%</th><th>永续增长 3%</th><th>永续增长 4%</th></tr></thead><tbody><tr><td>7%</td><td>1,531</td><td>1,225</td><td>919</td></tr><tr><td>8%</td><td>1,933</td><td>1,611</td><td>1,289</td></tr><tr><td>9%</td><td>2,371</td><td>2,032</td><td>1,694</td></tr></tbody></table></div>
+<p>表内为第六年所需归母净利润，单位为亿元。回报要求与永续增速的差距越大，同一现价要求的未来分红越高。要检验分红能否持续增长，逐年可查终端销量与实际售价、销售收现扣除税费和扩建支出后的余额，以及董事会将多少可分配利润留给股东。</p>
+<h3>8.4 企业自由现金流对应的收入门槛</h3>
+<p>再从合并企业自由现金流（FCFF）观察经营端。假设前五年每年自由现金流等于过去四季营业收入的 40%（685.42 亿元），人民币资本成本取 8%，永续增长率取 3%。第六年所需自由现金流为 <strong>1,204.62 亿元</strong>。若届时现金流占营业收入 40%，所需营业收入为 3,012 亿元，对过去四季收入的六年复合增速为 9.85%；若占比提升到 45%，收入门槛为 2,677 亿元，对应增速降至 7.72%。前三季度营业收入同比增长 1.96%，检验上述路径要同时看酒类销量、单位收入、费用与扩产支出。<span class="src-badge src-e">推算</span></p><details><summary>企业价值与两种现金流模型的复算口径</summary><p>以 9 月末少数股东权益账面值 92.17 亿元近似其市值，加入长期租赁负债和一年内到期非流动负债合计 2.62 亿元。长短期借款和应付债券期末均无余额。基准将 499.27 亿元货币资金和财务公司拆出资金等留作经营资产，超额现金及其他非经营资产扣减额设为零。吸收存款及同业存放 172.72 亿元随财务业务计入营运，未重复列为融资。由此企业价值为 19,133.53 亿元。若另有 200 亿元现金可分配且不影响模型中的经营现金流，第六年现金流门槛降至 1,189.92 亿元。财务子公司的监管与资金需求、少数权益市值和正常化现金流各有估计误差。<a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">三季报第 5—8 页</a></p><p>企业口径以企业价值扣除前五年 FCFF 现值的余额，乘以 (1＋资本成本)⁵ 和（资本成本－永续增速），得到第六年 FCFF；用它除以稳态现金流率得到第六年收入。股息口径把企业价值换为每股现价，显式期现金换为每股股息，折现率换为股权回报要求，得到第六年股息，再乘股数并除以派息率换算归母利润。两套结果分别检验经营与分配假设。</p></details>
+</section>
+<section class="card" id="bull-bear"><h2>九、多空核心分歧</h2><div class="two-col"><div class="box-green"><h4>支持需求改善的依据</h4><ul><li><strong>巴菲特的定价权视角。</strong>飞天两次调高合同价后，散瓶调货价仍高于合同价和平台价；较长的生产周期限制了同规格供给。</li><li><strong>费雪的渠道调查。</strong>官方零售渠道缩小与外部报价的距离，消费者更容易比较和购买真品。销售收现同比增长提供了可核验的支撑。</li><li><strong>格雷厄姆的现金回报视角。</strong>已派税前股息率 3.41%，当期分红方案有金额与股本依据。</li></ul></div><div class="box-red"><h4>支持谨慎解释的依据</h4><ul><li><strong>品牌之间有差异。</strong>王子酒同款在部分电商平台仍报 195—210 元。按原标价销售的单品，降价后需要更多销量维持销售额。</li><li><strong>马克斯的周期视角。</strong>厂家控制供给也能稳定报价。平台扩张同时伴随线下收入减少，尚缺终端成交量和复购。</li><li><strong>盈利和派息都有条件。</strong>吨酒收入和毛利率下降；2024—2026 年派息规划即将到期，下一周期比例仍待正式公告。</li></ul></div></div><p><strong>分歧落在客户第二次买酒时。</strong>若促销后仍出现重复购买，飞天和五星合计销量、系列酒售价与回款能共同验证新增需求；若平台收入增加而全渠道收入、毛利和回款走弱，更多收入可能来自渠道迁移。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du">百荣当年飞天散瓶调货序列</a> · <a href="https://www.bjnews.com.cn/detail/1796386987169558.html">新京报 12 月 4 日询价</a> · <a href="../../../sources/600519/Filings/600519_2024%E8%87%B32026%E5%B9%B4%E5%BA%A6%E7%8E%B0%E9%87%91%E5%88%86%E7%BA%A2%E5%9B%9E%E6%8A%A5%E8%A7%84%E5%88%92_2024-08-09.pdf">2024—2026 年现金分红回报规划</a></p></section>
+<section class="card" id="analysts"><h2>十、券商分析师全景</h2><div class="table-wrap"><table><thead><tr><th scope="col">样本与日期</th><th scope="col">可核验观点或预测</th><th scope="col">与本期数据的关系</th></tr></thead><tbody><tr><th scope="row">华创证券 · 11 月 29 日个股报告</th><td>维持 2026／2027 年 EPS 67.74／70.77 元，维持“强推”及机构目标价 2,030 元。</td><td>上期已纳入。其观点是飞天量价改善、系列酒经营向好；王子酒最新售价要求重验后一个判断。</td></tr><tr><th scope="row">中信建投 · 11 月 29 日个股报告</th><td>2026／2027 年 EPS 66.66／71.22 元。</td><td>本期收盘对应其 2026 年预测约 22.85 倍。与华创模型的差异可通过四季度实际归母利润检验。</td></tr><tr><th scope="row">申万宏源 · 12 月 6 日行业周报</th><td>吕昌、周缘、王子昂认为，稳定盈利与回报预期可先推升头部企业估值；文中引用 12 月 4 日万得 2026／2027 年预期 P/E 约 23／21 倍。</td><td>新增行业观点；该周报未给出相对前版的茅台 EPS 调整额。</td></tr><tr><th scope="row">长桥 · 12 月 8 日汇总</th><td>平台列 23 位分析师，17 位“强烈买入”、5 位“买入”、1 位“持有”。</td><td>各机构预测日期不一，评级分布只作截面。</td></tr></tbody></table></div><p>近期能核实的是行业研究对估值的讨论，以及个股报告中维持的盈利预测。要判断有多少机构上修盈利，仍需逐家比较同一分析师对同一财年的前后预测。</p><p class="references"><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/849310980222/index.phtml">华创证券个股报告</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849297670589/index.phtml">中信建投个股报告</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/849889352400/index.phtml">申万宏源 12 月 6 日行业周报</a> · <a href="https://longbridge.com/zh-CN/quote/600519.SH">长桥汇总的 12 月 8 日机构评级</a></p></section>
+<section class="card" id="community"><h2>十一、雪球与个人投资者讨论</h2><p>近七天（12 月 3—9 日）可核的一组雪球讨论中，12 月 6 日「大道徐来」把龙头酒企的现金派息和分红再投资作为长期回报来源；同帖回复分别质疑派息能否持续、饮酒人群是否变化。讨论涉及多家酒企，茅台的历史派息可用两次实施公告单独复核。</p><p>此前 30 天（11 月 3 日—12 月 2 日），11 月 22 日一位雪球作者认为茅台正回归商品属性；其引用的前一日帖子讨论了部分产品全天补货与代售价格调整。以贵州茅台、飞天散瓶、王子酒、i 茅台和证券代码检索，两窗均缺足量独立原帖；微博未取得足以复核的同期观点。能观察到不同投资者关心的变量，无法由此估计多空比例或情绪转向。</p><p class="references"><a href="https://www.xueqiu.com/7163602268/419993454">雪球「大道徐来」原帖及回复</a> · <a href="https://www.xueqiu.com/7663712384/418006255">雪球 11 月 22 日讨论</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2025-12-11.pdf">2025 年中期权益分派实施公告</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2026-06-22.pdf">2025 年年度权益分派实施公告</a></p></section>
+<section class="card" id="market-expectations"><h2>十二、市场预期发生了什么变化</h2><p class="market-mobile-summary">12 月 9 日飞天散瓶调货价仍为 1,670 元，与 12 月 1 日持平。12 月 4 日媒体核实，i 茅台上王子酒（酱香经典 2026 版）已从 258 元调至 218 元。报价企稳能否转成需求回升，仍缺全渠道销量和复购数据；11 月全国酒类消费价格同比仍降 3.1%。后续看飞天与五星合计售量、王子酒补货、年报系列酒毛利率和销售收现。 <a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du">百荣当年飞天散瓶调货序列</a> · <a href="https://www.bjnews.com.cn/detail/1796386987169558.html">新京报 12 月 4 日询价</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html">国家统计局 11 月 CPI 分类表</a></p><h3>12.1 上期的飞天判断得到价格支持，系列酒新增降价证据</h3><p><strong>上期对照。</strong>12 月 1 日报告以散瓶 1,670 元、平台 1,639 元和五星上架价 1,629 元为基线，提出同价带供给增加后，应看两品合计售出量。12 月 1—9 日有记录的八次百荣散瓶报价均为 1,670 元。另一条酒商序列在 12 月 8 日从 1,680 降至 1,675 元，显示来源之间存在差别。两组都缺成交量。</p><p><strong>新增至本期的证据。</strong>12 月 3 日每经报道平台在 12 月 1 日调整王子酒酱香经典 2026 版标价，12 月 4 日新京报又向公司客服核实。酒业分析师蔡学飞向每经表示，调整有助于官方价贴近真实交易水平。结合截至 9 月的数据，系列酒贡献约四分之三的单季酒类收入增量，因而渠道能否通过增量销售消化本次调价，会影响对该增速持续性的判断。</p><p><strong>反证与跟踪指标。</strong>新京报观察到部分平台多数报价低于新标价。若实际售价原已接近 200 元，官方降价对多数交易的边际影响可能较小；同一渠道若原先全部按 258 元成交、调价后全部按 218 元成交，且退货和返利不变，销量增幅不到 18.35% 就会使该单品销售额减少。下一步核验同款实际售价、春节前补货、全渠道销量及毛利。</p><p class="references"><a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du">百荣当年飞天散瓶调货序列</a> · <a href="https://www.jiucankao.com/hqbaijiu/2362.html">酒业参考报 12 月 8 日行情</a> · <a href="https://www.nbd.com.cn/articles/2026-12-03/4667029.html">每日经济新闻 12 月 3 日走访</a> · <a href="https://www.bjnews.com.cn/detail/1796386987169558.html">新京报 12 月 4 日询价</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%BB%E8%A6%81%E7%BB%8F%E8%90%A5%E6%95%B0%E6%8D%AE%E5%85%AC%E5%91%8A_2026-10-31.pdf">三季度主要经营数据公告</a></p><h3>12.2 股价和估值上移，酒类价格与盈利预期尚未同步</h3><p>12 月 1—9 日，贵州茅台收盘价上涨 2.83%，滚动归母利润分母仍为 821.61 亿元。上期引用的华创证券个股报告维持盈利预测；新增的申万宏源 12 月 6 日周报强调，估值有可能先于实际盈利改善。现有资料支持倍数上移，未能确认市场一致上调 2026 年盈利。</p><p>国家统计局 12 月 9 日发布的 11 月酒类 CPI 环比持平、同比下降 3.1%；10 月分别为下降 0.1%、下降 3.1%。这是全国酒类消费价格；10 月限额以上单位烟酒类零售额同比增长 2.5% 则含烟草和销量影响。两组数衡量不同问题。12 月 15 日按统计局日程核 11 月零售数据，飞天终端需求仍要靠公司与渠道的售出数据。</p><p class="references"><a href="https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=sh600519,day,2026-11-30,2026-12-09,15">腾讯不复权日线</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/849889352400/index.phtml">申万宏源 12 月 6 日行业周报</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/849310980222/index.phtml">华创证券个股报告</a> · <a href="https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html">国家统计局 10 月 CPI 分类表</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html">国家统计局 11 月 CPI 分类表</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965839.html">国家统计局 10 月零售表</a> · <a href="https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html">国家统计局发布日程</a></p><h3>12.3 回报规划已有期限，下一期派息仍待决定</h3><p>上期已确认 25.60 元中期方案，本周未检得实施公告。新纳入研究的历史证据来自 11 月 10 日上证路演现场：王莉表示 2027—2029 年市值管理整体方案已完成系统论证、在履行程序。2024—2026 年每年现金分红至少占当年归母净利润 75% 的规划有明确适用期。若新规划改变派息比例，同一利润可支持的股东现金和估值反推门槛都会变化。下一节点为权益分派实施公告及新规划正式条款。</p><p>覆盖缺口包括全国同规格终端销量及库存天数、线上线下去重的复购、单品合同结算价，以及可匹配到同一机构的最新预测版本。多家媒体转述同一次调价、同一公告两地刊载，分别只作一个事件。</p><p class="references"><a href="https://roadshow.sseinfo.com/activityDetails/43129">上证路演中心现场问答</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="../../../sources/600519/Filings/600519_2024%E8%87%B32026%E5%B9%B4%E5%BA%A6%E7%8E%B0%E9%87%91%E5%88%86%E7%BA%A2%E5%9B%9E%E6%8A%A5%E8%A7%84%E5%88%92_2024-08-09.pdf">2024—2026 年现金分红回报规划</a> · <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/600519_20261128_3ZUX.pdf">上交所中期分配方案原件</a> · <a href="https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519">上交所公司公告</a> · <a href="https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600519&amp;stockCode=600519">巨潮公告目录</a></p></section>
+<section class="card" id="conclusion"><h2>十三、综合判断框架</h2><p><strong>飞天报价持平，系列酒需要用销量证明调价效果。</strong>截至三季度，公司已经卖出更多酒，但每吨收入下降。四季度若归母净利润达到约 178.53 亿元，全年可与上年持平；收现及毛利率将说明这部分盈利由什么支撑。</p><h3>13.1 上期观察项逐项复核</h3><div class="table-wrap"><table><thead><tr><th scope="col">12 月 1 日观察项</th><th scope="col">12 月 9 日判断</th><th scope="col">下一份可改变判断的证据</th></tr></thead><tbody><tr><th scope="row">飞天价差是否扩大</th><td>持平。百荣散瓶高于平台 31 元，与 12 月 1 日相同。</td><td>同规格同源调货、分渠道实际成交量及批价持续性。</td></tr><tr><th scope="row">五星上架能否拓展需求</th><td>待验证。相近价带增加一款产品，暂无两品合计终端实销量。</td><td>春节备货期两品合计售量、重复购买与持续补货。</td></tr><tr><th scope="row">四季度盈利能否修复</th><td>未到财报节点。王子酒单品降价，前三季公司综合吨酒收入同比下降。</td><td>2026 Q4 归母约 178.53 亿元（同比约 +0.90%）是全年持平门槛，同时核系列酒收入、毛利和收现。</td></tr><tr><th scope="row">中期分红能否落地</th><td>金额已审议；截至 12 月 9 日仍待实施安排。</td><td>年内按公告核登记、除息、派发日；随后核 2027 年起规划。</td></tr></tbody></table></div><h3>13.2 四种经营情景</h3><div class="table-wrap"><table><thead><tr><th scope="col">情景</th><th scope="col">销售端信号</th><th scope="col">财务验证</th></tr></thead><tbody><tr><th scope="row">真实需求改善</th><td>同规格价格稳定、飞天与五星合计销量上升，王子酒持续补货。</td><td>销售收现和酒类收入同步增长，毛利率企稳。</td></tr><tr><th scope="row">渠道迁移继续</th><td>i 茅台份额提高，其他直销和批发代理继续减少。</td><td>平台收入增长远高于全渠道，新增销售费用影响利润。</td></tr><tr><th scope="row">以量补价</th><td>王子酒同口径销量上升，价格仍低于调整前。</td><td>观察单品销售额能否保住，再查系列酒毛利及销售费用。</td></tr><tr><th scope="row">需求转弱</th><td>节后补货持续减弱，飞天散瓶或系列酒实际售价走低。</td><td>季度收现、酒类收入和利润率连续走弱。</td></tr></tbody></table></div><p>品牌溢价、复购与收现持续同向走弱，将削弱定价权判断。衡量机会成本时可比较同币种企业能持续派发的现金；估值纪律可对照近五年滚动市盈率第 90 百分位 42.03 倍。单股和行业占比上限各 35% 属组合纪律，当前持仓占比未纳入本报告。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="https://www.bjnews.com.cn/detail/1796386987169558.html">新京报 12 月 4 日询价</a> · <a href="https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519">上交所公司公告</a></p></section>
+<section class="card" id="notes"><h2>十四、数据说明</h2><h3>14.1 数据口径与方法论</h3><p>财务单位为亿元人民币。滚动四季＝2025 全年＋2026 前三季−2025 前三季。市值使用中期分红公告载明的 10 月末 1,250,081,601 股人民币普通股，未加入假设发行的股数。市净率用 9 月末归母净资产，市销率用营业收入，不含财务公司利息收入。产品、渠道两种分类均以酒类主营收入为分母，i 茅台已计入直销。单季产品收入取各自年度的前三季减半年；表格金额有四舍五入。</p><p class="references"><a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-31.pdf">2026 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-15.pdf">2026 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2025-08-13.pdf">2025 年半年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2025-10-30.pdf">2025 年三季报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-04-17.pdf">2025 年年报</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2025-12-11.pdf">2025 年中期权益分派实施公告</a> · <a href="../../../sources/600519/Filings/600519_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%9D%83%E7%9B%8A%E5%88%86%E6%B4%BE%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A_2026-06-22.pdf">2025 年年度权益分派实施公告</a> · <a href="https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du">百荣当年飞天散瓶调货序列</a> · <a href="https://www.nbd.com.cn/articles/2026-12-03/4667029.html">每日经济新闻 12 月 3 日走访</a></p><p>估值假设、公式和输入可在本页展开或下载。</p><details class="evidence" id="valuation-workpaper"><summary>查看估值底稿与复算公式</summary><pre>{
+  "asset": "贵州茅台 600519.SH",
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "shares_unit": "亿股",
+  "price_unit": "元/股",
+  "price_date": "2026-12-09",
+  "shares_date": "2026-10-31",
+  "financial_period_end": "2026-09-30",
+  "price": 1523.0,
+  "shares": 12.50081601,
+  "net_debt": 94.78994165229999,
+  "cash_flows": [
+    685.4205540318802,
+    685.4205540318802,
+    685.4205540318802,
+    685.4205540318802,
+    685.4205540318802
+  ],
+  "discount_rate": 0.08,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "滚动营业收入": 1713.5513850797004,
+    "三季度营业收入乘四": 1610.6993073824
+  },
+  "steady_margins": [
+    0.4,
+    0.45
+  ],
+  "enterprise_model_basis": {
+    "scope": "人民币合并经营业务，财务公司作为运营业务处理，外部股东权益及租赁类融资单独桥接。模型只作经营门槛敏感性。",
+    "minority_interest_book_proxy": 92.1687648122,
+    "lease_noncurrent": 1.9628970223,
+    "current_noncurrent_liabilities_funding_proxy": 0.6582798178,
+    "reported_short_and_long_borrowings_and_bonds": 0,
+    "excess_cash_assumption": 0,
+    "cash_and_bank_balances_for_reference": 499.2681376981,
+    "financial_company_customer_deposits_operating": 172.7230794465,
+    "loans_to_banks_operating": 1560.5645575074,
+    "other_nonoperating_assets_deducted": 0,
+    "net_claims_formula": "minority_interest_book_proxy + lease_noncurrent + current_noncurrent_liabilities_funding_proxy + borrowings_and_bonds - excess_cash - nonoperating_assets_deducted",
+    "cash_flow_formula": "各年前五年 FCFF 均为过去四季营业收入 × 假设现金流率40%。合并营业收入分母不含财务公司利息收入，FCFF包含其正常营运。",
+    "assumptions": "未单独估计财务公司价值。基准对可分配超额现金与非经营资产均不作扣减。8%名义人民币资本成本和3%永续增长率均为研究情景，8%并非对市场融资成本的测量。",
+    "required_fcff_formula": "(price*shares+net_debt−Σ[FCFF_t/(1+r)^t])*(1+r)^5*(r−g)",
+    "implied_revenue_formula": "year_6_FCFF/steady_cash_margin",
+    "growth_formula": "(year_6_revenue/base_revenue)^(1/6)−1",
+    "sensitivity_excess_cash_200": {
+      "excess_cash": 200,
+      "required_steady_fcff": 1189.924117269701
+    }
+  },
+  "dividend_model": {
+    "role": "主模型，股东现金维度，和企业现金流结果各自使用",
+    "discount_currency": "CNY",
+    "years_1_to_5_dps": [
+      52,
+      52,
+      52,
+      52,
+      52
+    ],
+    "payout_reference": "2024—2026规划为75%下限，远期情景中75%仅为假设",
+    "payout_rate": 0.75,
+    "r": 0.08,
+    "g": 0.03,
+    "year_6_formula": "D6=(P−Σ[D_t/(1+r)^t])*(1+r)^5*(r−g)",
+    "implied_profit_formula": "D6*股本（亿股）/派息率；单位亿元",
+    "baseline": {
+      "r": 0.08,
+      "g": 0.03,
+      "payout": 0.75,
+      "required_year_6_dps": 96.63617055232004,
+      "required_year_6_parent_net_income": 1610.7079839807104
+    },
+    "last_report_same_assumptions": {
+      "r": 0.08,
+      "g": 0.03,
+      "payout": 0.75,
+      "required_year_6_dps": 93.55498957527044,
+      "required_year_6_parent_net_income": 1559.3516153305652
+    },
+    "rate_and_growth_sensitivity": [
+      {
+        "r": 0.07,
+        "g": 0.02,
+        "payout": 0.75,
+        "required_year_6_dps": 91.85239286680502,
+        "required_year_6_parent_net_income": 1530.973151074888
+      },
+      {
+        "r": 0.07,
+        "g": 0.03,
+        "payout": 0.75,
+        "required_year_6_dps": 73.48191429344404,
+        "required_year_6_parent_net_income": 1224.7785208599107
+      },
+      {
+        "r": 0.07,
+        "g": 0.04,
+        "payout": 0.75,
+        "required_year_6_dps": 55.11143572008302,
+        "required_year_6_parent_net_income": 918.5838906449329
+      },
+      {
+        "r": 0.08,
+        "g": 0.02,
+        "payout": 0.75,
+        "required_year_6_dps": 115.96340466278404,
+        "required_year_6_parent_net_income": 1932.8495807768525
+      },
+      {
+        "r": 0.08,
+        "g": 0.03,
+        "payout": 0.75,
+        "required_year_6_dps": 96.63617055232004,
+        "required_year_6_parent_net_income": 1610.7079839807104
+      },
+      {
+        "r": 0.08,
+        "g": 0.04,
+        "payout": 0.75,
+        "required_year_6_dps": 77.30893644185603,
+        "required_year_6_parent_net_income": 1288.5663871845684
+      },
+      {
+        "r": 0.09,
+        "g": 0.02,
+        "payout": 0.75,
+        "required_year_6_dps": 142.24835321148902,
+        "required_year_6_parent_net_income": 2370.960654963089
+      },
+      {
+        "r": 0.09,
+        "g": 0.03,
+        "payout": 0.75,
+        "required_year_6_dps": 121.92715989556203,
+        "required_year_6_parent_net_income": 2032.251989968362
+      },
+      {
+        "r": 0.09,
+        "g": 0.04,
+        "payout": 0.75,
+        "required_year_6_dps": 101.60596657963502,
+        "required_year_6_parent_net_income": 1693.5433249736352
+      }
+    ],
+    "payout_sensitivity": [
+      {
+        "r": 0.08,
+        "g": 0.03,
+        "payout": 0.65,
+        "required_year_6_dps": 96.63617055232004,
+        "required_year_6_parent_net_income": 1858.509212285435
+      },
+      {
+        "r": 0.08,
+        "g": 0.03,
+        "payout": 0.75,
+        "required_year_6_dps": 96.63617055232004,
+        "required_year_6_parent_net_income": 1610.7079839807104
+      },
+      {
+        "r": 0.08,
+        "g": 0.03,
+        "payout": 0.85,
+        "required_year_6_dps": 96.63617055232004,
+        "required_year_6_parent_net_income": 1421.2129270418034
+      }
+    ]
+  },
+  "accounting_bases_yuan": {
+    "parent_income_FY2025": 82320067101.68,
+    "parent_income_9M2026": 64467425981.95,
+    "parent_income_9M2025": 64626746712.18,
+    "revenue_FY2025": 168838102514.79,
+    "revenue_9M2026": 130970743649.04,
+    "revenue_9M2025": 128453707655.86,
+    "parent_equity_2026_09_30": 271204740541.63
+  },
+  "market_ratios": {
+    "market_cap_in_hundred_million_yuan": 19038.742783229998,
+    "ttm_profit_in_hundred_million_yuan": 821.6074637145001,
+    "ttm_revenue_in_hundred_million_yuan": 1713.5513850797004,
+    "PE": 23.172553347015064,
+    "PB": 7.0200626822404475,
+    "PS_operating_revenue": 11.110692652117036,
+    "TTM_formula": "FY2025+9M2026-9M2025",
+    "stock_ratios_formula": "PE/PB/PS分别为总市值除以TTM归母利润、最近季末归母权益、TTM营业收入",
+    "current_PE_field": "PE_TTM",
+    "current_window": [
+      "2021-12-09",
+      "2026-12-09"
+    ],
+    "current_n_le_PE": 511,
+    "current_n_unique_days": 1212,
+    "current_5y_pe_percentile": 0.42161716171617164,
+    "previous_window": [
+      "2021-12-01",
+      "2026-12-01"
+    ],
+    "previous_n_le_PE": 453,
+    "previous_n_unique_days": 1212,
+    "current_window_min_median_p90_max": [
+      17.66162115,
+      25.841905405,
+      42.029548296,
+      54.97429952
+    ],
+    "rank_formula": "窗口内PE_TTM小于或等于当日值的交易日数 ÷ 窗口交易日数。P90按有序样本 (n−1)×0.9 线性插值。"
+  },
+  "paid_dividends": {
+    "2025-12-19": 23.957,
+    "2026-06-26": 28.02423,
+    "paid_dps_12m": 51.98123,
+    "trailing_yield": 0.03413081418253447,
+    "finance_rate": 0.028,
+    "nominal_interest_per_share": 42.644,
+    "parent_income_needed_at_75pct": 710.77973057392,
+    "yield_formula": "滚动已派税前DPS/收盘价；融资利率覆盖所需年归母=收盘价*融资利率*股本/派息率",
+    "unpaid_2026_interim_scheme_excluded": 25.6
+  },
+  "sources": {
+    "close": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=sh600519,day,2026-11-30,2026-12-09,15",
+    "pe_history": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&amp;columns=TRADE_DATE%2CPE_TTM&amp;filter=%28SECURITY_CODE%3D%22600519%22%29%28TRADE_DATE%3E%3D%272021-12-01%27%29%28TRADE_DATE%3C%3D%272026-12-09%27%29&amp;pageSize=2000&amp;sortTypes=1&amp;sortColumns=TRADE_DATE&amp;source=WEB&amp;client=WEB",
+    "peer_quote": "https://qt.gtimg.cn/q=sh600519,sz000858,sz000568,sh600809",
+    "2025_annual": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF",
+    "2026_q3": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+    "2026_interim_dividend_scheme": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692801.PDF",
+    "2025_interim_paid": "https://static.cninfo.com.cn/finalpage/2025-12-11/1224867074.PDF",
+    "2025_final_paid": "https://static.cninfo.com.cn/finalpage/2026-06-22/1225379934.PDF",
+    "dividend_plan": "https://www.moutai.com.cn/mtjt/2024-11/27/article_2024112721203337241.html"
+  },
+  "enterprise_output": {
+    "mode": "enterprise",
+    "currency": "CNY",
+    "amount_unit": "亿元",
+    "enterprise_value": 19133.532724882298,
+    "explicit_fcff_pv": 2736.68552570271,
+    "first_steady_year": 6,
+    "required_steady_fcff": 1204.6173980377012,
+    "margins": [
+      {
+        "fcff_margin": 0.4,
+        "required_revenue": 3011.5434950942526,
+        "cagr_by_base": {
+          "滚动营业收入": 0.09853863292591303,
+          "三季度营业收入乘四": 0.10993048053642296
+        }
+      },
+      {
+        "fcff_margin": 0.45,
+        "required_revenue": 2676.9275511948913,
+        "cagr_by_base": {
+          "滚动营业收入": 0.07718405015263063,
+          "三季度营业收入乘四": 0.08835445070115489
+        }
+      }
+    ]
+  }
+}
+</pre></details><p><a href="#valuation-workpaper" id="download-workpaper">下载估值底稿（JSON）</a></p><h3>14.2 与上期报告的变化</h3><p>上期研究于 12 月 1 日 16:30 定稿。更新至 12 月 9 日收盘，市盈率由 22.53 升至 23.17 倍，实际已派税前股息率由 3.51% 降至 3.41%。新增王子酒调价核验、12 月 9 日酒类 CPI、行业周报与八次百荣报价。上证路演现场回答补足上期只掌握集中答复的缺口。</p><h3>14.3 取数更正记录</h3><p>上期多方论据一处将同日已派股息率写作 3.53%，与其估值表不一致。51.98123 元除以 12 月 1 日收盘 1,481.06 元为 3.51%；本期用同一分子与 12 月 9 日收盘重新计算。历史估值比较改用带日期的日频滚动 P/E；上期七个年末读数采用全年 EPS，二者不能直接拼接。</p><h3>14.4 已知局限</h3><p>证券行情、酒商报价和国家统计局指标均有观测日期。三季报及 11 月现场问答能核实前三季度销量变化方向，未提供 12 月飞天、五星和王子酒各自的成交量、终端库存或复购率。渠道访价、机构样本各有覆盖范围；近期每家机构对同一财年的预测修订记录仍不完整。</p><p class="references"><a href="https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519">上交所公司公告</a> · <a href="https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600519&amp;stockCode=600519">巨潮公告目录</a> · <a href="https://roadshow.sseinfo.com/activityDetails/43129">上证路演中心现场问答</a> · <a href="../../../sources/600519/Filings/600519_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%8E%B0%E5%9C%BA21%E7%BB%84%E9%97%AE%E7%AD%94_2026-11-10.html">11 月 10 日现场 21 组问答</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html">国家统计局 11 月 CPI 分类表</a></p></section><footer class="footnote">不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</footer></main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%EF%BC%88600519%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%EF%BC%88600519%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
