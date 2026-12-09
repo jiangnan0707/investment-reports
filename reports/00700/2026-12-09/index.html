@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-09T19:13:13+08:00"><title>腾讯控股 2026-12-09 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+header .meta{opacity:.88}
+header .subtitle{opacity:.95}
+main{width:100%}.card p+p{margin-top:12px}
+.card p{overflow-wrap:break-word}.card table{margin:0;border:0;border-radius:0}
+.report-table{overflow-x:auto;max-width:100%;margin:20px 0;border:1px solid var(--border-light);border-radius:8px}
+.report-table:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+caption{text-align:left;padding:11px 14px;background:var(--bg-stripe);font-size:13px;font-weight:650;color:var(--text-secondary)}
+.report-table th,.report-table td{text-align:left;vertical-align:top}
+.report-table td:first-child{font-weight:600}
+.summary-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.summary-item .value{white-space:nowrap}
+.source-line,figcaption{font-size:12.5px;color:#455b4b;line-height:1.75}.source-line{margin-top:12px}
+a{color:#235e49;text-underline-offset:3px}.source-line a{display:inline-block}
+details{margin:14px 0 0}summary{cursor:pointer;font-weight:620;color:var(--accent)}
+.market-mobile-summary{margin-top:22px!important;padding:14px 18px;border-left:3px solid var(--accent);background:#f1f7f1}
+.mobile-toc{display:none}pre{font:12px/1.6 ui-monospace,monospace;background:var(--bg-stripe);padding:12px;max-height:24em;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
+main .source-line a:hover,summary:hover{text-decoration:underline}
+@media(max-width:900px){.page-layout{display:block}.main-content{width:100%}}
+@media(max-width:640px){
+.sidebar{display:none}.mobile-toc{display:block}.mobile-toc details{margin:0}
+.mobile-toc summary{min-height:32px;line-height:32px}.mobile-toc .sidebar-group{margin:10px 0}.mobile-toc a{display:block;padding:6px 2px}
+.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary-item .value{font-size:19px}
+.report-table table{display:table;min-width:440px}.report-table th,.report-table td{padding:9px 10px}
+.report-table td:first-child{min-width:84px}.report-table th{white-space:normal}
+figure{width:100%;margin-left:0;margin-right:0}.card{padding-left:15px;padding-right:15px}
+.source-line a{display:inline}.box-green,.box-red{padding:16px}.card h3{margin-top:20px}
+}
+@media print{.mobile-toc{display:none}.report-table{overflow:visible}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/00700/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E8%85%BE%E8%AE%AF%E6%8E%A7%E8%82%A1%EF%BC%8800700%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E8%85%BE%E8%AE%AF%E6%8E%A7%E8%82%A1%EF%BC%8800700%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">00700 <span>·</span> 2026-12-09 <span>·</span> PC 完整版</div><h1>腾讯控股</h1><p>2026 年 12 月 9 日 · 香港收盘 347.60 港元 · 财务期截至 2026 年 9 月 30 日</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、商业模式与护城河</a></li><li><a href="#cash-core">四、核心指标：算力预付款后的自由现金流</a></li><li><a href="#financials">五、最新财务数据</a></li><li><a href="#ai">六、AI 产品：用量怎样变成收入</a></li><li><a href="#operations">七、游戏、广告与云服务</a></li><li><a href="#allocation">八、资本分配与股东回报</a></li><li><a href="#policy">九、政策风险</a></li><li><a href="#valuation">十、估值与现价隐含的现金流</a></li><li><a href="#bull-bear">十一、多空分歧与验证条件</a></li><li><a href="#market-expectations">十二、市场预期发生了什么变化</a></li><li><a href="#analysts-community">十三、机构与个人投资者观点</a></li><li><a href="#conclusion">十四、综合判断与下次验证</a></li><li><a href="#data-notes">十五、数据说明</a></li></ul></aside><main class="main-content report-body">
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2><p>财务数据截至 2026 年 9 月 30 日，11 月 18 日公布。股本采用 11 月末余额，由 12 月 4 日的翌日披露表确认。行情为香港时间 12 月 9 日 16:08:43 的收盘快照；研判覆盖至当日晚间。财报金额以人民币亿元为单位，股价、每股股息另标港元。</p><p><span class="src-badge src-s">一手</span> 交易所披露、公司或监管机构原件及业绩会管理层发言　<span class="src-badge src-2">二手</span> 记者采访与转述　<span class="src-badge src-3">三方</span> 行情与预测数据库　<span class="src-badge src-e">推算</span> 本文计算或情景　<span class="src-badge src-t">时效</span> 有日期限制的数据</p><details class="sources"><summary>查阅原始披露与本地存档</summary><p><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="https://www.tencent.com.cn/zh-cn/investors/">腾讯投资者关系</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401693_c.pdf">披露易股份月报</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401691_c.pdf">披露易翌日披露表</a></p><p><a href="../../../sources/00700/Filings/00700_2025%E5%B9%B4_%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-03-18.pdf">2025 年度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%AD%E6%8A%A5%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-08-12.pdf">中期业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-11-18.pdf">三季度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA_2026-11-18.pdf">三季度业绩演示</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">三季度业绩会记录</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B411%E6%9C%88_%E8%82%A1%E4%BB%BD%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">11 月股份变动月报</a> · <a href="../../../sources/00700/Filings/00700_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">12 月 4 日翌日披露表</a> · <a href="../../../sources/00700/Filings/%E7%BE%8E%E5%9B%BDBIS_%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E8%A7%84%E5%88%99%E9%97%AE%E7%AD%94_2026-12-01.pdf">BIS 问答存档</a> · <a href="../../../sources/00700/Filings/%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E5%91%98Cotton%E8%87%B4%E8%B4%A2%E6%94%BF%E9%83%A8%E9%95%BF_%E7%BE%8E%E5%9B%BD%E5%A2%83%E5%86%85%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83_2026-12-08.pdf">参议员函件存档</a></p></details></section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2><p><strong>腾讯控股有限公司（Tencent Holdings Limited）00700 是香港联交所上市普通股的港币柜台，80700 是同一股票的人民币柜台。</strong> 股东持有经营企业权益。微信和游戏带来的收入增长仍能支撑利润，但新增算力付款已明显改变股东能看到的现金。</p><div class="summary-grid"><div class="summary-item"><div class="value">347.60</div><div class="label">12 月 9 日收盘 · 港元</div></div><div class="summary-item"><div class="value">3.16</div><div class="label">股权市值 · 万亿港元</div></div><div class="summary-item"><div class="value">2,073.36</div><div class="label">三季度收入 · 亿元</div></div><div class="summary-item"><div class="value">665.19</div><div class="label">三季度非 IFRS 归母 · 亿元</div></div><div class="summary-item"><div class="value">−691</div><div class="label">三季度自由现金流 · 亿元</div></div><div class="summary-item"><div class="value">10.12×</div><div class="label">近四季非 IFRS 市盈率</div></div></div><p>三季度营收同比增长 7.5%，营销服务与金融科技及企业服务合计贡献约 85% 的收入增量。非 IFRS 经营利润同比下降 6.2%。12 月的新增证据涉及产品收费、分销和算力监管，下一次业绩披露才能验证这些变化是否带来更多现金。</p><p class="source-line"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401693_c.pdf">披露易股份月报</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="https://stockanalysis.com/quote/hkg/0700/history/">Stock Analysis 港股历史收盘</a> · <a href="https://qt.gtimg.cn/q=hk00700">腾讯财经行情</a></p></section>
+<section class="card" id="business"><h2>三、商业模式与护城河</h2><p>微信把社交关系、内容、商户与支付集中在一个账户体系。广告主可以在腾讯的流量里找到用户，再在小程序或微信小店完成交易。这个闭环的价值取决于投放转化率；提高广告负载或增加内容采购，都可能让收入增长快于毛利。</p><figure style="margin:18px 0"><svg preserveaspectratio="xMidYMid meet" role="img" style="display:block;width:100%;height:auto;max-width:650px;margin:0 auto;font-family:inherit;font-variant-numeric:tabular-nums" viewbox="0 0 420 292"><title id="seg-revenue-title">三季度收入构成与同比</title><desc id="seg-revenue-desc">2025年与2026年三季度分部收入同比。增值服务由958.60亿元至983.26亿元，营销服务由362.42亿元至430.49亿元，金融科技及企业服务由581.74亿元至636.55亿元，其他由25.93亿元至23.06亿元。</desc><text fill="#243c31" font-size="14" font-weight="500" text-anchor="start" x="12.00" y="19.00">收入（亿元人民币）</text><text fill="#62776b" font-size="13" font-weight="500" text-anchor="middle" x="218.00" y="36.00">同比</text><line stroke="#d7e2db" stroke-width="1" x1="53.00" x2="401.00" y1="258.00" y2="258.00"></line><text fill="#56685e" font-size="13" font-weight="500" text-anchor="end" x="47.00" y="262.00">0</text><line stroke="#d7e2db" stroke-width="1" x1="53.00" x2="401.00" y1="207.00" y2="207.00"></line><text fill="#56685e" font-size="13" font-weight="500" text-anchor="end" x="47.00" y="211.00">500</text><line stroke="#d7e2db" stroke-width="1" x1="53.00" x2="401.00" y1="156.00" y2="156.00"></line><text fill="#56685e" font-size="13" font-weight="500" text-anchor="end" x="47.00" y="160.00">1,000</text><line stroke="#d7e2db" stroke-width="1" x1="53.00" x2="401.00" y1="105.00" y2="105.00"></line><text fill="#56685e" font-size="13" font-weight="500" text-anchor="end" x="47.00" y="109.00">1,500</text><line stroke="#d7e2db" stroke-width="1" x1="53.00" x2="401.00" y1="54.00" y2="54.00"></line><text fill="#56685e" font-size="13" font-weight="500" text-anchor="end" x="47.00" y="58.00">2,000</text><rect fill="#1d5844" height="97.78" width="77.00" x="75.00" y="160.22"></rect><text fill="white" font-size="15" font-weight="650" text-anchor="middle" x="113.50" y="214.11">958.60</text><rect fill="#4d8568" height="36.97" width="77.00" x="75.00" y="123.26"></rect><text fill="white" font-size="15" font-weight="650" text-anchor="middle" x="113.50" y="146.74">362.42</text><rect fill="#b2cdb6" height="59.34" width="77.00" x="75.00" y="63.92"></rect><text fill="#183c2a" font-size="15" font-weight="650" text-anchor="middle" x="113.50" y="98.59">581.74</text><rect fill="#d7dedb" height="2.64" width="77.00" x="75.00" y="61.27"></rect><text fill="#243c31" font-size="15" font-weight="650" text-anchor="middle" x="113.50" y="53.27">1,928.69</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="113.50" y="279.00">2025年三季度</text><rect fill="#1d5844" height="100.29" width="77.00" x="285.00" y="157.71"></rect><text fill="white" font-size="15" font-weight="650" text-anchor="middle" x="323.50" y="212.85">983.26</text><rect fill="#4d8568" height="43.91" width="77.00" x="285.00" y="113.80"></rect><text fill="white" font-size="15" font-weight="650" text-anchor="middle" x="323.50" y="140.75">430.49</text><rect fill="#b2cdb6" height="64.93" width="77.00" x="285.00" y="48.87"></rect><text fill="#183c2a" font-size="15" font-weight="650" text-anchor="middle" x="323.50" y="86.33">636.55</text><rect fill="#d7dedb" height="2.35" width="77.00" x="285.00" y="46.52"></rect><text fill="#243c31" font-size="15" font-weight="650" text-anchor="middle" x="323.50" y="38.52">2,073.36</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="323.50" y="279.00">2026年三季度</text><line stroke="#718678" stroke-dasharray="3 4" x1="152.00" x2="285.00" y1="258.00" y2="258.00"></line><line stroke="#718678" stroke-dasharray="3 4" x1="152.00" x2="285.00" y1="160.22" y2="157.71"></line><text fill="#24523e" font-size="16" font-weight="650" text-anchor="middle" x="218.50" y="213.48">+2.57%</text><line stroke="#718678" stroke-dasharray="3 4" x1="152.00" x2="285.00" y1="123.26" y2="113.80"></line><text fill="#24523e" font-size="16" font-weight="650" text-anchor="middle" x="218.50" y="143.75">+18.78%</text><line stroke="#718678" stroke-dasharray="3 4" x1="152.00" x2="285.00" y1="63.92" y2="48.87"></line><text fill="#24523e" font-size="16" font-weight="650" text-anchor="middle" x="218.50" y="92.46">+9.42%</text><line stroke="#718678" stroke-dasharray="3 4" x1="152.00" x2="285.00" y1="61.27" y2="46.52"></line></svg><div aria-label="分部图例" style="display:flex;flex-wrap:wrap;justify-content:center;gap:4px 15px;font-size:0.875rem;color:#344b40"><span style="display:inline-flex;align-items:center;gap:5px"><i aria-hidden="true" style="width:11px;height:11px;display:inline-block;background:#1d5844;border-radius:2px"></i>增值服务</span><span style="display:inline-flex;align-items:center;gap:5px"><i aria-hidden="true" style="width:11px;height:11px;display:inline-block;background:#4d8568;border-radius:2px"></i>营销服务</span><span style="display:inline-flex;align-items:center;gap:5px"><i aria-hidden="true" style="width:11px;height:11px;display:inline-block;background:#b2cdb6;border-radius:2px"></i>金融科技及企业服务</span><span style="display:inline-flex;align-items:center;gap:5px"><i aria-hidden="true" style="width:11px;height:11px;display:inline-block;background:#d7dedb;border-radius:2px"></i>其他</span></div><figcaption style="font-size:0.875rem;line-height:1.65;margin:8px 0 0;color:#4a5e54">营销服务增加 68.07 亿元，同比增长 18.78%，是本季收入增量最大的分部。两期收入均以亿元人民币计。<a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-11-18.pdf">腾讯三季报，第 18 页</a>。</figcaption></figure>
+<div aria-label="各分部对三季度收入和毛利的贡献" class="report-table" role="region"><div class="table-scroll"><table><caption>各分部对三季度收入和毛利的贡献</caption><thead><tr><th scope="col">2026Q3</th><th scope="col">收入（亿元）</th><th scope="col">毛利（亿元）</th><th scope="col">收入占比</th><th scope="col">毛利占比</th><th scope="col">毛利占比减收入占比</th></tr></thead><tbody><tr><td>增值服务</td><td>983.26</td><td>630.17</td><td>47.4%</td><td>54.4%</td><td>+6.9 个百分点</td></tr><tr><td>营销服务</td><td>430.49</td><td>225.78</td><td>20.8%</td><td>19.5%</td><td>−1.3 个百分点</td></tr><tr><td>金融科技及企业服务</td><td>636.55</td><td>315.51</td><td>30.7%</td><td>27.2%</td><td>−3.5 个百分点</td></tr><tr><td>其他</td><td>23.06</td><td>−12.35</td><td>1.1%</td><td>−1.1%</td><td>−2.2 个百分点</td></tr></tbody></table></div></div><p>增值服务通过游戏道具、内容订阅等收费。自研长青游戏有玩家社群和更新积累，内容失去吸引力时用户也能迁移。金融科技及企业服务包含商业支付、理财和云；支付网络有双边规模优势，云客户则可在多家供应商中选择。判断云服务能否建立转换成本，需要看付费续约和跨产品使用。</p><p class="source-line"><a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-11-18.pdf">三季度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA_2026-11-18.pdf">三季度业绩演示</a></p></section>
+<section class="card" id="cash-core"><h2>四、核心指标：算力预付款后的自由现金流</h2><p><strong>不计本期算力预付款，三季度自由现金流仍比二季度少 207 亿元。</strong> 实际自由现金流从 −138 亿降至 −691 亿元，恶化 553 亿元。其中 346 亿元对应新增的预付影响，另有 207 亿元来自剔除预付款后的现金变化。仅靠预付高峰过去，尚不足以说明业务现金回报恢复。</p><figure style="margin:18px 0"><svg preserveaspectratio="xMidYMid meet" role="img" style="display:block;width:100%;height:auto;max-width:650px;margin:0 auto;font-family:inherit;font-variant-numeric:tabular-nums" viewbox="0 0 420 269"><title id="quarter-fcf-title">实际自由现金流在2026年第二季度转负</title><desc id="quarter-fcf-desc">公司自由现金流从2025年第三季度至2026年第三季度依次为585、340、567、负138、负691亿元。横轴按真实季末日期定位，负数落在零线下方。</desc><text fill="#243c31" font-size="14" font-weight="500" text-anchor="start" x="10.00" y="20.00">自由现金流（亿元人民币）</text><line stroke="#d9e3dc" stroke-width="1" x1="49.00" x2="388.00" y1="52.00" y2="52.00"></line><text fill="#506257" font-size="13" font-weight="500" text-anchor="end" x="42.00" y="56.00">600</text><line stroke="#d9e3dc" stroke-width="1" x1="49.00" x2="388.00" y1="88.92" y2="88.92"></line><text fill="#506257" font-size="13" font-weight="500" text-anchor="end" x="42.00" y="92.92">300</text><line stroke="#567564" stroke-width="1.7" x1="49.00" x2="388.00" y1="125.85" y2="125.85"></line><text fill="#506257" font-size="13" font-weight="500" text-anchor="end" x="42.00" y="129.85">0</text><line stroke="#d9e3dc" stroke-width="1" x1="49.00" x2="388.00" y1="162.77" y2="162.77"></line><text fill="#506257" font-size="13" font-weight="500" text-anchor="end" x="42.00" y="166.77">−300</text><line stroke="#d9e3dc" stroke-width="1" x1="49.00" x2="388.00" y1="199.69" y2="199.69"></line><text fill="#506257" font-size="13" font-weight="500" text-anchor="end" x="42.00" y="203.69">−600</text><polyline fill="none" points="58.00,53.85 134.88,84.00 210.08,56.06 286.12,142.83 363.00,210.89" stroke="#2d6a4f" stroke-linejoin="round" stroke-width="3"></polyline><circle cx="58.00" cy="53.85" fill="#245a43" r="4.3" stroke="white" stroke-width="1.4"></circle><text fill="#245a43" font-size="16" font-weight="650" text-anchor="middle" x="58.00" y="43.85">+585</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="58.00" y="257.00">25Q3</text><circle cx="134.88" cy="84.00" fill="#245a43" r="4.3" stroke="white" stroke-width="1.4"></circle><text fill="#245a43" font-size="16" font-weight="650" text-anchor="middle" x="134.88" y="106.00">+340</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="134.88" y="257.00">25Q4</text><circle cx="210.08" cy="56.06" fill="#245a43" r="4.3" stroke="white" stroke-width="1.4"></circle><text fill="#245a43" font-size="16" font-weight="650" text-anchor="middle" x="210.08" y="46.06">+567</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="210.08" y="257.00">26Q1</text><circle cx="286.12" cy="142.83" fill="#a32836" r="4.3" stroke="white" stroke-width="1.4"></circle><text fill="#a32836" font-size="16" font-weight="650" text-anchor="middle" x="286.12" y="165.83">−138</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="286.12" y="257.00">26Q2</text><circle cx="363.00" cy="210.89" fill="#a32836" r="4.3" stroke="white" stroke-width="1.4"></circle><text fill="#a32836" font-size="16" font-weight="650" text-anchor="middle" x="363.00" y="232.89">−691</text><text fill="#243c31" font-size="14" font-weight="500" text-anchor="middle" x="363.00" y="257.00">26Q3</text></svg><figcaption style="font-size:0.875rem;line-height:1.65;margin:8px 0 0;color:#4a5e54">2026 年第三季度的 −691 亿元已计入算力采购预付款。按公司披露的取整值，最近四季合计约 78 亿元。<a href="../../../sources/00700/Filings/00700_2025%E5%B9%B4_%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-03-18.pdf">2025 年度业绩</a>、<a href="https://static.www.tencent.com/uploads/2026/05/13/47382ae415a209fd161bc19a1f9b3704.pdf">2026 年一季报</a>、<a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA_2026-11-18.pdf">三季度业绩演示</a>。</figcaption></figure>
+<div aria-label="预付款对单季现金的影响 · 人民币亿元" class="report-table" role="region"><div class="table-scroll"><table><caption>预付款对单季现金的影响 · 人民币亿元</caption><thead><tr><th scope="col">项目</th><th scope="col">2026Q2</th><th scope="col">2026Q3</th><th scope="col">变化</th></tr></thead><tbody><tr><td>公司披露的自由现金流</td><td>−138</td><td>−691</td><td>−553</td></tr><tr><td>剔除算力采购预付后的自由现金流（公司测算）</td><td>376</td><td>169</td><td>−207</td></tr><tr><td>两者差额（本文推算的预付影响）</td><td>514</td><td>860</td><td>+346</td></tr><tr><td>实际支付的资本开支</td><td>593</td><td>651</td><td>+58</td></tr></tbody></table></div></div><p>三季度经营现金净流入 26 亿元，其中已经扣过算力采购预付。再扣资本开支付款 651 亿元、媒体内容付款 46 亿元、租赁负债付款 20 亿元，得到 −691 亿元。后续若出现退款，需与客户经营回款分开看。现金回报持续改善应同时表现为企业客户付费增长、实际自由现金流回升。</p><p class="source-line"><a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%AD%E6%8A%A5%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-08-12.pdf">中期业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-11-18.pdf">三季度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA_2026-11-18.pdf">三季度业绩演示</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">11 月 18 日业绩会转写</a></p></section>
+<section class="card" id="financials"><h2>五、最新财务数据</h2><p>营销服务和云服务拉动收入，研发费用增至 323.62 亿元、同比增长约 42%。非 IFRS 经营利润率由上年同期的 37.6% 降至 32.8%。投资收益净额及其他增至 100.57 亿元，帮助 IFRS 归母净利润维持同比小幅增长。</p><div aria-label="集团单季业绩 · 人民币亿元" class="report-table" role="region"><div class="table-scroll"><table><caption>集团单季业绩 · 人民币亿元</caption><thead><tr><th scope="col">指标</th><th scope="col">2025Q3</th><th scope="col">2026Q2</th><th scope="col">2026Q3</th><th scope="col">同比</th></tr></thead><tbody><tr><td>收入</td><td>1,928.69</td><td>2,047.85</td><td>2,073.36</td><td>+7.5%</td></tr><tr><td>毛利</td><td>1,087.98</td><td>1,184.33</td><td>1,159.11</td><td>+6.5%</td></tr><tr><td>IFRS 经营利润</td><td>635.54</td><td>672.76</td><td>591.47</td><td>−6.9%</td></tr><tr><td>非 IFRS 经营利润</td><td>725.70</td><td>756.36</td><td>680.73</td><td>−6.2%</td></tr><tr><td>IFRS 归母净利润</td><td>631.33</td><td>560.22</td><td>636.12</td><td>+0.8%</td></tr><tr><td>非 IFRS 归母净利润</td><td>705.51</td><td>684.15</td><td>665.19</td><td>−5.7%</td></tr></tbody></table></div></div><div aria-label="累计业绩与资金使用 · 人民币亿元" class="report-table" role="region"><div class="table-scroll"><table><caption>累计业绩与资金使用 · 人民币亿元</caption><thead><tr><th scope="col">指标</th><th scope="col">2025 年前九个月</th><th scope="col">2026 年前九个月</th><th scope="col">同比</th></tr></thead><tbody><tr><td>收入</td><td>5,573.95</td><td>6,085.79</td><td>+9.2%</td></tr><tr><td>非 IFRS 归母净利润</td><td>1,949.32</td><td>2,028.39</td><td>+4.1%</td></tr><tr><td>经营活动现金净流入</td><td>2,365.77</td><td>1,567.13</td><td>−33.8%</td></tr><tr><td>权责发生制资本开支</td><td>595.66</td><td>1,661.53</td><td>+178.9%</td></tr></tbody></table></div></div><p>9 月末应收账款 500.62 亿元，接近上年末的 499.30 亿元。非流动预付款项、按金及其他资产则由 245.40 亿元升至 1,629.01 亿元。后一个科目还包括其他资产；结合经营现金流与归母净利润背离，现金转化风险较高。检验可收回性，要看交付、转固、退款或减值明细。</p><p class="source-line"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%AD%E6%8A%A5%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-08-12.pdf">中期业绩公告</a></p></section>
+<section class="card" id="ai"><h2>六、AI 产品：用量怎样变成收入</h2><p>腾讯在业绩会上披露，WorkBuddy 三季度收入达到二季度的五倍以上，云服务收入增速由 21% 升至 35%。刘炽平提到的逾 5 亿美元按会前七天总收入（gross revenue）年化，包含订阅和用量消费。它回答的是当时的收入速度，年度合同金额与续费率仍待披露。</p><div aria-label="从产品活动到集团利润" class="report-table" role="region"><div class="table-scroll"><table><caption>从产品活动到集团利润</caption><thead><tr><th scope="col">可核验的进展</th><th scope="col">对收入或成本的意义</th><th scope="col">后续验证</th></tr></thead><tbody><tr><td>截至 11 月业绩公告，WorkBuddy 日活超 1,000 万，日均词元消耗超 100 万亿</td><td>用量同时带来推理成本。免费和付费用户的单位贡献不同</td><td>付费留存、确认收入、每项成功任务的推理成本</td></tr><tr><td>三季度剔除指定新 AI 产品后，非 IFRS 经营利润约 833 亿元，同比 +8%</td><td>扣回这些产品的净经营影响后，集团录得 680.73 亿元。二者相差约 152 亿元，二季度约 105 亿元</td><td>收入增长后，差额能否缩小；与现金资本开支分别观察</td></tr><tr><td>微信小微接入微信内的内容和交易场景</td><td>已有社交和商户入口降低分发成本。只有带来新增交易或提高广告转化才有可计量收益</td><td>活跃留存、被完成的交易、商户付费或广告转化</td></tr></tbody></table></div></div><p>首席战略官 James Mitchell 认为国内芯片和更高效的模型能够承接部分推理，并预计现金资本开支在 2026 年余下时间及 2027 年按季围绕高位波动。若训练资源紧缺而推理仍能运行，云收入可以继续增长，同时下一代模型的交付会承压。</p><p class="source-line"><a href="https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf">腾讯三季度新闻稿</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">11 月 18 日业绩会转写</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">三季度业绩会记录</a></p></section>
+<section class="card" id="operations"><h2>七、游戏、广告与云服务</h2><div aria-label="既有业务的盈利驱动" class="report-table" role="region"><div class="table-scroll"><table><caption>既有业务的盈利驱动</caption><thead><tr><th scope="col">业务</th><th scope="col">三季度事实</th><th scope="col">经营判断</th></tr></thead><tbody><tr><td>本土 / 国际市场游戏</td><td>本土 476 亿元，同比 +11%；国际 189 亿元，同比 −9%，按固定汇率 −4%</td><td>《三角洲行动》等长线产品拉动本土增长。海外上年同期有 Supercell 热度与买断游戏发售的高基数。观察流水递延确认及新品留存。</td></tr><tr><td>营销服务</td><td>收入 +19%，毛利 +10%；毛利率约 52%，上年同期约 57%</td><td>视频号总使用时长同比增长逾 20%。短剧内容与 AI 营运成本增加，营销分部的毛利增长落后于收入增长，单次曝光的收入与成本尚缺单列披露。</td></tr><tr><td>金融科技及企业服务</td><td>分部收入 +9%，毛利率约 50%；其中云服务收入 +35%</td><td>云业务受模型服务和 GPU 租赁带动。金融科技还含消费贷款和理财，分部收入不能整体归为云。</td></tr></tbody></table></div></div><p>微信及 WeChat 合并月活账户为 14.49 亿，同比增长 2%；收费增值服务订购数为 2.53 亿，同比减少 5%。账户覆盖、单户付费和内容成本应分别跟踪。</p><h3>7.1 同期业务参照</h3><p>网易三季度游戏及相关增值服务净收入 229 亿元，同比 −1.7%，同时涵盖境内和海外。阿里巴巴 AI 云与计算服务收入 609.73 亿元，同比 +53%，包含平头哥与内部业务，外部收入同比 +64%。两组数据反映不同产品与客户结构，用其增速直接推算腾讯的市场份额会失真。</p><p class="source-line"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results">网易三季度业绩</a> · <a href="https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm">阿里巴巴九月季度业绩公告</a></p></section>
+<section class="card" id="allocation"><h2>八、资本分配与股东回报</h2><p>9 月末腾讯持有现金及等价物 2,317.17 亿元，计入定期存款等后总现金 5,257.27 亿元；同期借款与应付票据合计 5,394.29 亿元。6 月末净现金 581.91 亿元，9 月末已转为净债务 137.02 亿元。三季度投资净处置带来约 84 亿元现金，也未能完全抵消算力采购。</p><div aria-label="回购、股数与股息" class="report-table" role="region"><div class="table-scroll"><table><caption>回购、股数与股息</caption><thead><tr><th scope="col">事项</th><th scope="col">已披露数字</th><th scope="col">归属与含义</th></tr></thead><tbody><tr><td>三季度回购</td><td>约 1,587 万股，代价约 70 亿港元</td><td>上半年已回购约 244 亿港元，前九个月合计约 314 亿港元。</td></tr><tr><td>11 月股本变动</td><td>注销 3,759,000 股；员工计划发行 1,672,310 股</td><td>10 月末至 11 月末普通股净减 2,086,690 股。注销对应早先买回的股份。</td></tr><tr><td>11 月末已发行股数</td><td>9,090,558,139 股；库存股为零</td><td>12 月 4 日的翌日披露表确认相同结余。港币和人民币柜台共享这一股本。</td></tr><tr><td>已付末期股息</td><td>2025 年度每股 5.30 港元，2026 年上半年支付</td><td>按最新收盘计，历史税前股息率 1.52%。中期未宣派股息。</td></tr></tbody></table></div></div><p>10 月腾讯完成发行 18 亿美元和 260 亿元人民币票据。新增债务伴有募集现金，在取得同期现金、偿债及支出明细前，估值沿用 9 月末净债务。持续回购与分红的能力应与实际现金产生、已承诺算力支出及到期债务一并考察。</p><p class="source-line"><a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-11-18.pdf">三季度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B4_%E4%B8%AD%E6%8A%A5%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-08-12.pdf">中期业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2025%E5%B9%B4_%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-03-18.pdf">2025 年度业绩公告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B411%E6%9C%88_%E8%82%A1%E4%BB%BD%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">11 月股份变动月报</a> · <a href="../../../sources/00700/Filings/00700_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">12 月 4 日翌日披露表</a> · <a href="https://www.tencent.net.cn/zh-cn/investors/announcements/">腾讯公告目录</a></p></section>
+<section class="card" id="policy"><h2>九、政策风险</h2><p>已生效的境外算力规定直接影响训练资源能否持续交付，国内微短剧整治影响营销服务的流量与成本；12 月 8 日美国参议员对美国境内数据中心的审查请求，影响取决于主管部门后续行动。</p><div aria-label="按管辖范围、阶段和财务传导跟踪" class="report-table" role="region"><div class="table-scroll"><table><caption>按管辖范围、阶段和财务传导跟踪</caption><thead><tr><th scope="col">风险项</th><th scope="col">截至 12 月 9 日的阶段</th><th scope="col">影响强度与检验</th></tr></thead><tbody><tr><td>境外数据中心远程算力</td><td>11 月 19 日 BIS 暂行最终规则生效。按 12 月 1 日问答，11 月 19 日已向受规管主体提供、超过 1,200 万合计 TPP（总处理性能）的远程访问，原则上须在 2027 年 2 月 17 日前获授权。之后新增的受管访问没有这段宽限期。</td><td>高，取决于用途、合同和许可。审批延迟可能改变模型训练进度及预付回收；检验交付日期、替代资源成本、退款到账。</td></tr><tr><td>美国境内数据中心</td><td>12 月 8 日参议员 Tom Cotton 致财政部长 Scott Bessent，援引第 1260H 条名单点名腾讯和阿里，请财政部与国家安全委员会审视现有权限及美国境内设施是否存在监管缺口。</td><td>条件性。函件本身属于审查请求。截至定稿未核实针对腾讯的新命令、停供或合同金额。跟踪财政部答复、正式条文及客户合同。</td></tr><tr><td>国内微短剧平台治理</td><td>12 月 1 日广电总局召开专项治理推进会，腾讯平台负责人发言。部署包括年底前取消看剧送现金、调整雷同题材推荐和对微短剧全量人工审核。</td><td>中。流量激励减少可能影响曝光，也可能节省补贴；审核及内容成本可能上升。检验短剧流量、广告收入与营销毛利率。</td></tr></tbody></table></div></div><p class="source-line"><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm">BIS 暂行最终规则</a> · <a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">BIS 12 月 1 日问答</a> · <a href="https://www.cotton.senate.gov/news/press-releases/cotton-to-bessent-close-loophole-allowing-communist-chinese-remote-access-to-advanced-american-computing-technology/">Cotton 致财政部长的公开函</a> · <a href="https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html">广电总局微短剧治理推进会</a></p><h3>9.1 许可、合同和现金回收各有证据</h3><p>商业推荐系统要分条款判断。按 §744.24，超过门槛的算力若仅用于符合定义的商业推荐系统，且履行报告义务，可获豁免。按 §744.23，已违规但违规仅涉及提供商业推荐服务的特定中心，须在 2 月 17 日前取得授权。微信广告推荐、通用模型训练和企业推理的用途不能混算。</p><p>美国众议院委员会 11 月公布的材料显示，截至 5 月 11 日，腾讯及子公司相关出口许可涉及 15 万枚受覆盖芯片。11 月 17 日 Grassley 要求商务部长在 12 月 1 日前说明相关审批流程；截至定稿未核实该函件的公开答复。许可数量不能用作已交付的算力。</p><p>《金融时报》11 月 4 日报道，甲骨文取消与腾讯的东南亚算力租赁安排；12 月 2 日路透社援引知情人士称腾讯正考虑把部分 2027 年相关预算转向国内。前者为历史合同报道，后者为计划。合同预付额、实际退款、替代资源的交付期及同等任务成本均缺少腾讯的定量披露。业绩会所说的可能退款也未指认某一家供应商。</p><p class="source-line"><a href="https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf">众议院委员会许可资料摘要</a> · <a href="https://www.grassley.senate.gov/imo/media/doc/grassley_to_commerce_-_nvidia.pdf">Grassley 致商务部长函</a> · <a href="https://www.ft.com/content/c5a6a738-cd78-4a8e-a814-57a7473ebb9c">《金融时报》11 月 4 日报道</a> · <a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309">路透社采访原文（Investing.com 刊载）</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">11 月 18 日业绩会转写</a></p></section>
+<section class="card" id="valuation"><h2>十、估值与现价隐含的现金流</h2><p>12 月 9 日收盘对应滚动非 IFRS 归母市盈率 10.12 倍。过去四季腾讯实际自由现金流合计只有约 78 亿元，股权市值约为这项现金流的 347 倍。两个倍数的差距，主要取决于已经付出的算力采购能否转化为未来的收费服务。</p><h3>10.1 盈利、账面价值和历史位置</h3><div aria-label="12 月 9 日的估值基准 · 财务期截至 9 月末" class="report-table" role="region"><div class="table-scroll"><table><caption>12 月 9 日的估值基准 · 财务期截至 9 月末</caption><thead><tr><th scope="col">指标</th><th scope="col">结果</th><th scope="col">分母</th></tr></thead><tbody><tr><td>市盈率 · IFRS / 非 IFRS</td><td>11.47 / 10.12 倍</td><td>近四季归母净利润 2,359.87 / 2,675.33 亿元</td></tr><tr><td>市销率 / 市净率</td><td>3.37 / 2.23 倍</td><td>滚动收入 8,029.50 亿元 / 期末归母账面权益 12,115.81 亿元</td></tr><tr><td>最近年度股息率</td><td>1.52%</td><td>已付每股 5.30 港元 ÷ 347.60 港元</td></tr><tr><td>同一行情商滚动市盈率</td><td>腾讯 11.60、阿里 12.40、网易 14.23 倍</td><td>同日行情商口径。三家业务与投资收益结构不同；单列比较，避免与调整后利润混算。</td></tr></tbody></table></div></div><p>按基本每股非 IFRS 盈利计算，本期为 10.05 倍。按相同的每股思路，2021 至 2025 年五个年末依次为 28.71、24.58、15.98、16.37、18.81 倍，本期读数低于这五个观测值。年末采用事后公布的全年盈利，不能据此估算日频分位。</p><p>在大华继显 11 月 19 日的单机构情景中，2026 和 2027 年预测每股盈利分别为人民币 26.539 和 29.019 元。用本期港元收盘折人民币 297.72 元，2026 年预测市盈率为 11.22 倍；预测次年 EPS 增长 9.34%，按百分数值计算，PEG = 11.22 ÷ 9.34 ≈ 1.20。与聚合样本相比，增长假设的差异会显著改变该指标。</p><p class="source-line"><a href="../../../sources/00700/Filings/00700_2025%E5%B9%B4_%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-03-18.pdf">2025 年度业绩公告</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="../../../sources/00700/Filings/00700_%E4%BC%B0%E5%80%BC%E8%AE%A1%E7%AE%97%E8%AE%B0%E5%BD%95_2026-11-19.json">历年估值输入及财报来源</a> · <a href="https://www.xinhuanet.com/20261209/e667673072604e618a8e6fb3d27aeb81/c.html">12 月 9 日中国外汇交易中心中间价</a> · <a href="https://uobkh.com.hk/strapi-uploads/Tencent_Holdings_700_HK_b4e0a7b253.pdf">大华继显财务预测表，第 1 页</a> · <a href="https://stockanalysis.com/quote/hkg/0700/statistics/">腾讯估值统计</a> · <a href="https://stockanalysis.com/quote/hkg/9988/statistics/">阿里估值统计</a> · <a href="https://stockanalysis.com/quote/hkg/9999/statistics/">网易估值统计</a></p><h3>10.2 反推第六年所需企业自由现金流</h3><p><span class="src-badge src-e">推算</span> 以人民币对经营业务估值。股权市值 27,064 亿元，加净债务 137 亿元与少数股东权益账面值 864 亿元，再扣减上市投资公允价值的 75% 和非上市投资账面值的 50%，得到经营价值约 22,288 亿元。投资折价为情景假设，反映处置和估值的不确定性。</p><p>假定经营企业前五年每年自由现金流依次恢复至 1,000、1,400、1,800、2,200、2,500 亿元，人民币名义折现率 10%，长期增长率 3%。在这条恢复路径下，现价要求第六年产生约 <strong>1,783 亿元</strong>经营自由现金流。它比第五年低约 29%，说明此处求的是支持现价的最低等值起点；若前五年恢复较慢，这个门槛会升高。</p><div aria-label="一次改变一个假设 · 所需第六年现金流" class="report-table" role="region"><div class="table-scroll"><table><caption>一次改变一个假设 · 所需第六年现金流</caption><thead><tr><th scope="col">相对于基准的变化</th><th scope="col">人民币亿元</th><th scope="col">经济含义</th></tr></thead><tbody><tr><td>折现率 9% / 10% / 11%</td><td>1,442 / 1,783 / 2,157</td><td>资本回报要求越高，同一市价需更多现金支撑</td></tr><tr><td>前五年各期现金流下调 25%</td><td>1,965</td><td>预付款或设备支出对现金的挤压持续更久</td></tr><tr><td>投资组合计入价值降为零</td><td>2,434</td><td>更多市值需要由并表经营活动解释</td></tr></tbody></table></div></div><p>稳态企业自由现金流率若为 20%，对应第六年收入约 8,914 亿元；若为 25%，约需 7,132 亿元。相对近四季确认收入，所需六年复合增速分别为 +1.76% 和 −1.96%；相对最新单季收入乘四，则为 +1.21% 和 −2.48%。这组结果高度依赖前五年兑现的现金，不能把它读作收入预测。</p><p class="source-line"><a href="#valuation-input">查看估值底稿、公式与敏感性输入</a></p></section>
+<section class="card" id="bull-bear"><h2>十一、多空分歧与验证条件</h2><div class="two-col"><div class="box-green"><h4>支持回报改善的证据</h4><ul><li>微信已有用户、商户和交易网络。广告收入增长 19%，自研游戏支撑增值服务毛利率升至约 64%。</li><li>WorkBuddy 有真实付费业务，三季度收入环比超过五倍，企业服务可以同时销售模型调用和算力。</li><li>若预付顺利交付、重复支出减少，同一批设备可服务多代产品，现金资本开支与客户回款有望重新匹配。</li></ul></div><div class="box-red"><h4>支持回报兑现较慢的证据</h4><ul><li>营销服务毛利率下降，存量业务承担内容与算力成本，广告收入的增长会被部分抵消。</li><li>新 AI 产品使季度非 IFRS 经营利润减少约 152 亿元。免费试用、跨平台入口和高调用量尚缺续费数据支撑。</li><li>二、三季度剔除算力预付款后的自由现金流也在下降。合同撤销可以返还现金，同时会留下资源缺口。</li></ul></div></div><div aria-label="同一笔资本支出，怎样判断它的回报" class="report-table" role="region"><div class="table-scroll"><table><caption>同一笔资本支出，怎样判断它的回报</caption><thead><tr><th scope="col">判断框架</th><th scope="col">支持证据</th><th scope="col">会推翻判断的证据</th></tr></thead><tbody><tr><td>巴菲特 · 护城河与资本配置</td><td>社交关系和商户交易形成重复使用，投放回报和现金留存可量化</td><td>必须持续增加补贴或资本支出才能维持同一批客户</td></tr><tr><td>费雪 · 客户验证</td><td>客户越过试用阶段，付费部署、续约及推理毛利同时提高</td><td>大量安装停留在演示，付费席位或单位任务毛利停滞</td></tr><tr><td>马克斯 · 永久损失</td><td>预付合同能按期交付并形成有回报的可用资产，或能足额退款</td><td>资产因用途受限而长期闲置，出现合同减值或客户流失</td></tr></tbody></table></div></div></section>
+<section class="card" id="market-expectations"><h2>十二、市场预期发生了什么变化</h2><p>对照 12 月 1 日报告，市场对腾讯 2027 年盈利的聚合预测继续下移，WorkBuddy 与混元生 3D 则出现可核对的渠道和收费变化。近七日观察窗为 12 月 3–9 日，此前 30 日为 11 月 3 日–12 月 2 日。机构在财报后的修订、近期的经营事件与本次取得的滚动预测快照分列如下。</p><h3>12.1 明年的每股盈利均值下移，今年的近七日均值持平</h3><div aria-label="分析师盈利预测快照 · 人民币元／股" class="report-table" role="region"><div class="table-scroll"><table><caption>分析师盈利预测快照 · 人民币元／股</caption><thead><tr><th scope="col">平台相对观察时点</th><th scope="col">2026 财年 EPS</th><th scope="col">2027 财年 EPS</th></tr></thead><tbody><tr><td>30 日前</td><td>28.83</td><td>30.23</td></tr><tr><td>7 日前</td><td>28.35</td><td>28.73</td></tr><tr><td>12 月 9 日检索值</td><td>28.37</td><td>28.40</td></tr></tbody></table></div></div><p><span class="src-badge src-3">三方</span> 上期能确认星展和大华继显两家机构财后向下修订。本期取得的聚合序列显示，2027 年均值近七日下降 1.15%，较 30 日前下降 6.05%；同期 2026 年均值近七日上升约 0.07%。平台列出的本期 2027 年度样本为 36 位，预测区间 24.32–35.27 元。历史各节点成员、修订理由及生效时刻缺失，不能把均值下降归因于本周某一条新闻。</p><p><strong>反证与验证。</strong> 2026 年均值近七日基本持平，2027 年区间也较宽。若后续同一批机构上调 2027 年利润，并能在营销毛利或云服务付费中找到依据，目前的下移趋势就应重新评估。后续同时记录平台均值和具名机构的同口径修订。</p><p class="source-line"><a href="https://finance.yahoo.com/quote/0700.HK/analysis/">Yahoo Finance 盈利预测表</a> · <a href="https://twelvedata.com/markets/354132/stock/hkex/0700/analysis">Twelve Data 盈利预测及趋势</a> · <a href="https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/700_HK_11192026.xml">星展 Andy Yu 个股研报</a> · <a href="https://uobkh.com.hk/en/research/company-hk-tencent-holdings-19112026">大华继显个股研报</a></p><h3>12.2 WorkBuddy 进入非独家分发计划，混元调整收费</h3><p>上期跟踪 Chatterfly 留存、WorkBuddy 限免后的付费和混元生 3D 的商业化。12 月 3 日，亿咖通宣布在中国的 Flyme AIOS 更新计划中，将 WorkBuddy 与阿里 QwenWork、百度 DuMate 并列供用户选择，计划 12 月上旬启动推送。公告未披露分成、实装数或最低采购量。12 月 8 日，IT之家记者问舟报道 WorkBuddy 已可通过连接器读写 Mac 上打开的三款苹果办公应用文档。</p><p>腾讯云 12 月 6 日公布 Hy3D 3.6 积分调整，12 月 8 日零时生效。以“单图生成几何及纹理”为例，2K 和 4K 任务从 55 降至 45 积分，8K 从 55 升至 60。若积分单价、折扣及任务类型都不变，2K 或 4K 的收费任务量需增加 <strong>22.2%</strong> 才能抵消单价下降。该门槛只适用于相应档位。</p><p><strong>反证与验证。</strong> 非独家入口具有替代选择，补贴可能扩大用量而不增加实收。韩亚证券 12 月 4 日周报关注推理成本下降创造的变现机会，也记录了 WorkBuddy 内 Hy4 flash 限免至 12 月 31 日。跟踪限免结束后同批客户的付费留存、分档任务数及每项任务毛利；截至定稿未见这些产品明细或 Chatterfly 的 30 日活跃留存。</p><p class="source-line"><a href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026077328/flymeaiosintegratesthreele.htm">亿咖通 6-K 附件 99.1</a> · <a href="https://www.ithome.com/1/038/783.htm">IT之家记者问舟，12 月 8 日</a> · <a href="https://cloud.tencent.com/announce/detail/2611">腾讯云积分调整公告</a> · <a href="https://file.hanaw.com/download/research/FileServer/WEB/strategy/market/2026/12/04/ChinaWeekly_final.pdf#page=6">韩亚证券行业周报，第 6 页</a></p><h3>12.3 跨境算力有了核验日期，合同现金效果仍待财报确认</h3><p>上期将预付款兑现列为待验证项。新纳入的 BIS 12 月 1 日问答给出部分既有服务的授权截止日 2027 年 2 月 17 日。12 月 8 日 Cotton 的函件把美国境内的设施也列为要求审视的对象。后者仍在提出审查阶段。截至本期未核实针对腾讯的新增停供决定或可归因于该函件的损失。</p><p><strong>反证与验证。</strong> 国产芯片若可在相近的单位成本下交付，部分推理业务可持续服务。反过来，即使退款到账，若替代资源迟迟未投用，现金一时好转也可能伴随训练和产品延期。跟踪批准、交付、实际启用和退款四个节点。</p><p class="source-line"><a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">BIS 12 月 1 日问答</a> · <a href="https://www.cotton.senate.gov/news/press-releases/cotton-to-bessent-close-loophole-allowing-communist-chinese-remote-access-to-advanced-american-computing-technology/">Cotton 致财政部长的公开函</a> · <a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309">路透社采访原文（Investing.com 刊载）</a> · <a href="https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/">11 月 18 日业绩会转写</a></p><p class="market-mobile-summary">WorkBuddy 进入 Flyme 非独家分发计划，实际覆盖待核实。 2027 年每股盈利预测均值近七日从 28.73 降至 28.40 元。限免后的续费和单位毛利尚缺披露，36 位分析师的历史成员也未公开。跟踪付费留存、预付款交付或退款，以及 2 月 17 日适用的算力授权期限。12 月 8 日点名腾讯的参议员函件仍属审查请求。<a href="https://twelvedata.com/markets/354132/stock/hkex/0700/analysis">Twelve Data 盈利预测及趋势</a> · <a href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026077328/flymeaiosintegratesthreele.htm">亿咖通 6-K 附件 99.1</a> · <a href="https://file.hanaw.com/download/research/FileServer/WEB/strategy/market/2026/12/04/ChinaWeekly_final.pdf#page=6">韩亚证券行业周报，第 6 页</a> · <a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">BIS 12 月 1 日问答</a> · <a href="https://www.cotton.senate.gov/news/press-releases/cotton-to-bessent-close-loophole-allowing-communist-chinese-remote-access-to-advanced-american-computing-technology/">Cotton 致财政部长的公开函</a></p></section>
+<section class="card" id="analysts-community"><h2>十三、机构与个人投资者观点</h2><h3>13.1 机构在调整什么</h3><div aria-label="按发布日期和材料类型区分机构判断" class="report-table" role="region"><div class="table-scroll"><table><caption>按发布日期和材料类型区分机构判断</caption><thead><tr><th scope="col">来源</th><th scope="col">观点与数字</th><th scope="col">如何检验</th></tr></thead><tbody><tr><td>星展 Andy Yu · 11 月 19 日个股研报</td><td>因 AI 成本、广告毛利及支付收入，下调 2026–2028 年调整后归母盈利预测约 1%、6%、7%。对核心业务采用的 2027 年倍数降至 16 倍，目标价由 690 降至 580 港元。</td><td>下一期分部毛利及 2027 盈利修订能否企稳。</td></tr><tr><td>大华继显 Julia Pan、Ooi Su Yann · 11 月 19 日个股研报</td><td>指出 AI 成本与算力预付拖累经营利润和现金；维持其机构评级，目标价由 537 降至 500 港元。</td><td>区分已付资本开支、正在占用的预付款和实际退款。</td></tr><tr><td>韩亚证券 · 12 月 4 日行业周报</td><td>关注低成本推理与免费推广带来的付费机会，未提供本周同口径的腾讯盈利修订。</td><td>留存和收费占比改善，才能验证推广转化为收入。</td></tr></tbody></table></div></div><p class="source-line"><a href="https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/700_HK_11192026.xml">星展 Andy Yu 个股研报</a> · <a href="https://uobkh.com.hk/en/research/company-hk-tencent-holdings-19112026">大华继显个股研报</a> · <a href="https://file.hanaw.com/download/research/FileServer/WEB/strategy/market/2026/12/04/ChinaWeekly_final.pdf#page=6">韩亚证券行业周报，第 6 页</a></p><h3>13.2 实际使用者和销售渠道的分歧</h3><p>12 月 4 日 V2EX 一则开发者讨论中，有人担心赠送积分停止后用户流失，也有人看重免配置和微信连接器。12 月 7 日《AI 办公无新事》采访的一名渠道销售称，其约三个月内联系约百次，仅两单走完采购。该计数属于个人经验，无法外推腾讯全公司的获客率。</p><p>此前窗口的雪球作者刘成岗讨论了持续付费能否覆盖推理和折旧。以上分别是一个开发者讨论串、一篇采访和一篇历史投资者文章；本周可复核的雪球、微博独立投资观点不足以判定整体情绪。腾讯员工内部用量也受到预算规则影响，澎湃新闻刊载的内部信称 12 月 7 日起取消外部模型额度比例限制。验证需求应看独立付费客户。</p><p class="source-line"><a href="https://www.v2ex.com/t/1262166">V2EX 开发者讨论，12 月 4 日</a> · <a href="https://www.huxiu.com/article/4911477.html">硅星人 Pro 渠道采访，虎嗅刊载</a> · <a href="https://www.xueqiu.com/6623660105/419096020">雪球刘成岗，11 月 29 日</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34632767">澎湃新闻记者范佳来及内部信全文</a></p></section>
+<section class="card" id="conclusion"><h2>十四、综合判断与下次验证</h2><p><strong>腾讯的核心检验是算力付款之后还能留下多少现金。</strong> 三季度云收入同比增长 35%，但剔除算力预付款后的自由现金流也从二季度 376 亿元降至 169 亿元。若下一季现金反弹，需同时看到付费续约与资源启用，才能区分客户经营改善和一次性退款。</p><h3>14.1 对照上期观察项</h3><div aria-label="12 月 1 日的判断逐项复核" class="report-table" role="region"><div class="table-scroll"><table><caption>12 月 1 日的判断逐项复核</caption><thead><tr><th scope="col">上期判断及观察项</th><th scope="col">截至本期的证据／结论</th><th scope="col">下一验证点</th></tr></thead><tbody><tr><td>WorkBuddy 限免与 Chatterfly 上线能否留住付费用户</td><td>已核实第三方分销计划，实际推送范围待证。12 月 3 日亿咖通公告和 12 月 8 日 Mac 连接器报道均涉及渠道。留存、续约和单位经济性待验证。</td><td>12 月 31 日限免节点之后的付费留存、确认收入与推理毛利；Chatterfly 满 30 天后的留存。</td></tr><tr><td>预付会下降，实际自由现金流能否恢复</td><td>财务判断待验证。12 月 4 日披露只更新股本；三季报中的负 691 亿元仍是最近实绩。</td><td>四季及全年业绩公布时比较实际与剔除预付的自由现金流、现金资本开支、退款与运营回款。</td></tr><tr><td>算力许可是否改变交付</td><td>验证条件更明确。BIS 说明部分既有服务须在 2 月 17 日前获授权，12 月 8 日议员要求审视美国境内数据中心。具体合同交付或退款未核实。</td><td>2027 年 2 月 17 日适用的授权进展；个别合同的替代、交付与设备启用。</td></tr><tr><td>资本分配和盈利预测是否随之改变</td><td>股数已核实净减 208.67 万股；2027 年 EPS 快照近七日下降 1.15%。两项都没有给出产品的付费质量。</td><td>12 月股份月报、下一次实际回购；跟踪同一机构在下一财报前后的盈利调整。</td></tr></tbody></table></div></div><p class="source-line"><a href="../../../reports/00700/2026-12-01/index.html">12 月 1 日报告</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401691_c.pdf">披露易翌日披露表</a> · <a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">BIS 12 月 1 日问答</a> · <a href="https://www.tencent.com/zh-hk/investors/investor-kit-calendar/">腾讯投资者日历</a></p><h3>14.2 四种可能路径</h3><div aria-label="用可观察结果区分经营路径" class="report-table" role="region"><div class="table-scroll"><table><caption>用可观察结果区分经营路径</caption><thead><tr><th scope="col">情景</th><th scope="col">支持它的事实将是什么</th><th scope="col">推翻或削弱它的变化</th></tr></thead><tbody><tr><td>经营和现金同步改善</td><td>实际与剔除预付的现金流均回升，企业付费留存上升</td><td>现金改善来自退款，而客户续约和单位毛利没有改善</td></tr><tr><td>收入先兑现，现金继续受压</td><td>收费任务增加，正常化经营现金改善，但为设备和新增容量继续付款</td><td>设备到货后低利用，或维持收入仍需加大补贴</td></tr><tr><td>用量增长，经济性落后</td><td>促销期使用强，恢复计费后流失，集团与剔除新 AI 产品的经营利润差额扩大</td><td>免费转付费提升，单位任务毛利和非 IFRS 经营利润率共同改善</td></tr><tr><td>供应受约束</td><td>海外算力审批或替代交付延迟，影响训练迭代、客户履约或预付可收回性</td><td>供应商取得所需授权或国产资源按相近成本交付，客户部署如期</td></tr></tbody></table></div></div><p>长期判断应在三个条件触发时复核：获客需要持续更高补贴且现金回报下降；按一致口径取得的长期估值样本显示进入历史极端区间；或同等风险下其他资产的可验证现金回报改变。</p></section>
+<section class="card" id="data-notes"><h2>十五、数据说明</h2><h3>15.1 数据口径与方法论</h3><p>收盘 347.60 港元 × 9,090,558,139 股，得市值 31,598.78 亿港元；乘 12 月 9 日 1 港元兑人民币 0.85649 元的中间价，得人民币 27,064.04 亿元。收盘与中间价同日、形成时间不同。TTM 指截至 2026 年 9 月的四季，计算方法为 2025 年第四季加 2026 年前九月。公司口径季度自由现金流用其披露的取整额，滚动合计 340 + 567 − 138 − 691 = 78 亿元。</p><p>反向估值用经营企业的税后自由现金流（FCFF），排除分别估值的投资组合收益及处置，并按正常经营所需计入设备和算力付款。五年现金流的现值合计约 6,473 亿元。第六年现金流 =（经营价值 − 显式期现金流现值）× 1.10⁵ ×（10% − 3%）。折现率反映人民币名义回报要求和业务、监管风险；3% 为长期名义增长假设。</p><p class="source-line"><a href="https://stockanalysis.com/quote/hkg/0700/history/">Stock Analysis 港股历史收盘</a> · <a href="https://www.xinhuanet.com/20261209/e667673072604e618a8e6fb3d27aeb81/c.html">12 月 9 日中国外汇交易中心中间价</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a> · <a href="../../../sources/00700/Filings/00700_2025%E5%B9%B4_%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%85%AC%E5%B8%83_2026-03-18.pdf">2025 年度业绩公告</a> · <a href="https://static.www.tencent.com/website-2026-upload/Tencent-3Q26-earnings-presentation-1dfb9c.pdf">腾讯业绩演示原件</a></p><details id="valuation-input"><summary>查看估值底稿（JSON，可复制或下载）</summary><p class="source-line" id="model-actions">下载文件名 00700_估值底稿_2026-12-09.json</p><pre id="valuation-json">{
+  "证券": "腾讯控股 00700，香港联交所港币柜台普通股",
+  "报告日期": "2026-12-09",
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "billion",
+  "单位": "金额为十亿元人民币，股份为十亿股，每股报价折算成人民币。",
+  "price": 297.715924,
+  "shares": 9.090558139,
+  "net_debt": -477.585,
+  "cash_flows": [
+    100,
+    140,
+    180,
+    220,
+    250
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM 已确认收入": 802.95,
+    "Q3×4 运行率": 829.344
+  },
+  "steady_margins": [
+    0.2,
+    0.25
+  ],
+  "市值输入": {
+    "收盘日期": "2026-12-09",
+    "行情时间": "2026-12-09T16:08:43+08:00",
+    "每股港元": 347.6,
+    "前收盘港元": 349.4,
+    "上期报告收盘港元": 350.0,
+    "人民币每港元_12月9日中间价": 0.85649,
+    "股份来源日": "2026-11-30",
+    "已发行普通股_不含库存股": 9090558139,
+    "库存股": 0,
+    "股数处理": "采用最近月末已发行股份，港币与人民币柜台只计一次。潜在期权没有加到总股数，摊薄风险可用公告摊薄每股盈利交叉观察。",
+    "市值_十亿港元": 3159.8780091164,
+    "市值_十亿元人民币": 2706.4039160281054
+  },
+  "经营价值调整_十亿元人民币": {
+    "2026年9月末净债务": 13.702,
+    "非控股权益账面金额": 86.363,
+    "上市被投资企业权益公允价值": 505.4,
+    "非上市被投资企业权益账面值": 397.2,
+    "上市投资计入比例": 0.75,
+    "非上市投资计入比例": 0.5,
+    "说明": "脚本字段 net_debt 为净权利要求合计。股权价值加净债务和非控股权益，减折价后的非经营投资。少数股东权益用账面值作为代理，处置税费及流动性影响用折价近似。债务与投资以三季度末为基准。10月发行票据后的净债务和投资组合最新市值有待四季度财报更新。"
+  },
+  "现金流设定": "沿用12月1日情景。显式期为假设的企业经营自由现金流，已扣正常的现金资本开支、内容及租赁付款，包括付现的算力采购并剔除投资资产产生的收益和处置。它们是付款逐步正常化的条件假设，与已披露集团自由现金流口径不同。10%为包含业务、监管和人民币现金流风险的研究折现要求，3%为长期名义增速情景。估值先求五年后支持当日经营价值的第六年现金流，没有预设第六年与第五年平滑衔接。",
+  "财务基期": {
+    "期间": "截至2026年9月的四个季度",
+    "2025Q4加2026前九月_十亿元人民币": {
+      "收入": [
+        194.371,
+        608.579
+      ],
+      "IFRS归母盈利": [
+        58.26,
+        177.727
+      ],
+      "非IFRS归母盈利": [
+        64.694,
+        202.839
+      ]
+    },
+    "滚动收入": 802.95,
+    "滚动IFRS归母盈利": 235.987,
+    "滚动非IFRS归母盈利": 267.533,
+    "滚动公司自由现金流_依季度取整披露并相加": [
+      34,
+      56.7,
+      -13.8,
+      -69.1
+    ],
+    "普通股股东应占账面净值_十亿元人民币": 1211.581,
+    "非IFRS基本每股盈利_2025Q4与2026年前九月": [
+      7.144,
+      22.48
+    ],
+    "历史现金股息_每股港元": 5.3
+  },
+  "倍数及收益率": {
+    "IFRS归母市盈率": 11.468444939882728,
+    "非IFRS归母市盈率": 10.116149843301967,
+    "市销率": 3.3705758964170935,
+    "市净率_归母账面权益": 2.233778770076541,
+    "公司自由现金流倍数_股权市值除以四季之和": 346.97486102924427,
+    "历史税前股息率": 0.01524741081703107,
+    "非IFRS基本EPS口径市盈率": 10.04982190116122,
+    "滚动现金转化率": 0.029155281778322672
+  },
+  "历史基本非IFRS每股盈利口径": {
+    "说明": "各年最后交易日的未复权收盘价乘当日汇率，除以该财年事后公布的基本每股盈利。五个年末样本用于描述观察位置，不能还原当时投资者已知的估值。",
+    "输入与倍数": [
+      {
+        "year": 2021,
+        "date": "2021-12-31",
+        "close": 456.8,
+        "hkdToCny": 0.8166598611678236,
+        "basicNonIfrsEps": 12.99261387230787,
+        "pe": 28.712484512186705
+      },
+      {
+        "year": 2022,
+        "date": "2022-12-30",
+        "close": 334.0,
+        "hkdToCny": 0.893415527561869,
+        "basicNonIfrsEps": 12.138,
+        "pe": 24.584015999807566
+      },
+      {
+        "year": 2023,
+        "date": "2023-12-29",
+        "close": 293.6,
+        "hkdToCny": 0.9080177971488241,
+        "basicNonIfrsEps": 16.67811734481322,
+        "pe": 15.984659403167209
+      },
+      {
+        "year": 2024,
+        "date": "2024-12-31",
+        "close": 417.0,
+        "hkdToCny": 0.9433072351664937,
+        "basicNonIfrsEps": 24.027,
+        "pe": 16.371545222642357
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-31",
+        "close": 599.0,
+        "hkdToCny": 0.8973438621679827,
+        "basicNonIfrsEps": 28.577,
+        "pe": 18.809146286825825
+      }
+    ]
+  },
+  "来源": {
+    "收盘报价": "https://qt.gtimg.cn/q=hk00700",
+    "价格交叉核对": "https://stockanalysis.com/quote/hkg/0700/history/",
+    "中国外汇交易中心": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html",
+    "人民币中间价日期及金额": "https://www.xinhuanet.com/20261209/e667673072604e618a8e6fb3d27aeb81/c.html",
+    "港交所11月股份月报": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401692.pdf",
+    "11月股份月报本地": "../Filings/00700_2026年11月_股份变动月报表_2026-12-04.pdf",
+    "2026年三季度_页2及17至21": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf",
+    "2025年年度业绩": "https://static.www.tencent.com/uploads/2026/03/18/f78591955e05a6db4e31e128bdaefefa.pdf",
+    "2026年一季度现金流": "https://static.www.tencent.com/uploads/2026/05/13/47382ae415a209fd161bc19a1f9b3704.pdf",
+    "2026年第三季度演示_二季度自由现金流对照": "https://static.www.tencent.com/website-2026-upload/Tencent-3Q26-earnings-presentation-1dfb9c.pdf",
+    "2025股息公告": "https://static.www.tencent.com/uploads/2026/03/18/02307f3c6f25fffc024309132072712c.pdf",
+    "历史年度输入来源": "../Filings/00700_估值计算记录_2026-11-19.json"
+  },
+  "基准反推结果": {
+    "mode": "enterprise",
+    "currency": "CNY",
+    "amount_unit": "billion",
+    "enterprise_value": 2228.8189160281054,
+    "explicit_fcff_pv": 647.341525355322,
+    "first_steady_year": 6,
+    "required_steady_fcff": 178.28896067166977,
+    "margins": [
+      {
+        "fcff_margin": 0.2,
+        "required_revenue": 891.4448033583488,
+        "cagr_by_base": {
+          "TTM 已确认收入": 0.017577883367166702,
+          "Q3×4 运行率": 0.01210745800970603
+        }
+      },
+      {
+        "fcff_margin": 0.25,
+        "required_revenue": 713.1558426866791,
+        "cagr_by_base": {
+          "TTM 已确认收入": -0.019571357492127794,
+          "Q3×4 运行率": -0.024842071208318717
+        }
+      }
+    ]
+  },
+  "单因素敏感性": {
+    "折现率9%": {
+      "覆盖输入": {
+        "discount_rate": 0.09
+      },
+      "第六年企业现金流_十亿元人民币": 144.19163726010572
+    },
+    "折现率11%": {
+      "覆盖输入": {
+        "discount_rate": 0.11
+      },
+      "第六年企业现金流_十亿元人民币": 215.7148887755442
+    },
+    "投资组合估值贡献设零": {
+      "覆盖输入": {
+        "net_debt": 100.065
+      },
+      "第六年企业现金流_十亿元人民币": 243.4107377766698
+    },
+    "前五年逐年现金流各低25%": {
+      "覆盖输入": {
+        "cash_flows": [
+          75.0,
+          105.0,
+          135.0,
+          165.0,
+          187.5
+        ]
+      },
+      "第六年企业现金流_十亿元人民币": 196.53358567166975
+    }
+  },
+  "单机构远期盈利观察": {
+    "机构": "大华继显",
+    "研报日期": "2026-11-19",
+    "页码": "1, Key Financials",
+    "FY26F EPS_人民币元": 26.539,
+    "FY27F EPS_人民币元": 29.019,
+    "FY26F 市盈率": 11.218053581521533,
+    "FY27F 市盈率": 10.259344705193149,
+    "预测EPS增幅_百分数": 9.34473793285353,
+    "FY26F市盈率除以预测次年每股盈利增幅_百分数": 1.2004674354838716,
+    "说明": "原表 EPS 两列为 2,653.9、2,901.9，结合 PE 对照按每股人民币分换算。采用同一机构的盈利预测和12月9日港币收盘价，机构报告的原始倍数以11月研报的股价计算。",
+    "来源": "https://uobkh.com.hk/strapi-uploads/Tencent_Holdings_700_HK_b4e0a7b253.pdf"
+  }
+}
+</pre></details><h3>15.2 与上期报告的变化</h3><p>12 月 1 日版以每股 350.00 港元和 10 月末股数估值，本期更新收盘、汇率与 11 月末股数。五年经营现金假设相同，第六年现金门槛由约 1,803 亿降至 1,783 亿元。新增证据包括预测均值时间序列、Flyme 计划、分档积分表，以及上期定稿后刊出的短剧治理要求和 12 月 8 日美国参议员函件。</p><p class="source-line"><a href="../../../reports/00700/2026-12-01/index.html">12 月 1 日报告</a> · <a href="../../../sources/00700/Filings/00700_2026%E5%B9%B411%E6%9C%88_%E8%82%A1%E4%BB%BD%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">11 月股份变动月报</a> · <a href="../../../sources/00700/Filings/00700_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_2026-12-04.pdf">12 月 4 日翌日披露表</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">港交所三季报</a></p><h3>15.3 取数更正记录</h3><p>12 月 9 日腾讯报价与 Stock Analysis 的当日收盘同为 347.60 港元。12 月 9 日较前一交易日的 349.40 港元下跌 0.52%，较 12 月 1 日收盘 350.00 港元下跌 0.69%。上期股本以本期港交所月报滚动更新；旧回购注销及员工计划发行分别计入股数变动。不同平台的盈利预测上修、下修家数未完全对齐，本文只采用可交叉核对的均值。</p><p class="source-line"><a href="https://qt.gtimg.cn/q=hk00700">腾讯财经行情</a> · <a href="https://stockanalysis.com/quote/hkg/0700/history/">Stock Analysis 港股历史收盘</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401693_c.pdf">披露易股份月报</a> · <a href="https://finance.yahoo.com/quote/0700.HK/analysis/">Yahoo Finance 盈利预测表</a> · <a href="https://twelvedata.com/markets/354132/stock/hkex/0700/analysis">Twelve Data 盈利预测及趋势</a></p><h3>15.4 已知局限</h3><p>发行人未逐项披露算力供应商、退款到账、训练资源利用率、WorkBuddy 分渠道续约及混元各档任务量。12 月内的用户评论与具名研报覆盖有限，聚合盈利预测的历史样本名单不可见。投资持仓采用 9 月末计量，历史估值仅五个年末样本。上述事项在新一季业绩、合同结果及下一轮预测公布后可重新核验。</p></section>
+<footer class="footnote"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></footer></main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E8%85%BE%E8%AE%AF%E6%8E%A7%E8%82%A1%EF%BC%8800700%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E8%85%BE%E8%AE%AF%E6%8E%A7%E8%82%A1%EF%BC%8800700%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>

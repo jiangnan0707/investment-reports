@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-09T19:16:08+08:00"><title>紫金矿业 2026-12-09 · 移动版 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+body { font-variant-numeric:tabular-nums; }
+.container { padding-top:0; }
+header .meta { opacity:.88; }
+.main-content { width:100%; }
+.card p + p { margin-top:.85em; }
+.card p { margin-bottom:.7em; }
+.card a, .footnote a { color:#246345; text-underline-offset:3px; }
+.card a:hover { color:#174b35; }
+.source { color:#56695c; font-size:12px; line-height:1.8; margin-top:10px; }
+.source a { white-space:normal; }
+.table-scroll { width:100%; max-width:100%; overflow-x:auto; }
+.table-scroll table { line-height:1.55; }
+thead th { text-align:left; white-space:normal; }
+tbody td { vertical-align:top; }
+tbody td:first-child { font-weight:620; }
+.card h3:first-of-type { margin-top:21px; }
+.summary-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.summary-item { min-width:0; }
+.chart svg { width:100%; height:auto; display:block; }
+.chart svg text { font-family:inherit; font-size:14px; fill:#334b3c; }
+.market-mobile-summary { border-left:4px solid #347752; background:#f0f7f0; padding:15px 18px; font-size:15px; }
+.reading { margin:16px 0 2px; padding:12px 16px; border:1px solid var(--border); border-radius:7px; }
+.reading summary, .mobile-toc summary { cursor:pointer; font-weight:650; color:var(--accent); }
+.reading[open] summary { margin-bottom:10px; }
+.model-raw pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:26em; overflow:auto; padding:.8em; font-size:12px; background:var(--bg-stripe); }
+.sidebar-group-title { letter-spacing:0; }
+.mobile-toc { display:none; }
+.card .stale-warning { margin-bottom:14px; }
+@media screen and (max-width:900px) { .sidebar { display:none; } .mobile-toc { display:block; margin:0 0 15px; padding:12px 17px; background:white; border:1px solid var(--border); border-radius:8px; } .mobile-toc nav { display:grid; grid-template-columns:1fr 1fr; gap:4px 12px; margin-top:9px; } .mobile-toc a { color:var(--accent); font-size:13px; } .container { padding-top:0; } }
+@media screen and (max-width:640px) { .summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .table-scroll table { display:table; min-width:400px; font-size:13px; } .table-scroll { margin:13px 0; } .table-scroll table { margin:0; } .card { padding:19px 15px; } header { margin-bottom:15px; } .chart svg text { font-size:17px; } .mobile-toc nav { grid-template-columns:1fr; } }
+@media print { .mobile-toc { display:none; } .table-scroll { overflow:visible; } }
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research compact"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/601899/index.html">披露资料</a><a href="index.html">PC 完整版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">601899 <span>·</span> 2026-12-09 <span>·</span> 移动精简版</div><h1>紫金矿业</h1></header><main class="mobile-report"><section aria-labelledby="key-data"><h2 id="key-data">关键数字</h2><div class="key-numbers"><div><span>A 股收盘 · 元</span><strong>24.80</strong></div><div><span>H 股收盘 · 港元</span><strong>25.36</strong></div><div><span>同日 A/H 溢价</span><strong>+14.18%</strong></div><div><span>A 股滚动市盈率</span><strong>9.23×</strong></div><div><span>A 股市净率</span><strong>3.16×</strong></div><div><span>近十二月税前股息率</span><strong>3.23%</strong></div></div></section><section><h2>核心图表</h2><figure class="mobile-chart"><figcaption>完成全年产量计划，四季度需比三季度多产多少 各产品三季度＝100</figcaption><figure class="chart"><figcaption class="chart-title">完成全年产量计划，四季度需比三季度多产多少 <small>各产品三季度＝100</small></figcaption><div class="chart-legend"><span><i style="background:#2d6a4f"></i>三季度实际</span><span><i style="background:#a8712f"></i>四季度所需</span></div><svg aria-label="各产品三季度产量为100，完成年初计划对应四季度矿山产金149、矿山产铜137、当量碳酸锂115。" role="img" viewbox="0 0 600 210"><line stroke="#d5e2d9" x1="40" x2="590" y1="174.0" y2="174.0"></line><text text-anchor="end" x="34" y="178.0">0</text><line stroke="#d5e2d9" x1="40" x2="590" y1="129.0" y2="129.0"></line><text text-anchor="end" x="34" y="133.0">50</text><line stroke="#d5e2d9" x1="40" x2="590" y1="84.0" y2="84.0"></line><text text-anchor="end" x="34" y="88.0">100</text><line stroke="#d5e2d9" x1="40" x2="590" y1="39.0" y2="39.0"></line><text text-anchor="end" x="34" y="43.0">150</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="84" y="84.0"></rect><text text-anchor="middle" x="103.5" y="78.0">100</text><rect fill="#a8712f" height="134.0" rx="2" width="39" x="134" y="40.0"></rect><text text-anchor="middle" x="153.5" y="34.0">149</text><text text-anchor="middle" x="128" y="198">矿山产金</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="258" y="84.0"></rect><text text-anchor="middle" x="277.5" y="78.0">100</text><rect fill="#a8712f" height="122.9" rx="2" width="39" x="308" y="51.1"></rect><text text-anchor="middle" x="327.5" y="45.1">137</text><text text-anchor="middle" x="302" y="198">矿山产铜</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="432" y="84.0"></rect><text text-anchor="middle" x="451.5" y="78.0">100</text><rect fill="#a8712f" height="103.4" rx="2" width="39" x="482" y="70.6"></rect><text text-anchor="middle" x="501.5" y="64.6">115</text><text text-anchor="middle" x="476" y="198">当量碳酸锂</text></svg></figure></figure><figure class="mobile-chart"><figcaption>前三季利润、现金与购建支出 亿元</figcaption><figure class="chart"><figcaption class="chart-title">前三季利润、现金与购建支出 <small>亿元</small></figcaption><div class="chart-legend"><span><i style="background:#9ebcab"></i>2025 年</span><span><i style="background:#2d6a4f"></i>2026 年</span></div><svg aria-label="前三季归母净利润、经营现金净额和购建支出，同比均增加，单位亿元。" role="img" viewbox="0 0 620 219"><line stroke="#d5e2d9" x1="48" x2="604" y1="173.0" y2="173.0"></line><text text-anchor="end" x="42" y="177.0">0</text><line stroke="#d5e2d9" x1="48" x2="604" y1="123.0" y2="123.0"></line><text text-anchor="end" x="42" y="127.0">300</text><line stroke="#d5e2d9" x1="48" x2="604" y1="73.0" y2="73.0"></line><text text-anchor="end" x="42" y="77.0">600</text><line stroke="#d5e2d9" x1="48" x2="604" y1="23.0" y2="23.0"></line><text text-anchor="end" x="42" y="27.0">900</text><rect fill="#9ebcab" height="63.11" rx="2" width="44" x="80" y="109.89"></rect><text text-anchor="middle" x="102" y="102.89">379</text><rect fill="#2d6a4f" height="95.88" rx="2" width="44" x="129" y="77.12"></rect><text text-anchor="middle" x="151" y="70.12">575</text><text text-anchor="middle" x="126" y="201">归母净利润</text><rect fill="#9ebcab" height="86.85" rx="2" width="44" x="260" y="86.15"></rect><text text-anchor="middle" x="282" y="79.15">521</text><rect fill="#2d6a4f" height="140.46" rx="2" width="44" x="309" y="32.54"></rect><text text-anchor="middle" x="331" y="25.54">843</text><text text-anchor="middle" x="306" y="201">经营现金净额</text><rect fill="#9ebcab" height="25.30" rx="2" width="44" x="440" y="147.70"></rect><text text-anchor="middle" x="462" y="140.70">152</text><rect fill="#2d6a4f" height="31.62" rx="2" width="44" x="489" y="141.38"></rect><text text-anchor="middle" x="511" y="134.38">190</text><text text-anchor="middle" x="486" y="201">购建长期资产支出</text></svg></figure></figure></section><section><h2>研究速读</h2><article><h3>核心判断</h3><p>四季度要验证的是金铜销量能否弥补金锭价差收窄。赤峰全季产量目标上端仅相当于紫金较三季度所需黄金增量的约 35%，交割后归母贡献还受少数股东和成本影响。朱诺供电已有进展，塞尔维亚博尔二期后续规划待决，国内外新增铜量应按各项目实际投产进度估算。</p></article><article><h3>经营变化</h3><p>三季度金锭每克毛利由 619.82 元降至 539.40 元，铜精矿每吨毛利由 58,497 元升至 61,889 元。两类产品的利润方向已经分化，四季度扩产能否扩大股东收益，需要同时看到可售量和实现价。</p></article><article><h3>估值与风险</h3><p>A 股现价对应 9.23 倍滚动归母利润。若按人民币 9% 的股权回报要求、20 年等额现金与零期末残值计算，每年需产生约 722 亿元归母股东现金。取两年同期金铜实现价中点的情景约为 538 亿元。差额取决于金铜价差、扩产投入及可分配给母公司股东的比例。</p></article></section><section><h2>市场预期发生了什么变化</h2><p class="market-mobile-summary">11 月全球黄金 ETF 减持 21 吨，证实上期观察到的流出；12 月 1–9 日沪金同合约收盘却反弹 3.26%。朱诺供电已并网，采选投产待证，塞尔维亚博尔二期的后续规划仍待政府决定。跟踪四季度金锭每克毛利、朱诺首批精矿及博尔规划文件。仅核到一宗近期 H 股目标价修订，A 股一致盈利预期与社区观点覆盖不足。<a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12">世界黄金协会 11 月月报</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261209.dat">上期所 12 月 9 日日表</a> · <a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="https://www.appurs.gov.rs/%D0%BE%D0%B1%D0%B0%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0/">塞尔维亚规划机构 11 月 20 日通知</a> · <a href="https://www.parlament.gov.rs/Second_Sitting_of_the_Environmental_Protection_Committee.54231.537.html">塞尔维亚国民议会 12 月 7 日会议记录</a> · <a href="https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1558316&amp;NewsSource=HK6&amp;NewsType=">阿思达克对汇丰报告的报道</a></p></section><section><h2>资料与出处</h2><ul class="source-list"><li><a href="https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=601899">上交所公司概况</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF">巨潮三季报原件</a></li><li><a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a></li><li><a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-22.pdf">紫金半年报</a></li><li><a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a></li><li><a href="../../../sources/601899/Filings/02899_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91%E4%BA%A4%E5%89%B2%E5%AE%8C%E6%88%90%E5%85%AC%E5%91%8A_2026-10-22.pdf">赤峰交割公告</a></li><li><a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a></li><li><a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a></li></ul><a href="../../../sources/601899/index.html">披露资料</a></section><a class="read-complete" href="index.html">查看完整报告 <span aria-hidden="true">→</span></a></main><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>

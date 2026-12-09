@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-09T19:16:08+08:00"><title>紫金矿业 2026-12-09 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+body { font-variant-numeric:tabular-nums; }
+.container { padding-top:0; }
+header .meta { opacity:.88; }
+.main-content { width:100%; }
+.card p + p { margin-top:.85em; }
+.card p { margin-bottom:.7em; }
+.card a, .footnote a { color:#246345; text-underline-offset:3px; }
+.card a:hover { color:#174b35; }
+.source { color:#56695c; font-size:12px; line-height:1.8; margin-top:10px; }
+.source a { white-space:normal; }
+.table-scroll { width:100%; max-width:100%; overflow-x:auto; }
+.table-scroll table { line-height:1.55; }
+thead th { text-align:left; white-space:normal; }
+tbody td { vertical-align:top; }
+tbody td:first-child { font-weight:620; }
+.card h3:first-of-type { margin-top:21px; }
+.summary-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.summary-item { min-width:0; }
+.chart svg { width:100%; height:auto; display:block; }
+.chart svg text { font-family:inherit; font-size:14px; fill:#334b3c; }
+.market-mobile-summary { border-left:4px solid #347752; background:#f0f7f0; padding:15px 18px; font-size:15px; }
+.reading { margin:16px 0 2px; padding:12px 16px; border:1px solid var(--border); border-radius:7px; }
+.reading summary, .mobile-toc summary { cursor:pointer; font-weight:650; color:var(--accent); }
+.reading[open] summary { margin-bottom:10px; }
+.model-raw pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:26em; overflow:auto; padding:.8em; font-size:12px; background:var(--bg-stripe); }
+.sidebar-group-title { letter-spacing:0; }
+.mobile-toc { display:none; }
+.card .stale-warning { margin-bottom:14px; }
+@media screen and (max-width:900px) { .sidebar { display:none; } .mobile-toc { display:block; margin:0 0 15px; padding:12px 17px; background:white; border:1px solid var(--border); border-radius:8px; } .mobile-toc nav { display:grid; grid-template-columns:1fr 1fr; gap:4px 12px; margin-top:9px; } .mobile-toc a { color:var(--accent); font-size:13px; } .container { padding-top:0; } }
+@media screen and (max-width:640px) { .summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .table-scroll table { display:table; min-width:400px; font-size:13px; } .table-scroll { margin:13px 0; } .table-scroll table { margin:0; } .card { padding:19px 15px; } header { margin-bottom:15px; } .chart svg text { font-size:17px; } .mobile-toc nav { grid-template-columns:1fr; } }
+@media print { .mobile-toc { display:none; } .table-scroll { overflow:visible; } }
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/601899/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">601899 <span>·</span> 2026-12-09 <span>·</span> PC 完整版</div><h1>紫金矿业</h1><p>2026 年 12 月 9 日分析报告 ｜ 沪市 A 股 · 香港 H 股 02899 ｜ 最新财务期 2026 年前三季度</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、商业模式与利润来源</a></li><li><a href="#core-metric">四、核心指标 · 矿产金铜的销量与单位毛利</a></li><li><a href="#financials">五、最新财务数据 · 盈利与现金</a></li><li><a href="#projects">六、项目进展与股东回报</a></li><li><a href="#policy">七、政策风险</a></li><li><a href="#market-expectations">八、市场预期发生了什么变化</a></li><li><a href="#valuation">九、估值与股东现金门槛</a></li><li><a href="#bull-bear">十、多空核心分歧</a></li><li><a href="#analysts">十一、券商分析师样本</a></li><li><a href="#reddit">十二、个人投资者在问什么</a></li><li><a href="#conclusion">十三、综合判断与论点追踪</a></li><li><a href="#notes">十四、数据说明</a></li></ul></aside><main class="main-content report-body">
+
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p>上交所与公司定期报告确认，601899 为紫金矿业集团股份有限公司在上海上市的人民币 A 股普通股，同一发行人在香港上市 H 股（02899）。投资收益来自公司经营及股东分配，分析对象为矿山、冶炼业务及对应的股东现金。<a href="https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=601899">上交所公司概况</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF">巨潮三季报原件</a></p>
+<p class="stale-warning">研究截至 2026 年 12 月 9 日晚，包含当日 18:16 发布的港交所报表。行情为当日两地收盘，最近集团定期财务截至 9 月 30 日，三季报未经审计。赤峰黄金 10 月 22 日起纳入合并范围，四季度利润及交割后的现金贡献尚待定期报告。</p>
+<p><span class="src-badge src-s">一手</span> 公司、交易所、政府与数据发布方　<span class="src-badge src-2">二手</span> 行情服务与媒体转述　<span class="src-badge src-3">三方</span> 投资者讨论　<span class="src-badge src-e">推算</span> 报表衍生值与情景　<span class="src-badge src-t">时效</span> 有更新窗口的观察。</p>
+<details class="reading"><summary>财报、说明会与近期资本事项的本地原件</summary><p><a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-22.pdf">紫金半年报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/02899_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91%E4%BA%A4%E5%89%B2%E5%AE%8C%E6%88%90%E5%85%AC%E5%91%8A_2026-10-22.pdf">赤峰交割公告</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a></p><p><a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a> · <a href="../../../sources/601899/Filings/601899_%E4%B8%8A%E8%AF%81e%E4%BA%92%E5%8A%A8%E4%B8%83%E9%A1%B9%E9%97%AE%E7%AD%94%E6%91%98%E8%A6%81_2026-12-04.html">12 月 4 日七项互动问答</a> · <a href="../../../sources/601899/Filings/601899_2026-11-20_A%E8%82%A1%E5%9B%9E%E8%B4%AD%E6%96%B9%E6%A1%88.pdf">回购方案</a> · <a href="../../../sources/601899/Filings/601899_2026-12-02_A%E8%82%A1%E5%9B%9E%E8%B4%AD%E8%BF%9B%E5%B1%95%E5%85%AC%E5%91%8A.pdf">11 月回购进展</a> · <a href="../../../sources/601899/Filings/02899_2026-11-30_%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8.pdf">11 月证券变动月报</a> · <a href="../../../sources/601899/Filings/601899_2026-12-03_%E8%82%A1%E7%A5%A8%E6%9C%9F%E6%9D%83%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%A1%8C%E6%9D%83%E6%9C%9F%E8%87%AA%E4%B8%BB%E8%A1%8C%E6%9D%83%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A.pdf">第二个行权期实施公告</a></p><p><a href="../../../sources/601899/Filings/02899_2026-12-01_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 1 日披露表</a> · <a href="../../../sources/601899/Filings/02899_2026-12-04_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 4 日披露表</a> · <a href="../../../sources/601899/Filings/02899_2026-12-07_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 7 日披露表</a> · <a href="../../../sources/601899/Filings/02899_2026-12-09_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 9 日披露表</a></p></details>
+</section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2>
+<p><strong>赤峰在产金矿从 10 月 22 日起进入并表范围，实际新增产量待披露。即使达到赤峰自己的目标上端，紫金离年初黄金产量计划仍有距离。</strong>紫金要完成全年矿产金 105 吨，四季度需产金 34.87 吨，比三季度多 11.44 吨。赤峰自身整个四季度的产量目标为 3.5–4 吨，紫金只合并交割后的业绩。</p>
+<div class="summary-grid"><div class="summary-item"><div class="value">24.80</div><div class="label">A 股收盘 · 元</div></div><div class="summary-item"><div class="value">25.36</div><div class="label">H 股收盘 · 港元</div></div><div class="summary-item"><div class="value">+14.18%</div><div class="label">同日 A/H 溢价</div></div><div class="summary-item"><div class="value">9.23×</div><div class="label">A 股滚动市盈率</div></div><div class="summary-item"><div class="value">3.16×</div><div class="label">A 股市净率</div></div><div class="summary-item"><div class="value">3.23%</div><div class="label">近十二月税前股息率</div></div></div>
+<p>按 A 股价折算全部已发行股份，股权价值为 6,594.52 亿元。若 A 股和 H 股分别按本市场收盘价、以每港元 0.85649 元人民币换算，合计为 6,410.09 亿元，两项均含库存股。12 月 1 日至 9 日，A 股从 24.75 元变为 24.80 元，同日口径 A/H 溢价从 13.20% 扩至 14.18%。</p>
+<figure class="chart"><figcaption class="chart-title">上交所 A 股收盘价 <small>人民币元／股</small></figcaption><svg aria-label="12月1日至9日A股收盘，区间最低收盘24.05元，末日24.80元。" role="img" viewbox="0 0 622 157"><line stroke="#d5e2d9" x1="53" x2="567" y1="123" y2="123"></line><text text-anchor="end" x="41" y="127">24.0</text><line stroke="#d5e2d9" x1="53" x2="567" y1="73.5" y2="73.5"></line><text text-anchor="end" x="41" y="77.5">24.5</text><line stroke="#d5e2d9" x1="53" x2="567" y1="24" y2="24"></line><text text-anchor="end" x="41" y="28">25.0</text><polyline fill="none" points="54,48.8 118,97.3 182,53.7 246,118.0 438,88.3 502,38.8 566,43.8" stroke="#2d6a4f" stroke-width="3"></polyline><circle cx="54" cy="48.8" fill="#2d6a4f" r="3.7"></circle><text fill="#1c543d" text-anchor="middle" x="54" y="37.8">24.75</text><text text-anchor="middle" x="54" y="147">12/1</text><circle cx="118" cy="97.3" fill="#2d6a4f" r="3.7"></circle><text text-anchor="middle" x="118" y="147">12/2</text><circle cx="182" cy="53.7" fill="#2d6a4f" r="3.7"></circle><text text-anchor="middle" x="182" y="147">12/3</text><circle cx="246" cy="118.0" fill="#2d6a4f" r="3.7"></circle><text fill="#1c543d" text-anchor="middle" x="246" y="107.0">24.05</text><text text-anchor="middle" x="246" y="147">12/4</text><circle cx="438" cy="88.3" fill="#2d6a4f" r="3.7"></circle><text text-anchor="middle" x="438" y="147">12/7</text><circle cx="502" cy="38.8" fill="#2d6a4f" r="3.7"></circle><text text-anchor="middle" x="502" y="147">12/8</text><circle cx="566" cy="43.8" fill="#2d6a4f" r="3.7"></circle><text fill="#1c543d" text-anchor="middle" x="566" y="32.8">24.80</text><text text-anchor="middle" x="566" y="147">12/9</text></svg></figure>
+<p class="source">资料　<a href="https://yunhq.sse.com.cn:32042/v1/sh1/dayk/601899?select=date,open,high,low,close,volume&amp;begin=4473&amp;end=4482">上交所 A 股日线</a> · <a href="https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=hk02899,day,2026-12-01,2026-12-09,10">腾讯 H 股日线</a> · <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">外汇管理局中间价</a> · <a href="../../../sources/601899/Filings/02899_2026-11-30_%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8.pdf">11 月证券变动月报</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a></p>
+</section>
+<section class="card" id="business"><h2>三、商业模式与利润来源</h2>
+<p>金、铜贡献了上半年集团毛利的 75.5%。矿山经营者承担品位、回收率和采选成本风险，取得实现售价与单位采选成本之间的收益。外购精矿冶炼还要支付原料成本，同样一元铜销售收入在两种业务中留下的利润相差很大。</p>
+<figure class="chart"><figcaption class="chart-title">集团毛利来自哪些业务 <small>2026 年上半年 · 抵销后</small></figcaption><div aria-label="黄金41.7%，铜33.8%，锂3.4%，其余21.1%" class="stacked-bar"><div style="width:41.7%;background:#87631e">金 41.7%</div><div style="width:33.8%;background:#2d6a4f">铜 33.8%</div><div style="width:21.1%;background:#59695e">其余</div></div><p class="caveat-inline">锂占 3.4%，其余业务合计占 21.1%。</p></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">业务</th><th scope="col">2026 年上半年收入占比</th><th scope="col">同期毛利占比</th><th scope="col">毛利占比减收入占比</th></tr></thead><tbody><tr><td>金</td><td>41.2%</td><td>41.7%</td><td>+0.5 个百分点</td></tr><tr><td>铜</td><td>32.6%</td><td>33.8%</td><td>+1.2 个百分点</td></tr><tr><td>锂</td><td>2.2%</td><td>3.4%</td><td>+1.2 个百分点</td></tr><tr><td>其余</td><td>24.0%</td><td>21.1%</td><td>−2.9 个百分点</td></tr></tbody></table></div>
+<p>前三季铜精矿毛利率 70.34%，冶炼铜毛利率 0.96%。锂产量的快速增长提供新的收入来源，当前金铜单位毛利仍对集团利润影响更大。管理层在业绩会上说明，伴生稀贵金属、硫精矿单独确认收入并分摊成本；横向比较同业现金成本需先统一副产品处理方式。</p>
+<p>按巴菲特的成本优势框架，资源量只有在能以足够低的成本开采时才有经济价值。按费雪的经营验证方法，巨龙二期能否保持回收率、朱诺首批精矿何时交付，比新增备案金属量更能验证这套工程能力。</p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-22.pdf">紫金半年报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-01-24/1224948177.PDF">巨龙二期投产公告</a></p>
+</section>
+<section class="card" id="core-metric"><h2>四、核心指标 · 矿产金铜的销量与单位毛利</h2>
+<p>三季度金锭每克毛利由 619.82 元降至 539.40 元，铜精矿每吨毛利由 58,497 元升至 61,889 元。两类产品的利润方向已经分化，四季度扩产能否扩大股东收益，需要同时看到可售量和实现价。</p>
+<h3>4.1 售价和成本分别发生了什么</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">产品／单位</th><th scope="col">Q2 售价／成本</th><th scope="col">Q3 售价／成本</th><th scope="col">单位毛利 Q2 → Q3</th></tr></thead><tbody><tr><td>金锭 · 元/克</td><td>982.36／362.54</td><td>916.39／376.99</td><td>619.82 → 539.40</td></tr><tr><td>金精矿 · 元/克</td><td>906.09／205.95</td><td>799.50／222.71</td><td>700.14 → 576.79</td></tr><tr><td>铜精矿 · 元/吨</td><td>83,627／25,130</td><td>88,049／26,160</td><td>58,497 → 61,889</td></tr><tr><td>锂盐 · 元/吨</td><td>137,494／49,312</td><td>121,902／45,573</td><td>88,182 → 76,329</td></tr></tbody></table></div>
+<p>三季度销售金锭 13.24 吨、金精矿含金 9.37 吨。在销量与单位成本不变的情景下，两者实现价均少 100 元/克，单季产品毛利约少 22.61 亿元。同期铜精矿、电积铜及电解铜销售量合计 24.51 万吨，若三类实现价均少 1 万元/吨，对应毛利约少 24.51 亿元。该敏感性在税费、少数股东分配之前。<span class="src-badge src-e">推算</span></p>
+<h3>4.2 离年初产量目标还有多远</h3>
+<figure class="chart"><figcaption class="chart-title">完成全年产量计划，四季度需比三季度多产多少 <small>各产品三季度＝100</small></figcaption><div class="chart-legend"><span><i style="background:#2d6a4f"></i>三季度实际</span><span><i style="background:#a8712f"></i>四季度所需</span></div><svg aria-label="各产品三季度产量为100，完成年初计划对应四季度矿山产金149、矿山产铜137、当量碳酸锂115。" role="img" viewbox="0 0 600 210"><line stroke="#d5e2d9" x1="40" x2="590" y1="174.0" y2="174.0"></line><text text-anchor="end" x="34" y="178.0">0</text><line stroke="#d5e2d9" x1="40" x2="590" y1="129.0" y2="129.0"></line><text text-anchor="end" x="34" y="133.0">50</text><line stroke="#d5e2d9" x1="40" x2="590" y1="84.0" y2="84.0"></line><text text-anchor="end" x="34" y="88.0">100</text><line stroke="#d5e2d9" x1="40" x2="590" y1="39.0" y2="39.0"></line><text text-anchor="end" x="34" y="43.0">150</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="84" y="84.0"></rect><text text-anchor="middle" x="103.5" y="78.0">100</text><rect fill="#a8712f" height="134.0" rx="2" width="39" x="134" y="40.0"></rect><text text-anchor="middle" x="153.5" y="34.0">149</text><text text-anchor="middle" x="128" y="198">矿山产金</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="258" y="84.0"></rect><text text-anchor="middle" x="277.5" y="78.0">100</text><rect fill="#a8712f" height="122.9" rx="2" width="39" x="308" y="51.1"></rect><text text-anchor="middle" x="327.5" y="45.1">137</text><text text-anchor="middle" x="302" y="198">矿山产铜</text><rect fill="#2d6a4f" height="90.0" rx="2" width="39" x="432" y="84.0"></rect><text text-anchor="middle" x="451.5" y="78.0">100</text><rect fill="#a8712f" height="103.4" rx="2" width="39" x="482" y="70.6"></rect><text text-anchor="middle" x="501.5" y="64.6">115</text><text text-anchor="middle" x="476" y="198">当量碳酸锂</text></svg></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">产品</th><th scope="col">前三季实际／年初计划</th><th scope="col">Q3 实际</th><th scope="col">达年计划所需 Q4</th><th scope="col">较 Q3</th></tr></thead><tbody><tr><td>矿山产金（吨）</td><td>70.13／105</td><td>23.43</td><td>34.87</td><td>+48.8%</td></tr><tr><td>矿山产铜（万吨）</td><td>81.57／120</td><td>28.13</td><td>38.43</td><td>+36.6%</td></tr><tr><td>当量碳酸锂（万吨）</td><td>7.91／12</td><td>3.55</td><td>4.09</td><td>+14.9%</td></tr></tbody></table></div>
+<p>矿山产铜同比少 1.42 万吨，其中卡莫阿权益铜少 5.61 万吨；剔除卡莫阿，其他项目合计多产约 4.19 万吨。集团矿山产铜包含卡莫阿权益量，产品售价及销售成本表则仅列控股企业。在两张表之间直接套用集团平均售价会高估可归属收入。</p>
+<p>赤峰对整个四季度给出的产金目标上端为 4 吨。即使将这 4 吨全部计入紫金，原有矿山仍需产金 30.87 吨，较三季度多 31.8%。这是假定赤峰实现目标上端的宽松测算，实际并表从 10 月 22 日开始。下一份产量公告需说明新增矿山的统计起点及原有矿山的增量。<span class="src-badge src-e">推算</span></p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a> · <a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a></p>
+</section>
+<section class="card" id="financials"><h2>五、最新财务数据 · 盈利与现金</h2>
+<p>前三季归母净利同比增长 51.93%，经营现金净额增长 61.74%。进入三季度后，归母净利为 183.56 亿元，较二季度回落 3.85%，金锭单位毛利收窄与这一变化方向一致。前三季归属于少数股东的利润 159.85 亿元，已使合并净利与归母净利出现明显差距。</p>
+<figure class="chart"><figcaption class="chart-title">前三季利润、现金与购建支出 <small>亿元</small></figcaption><div class="chart-legend"><span><i style="background:#9ebcab"></i>2025 年</span><span><i style="background:#2d6a4f"></i>2026 年</span></div><svg aria-label="前三季归母净利润、经营现金净额和购建支出，同比均增加，单位亿元。" role="img" viewbox="0 0 620 219"><line stroke="#d5e2d9" x1="48" x2="604" y1="173.0" y2="173.0"></line><text text-anchor="end" x="42" y="177.0">0</text><line stroke="#d5e2d9" x1="48" x2="604" y1="123.0" y2="123.0"></line><text text-anchor="end" x="42" y="127.0">300</text><line stroke="#d5e2d9" x1="48" x2="604" y1="73.0" y2="73.0"></line><text text-anchor="end" x="42" y="77.0">600</text><line stroke="#d5e2d9" x1="48" x2="604" y1="23.0" y2="23.0"></line><text text-anchor="end" x="42" y="27.0">900</text><rect fill="#9ebcab" height="63.11" rx="2" width="44" x="80" y="109.89"></rect><text text-anchor="middle" x="102" y="102.89">379</text><rect fill="#2d6a4f" height="95.88" rx="2" width="44" x="129" y="77.12"></rect><text text-anchor="middle" x="151" y="70.12">575</text><text text-anchor="middle" x="126" y="201">归母净利润</text><rect fill="#9ebcab" height="86.85" rx="2" width="44" x="260" y="86.15"></rect><text text-anchor="middle" x="282" y="79.15">521</text><rect fill="#2d6a4f" height="140.46" rx="2" width="44" x="309" y="32.54"></rect><text text-anchor="middle" x="331" y="25.54">843</text><text text-anchor="middle" x="306" y="201">经营现金净额</text><rect fill="#9ebcab" height="25.30" rx="2" width="44" x="440" y="147.70"></rect><text text-anchor="middle" x="462" y="140.70">152</text><rect fill="#2d6a4f" height="31.62" rx="2" width="44" x="489" y="141.38"></rect><text text-anchor="middle" x="511" y="134.38">190</text><text text-anchor="middle" x="486" y="201">购建长期资产支出</text></svg></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">集团口径 · 亿元</th><th scope="col">2025 前三季</th><th scope="col">2026 前三季</th><th scope="col">2026 Q3／单季同比</th></tr></thead><tbody><tr><td>营业收入</td><td>2,542.00</td><td>2,834.53</td><td>892.74／+3.22%</td></tr><tr><td>归母净利润</td><td>378.64</td><td>575.26</td><td>183.56／+25.97%</td></tr><tr><td>经营现金净额</td><td>521.07</td><td>842.76</td><td>288.05／+23.74%</td></tr><tr><td>购建长期资产现金支出</td><td>151.80</td><td>189.70</td><td>—</td></tr></tbody></table></div>
+<p>前三季扣非归母净利 558.42 亿元，同比增 63.63%。经营现金净额是合并净利润的 1.15 倍，扣除购建固定资产、无形资产及其他长期资产支出后余 653.07 亿元；集团同期另支付投资款 498.23 亿元。前者仍包括少数股东所享收益，且尚需承担并购、偿债及股东分配。</p>
+<p><strong>营运资金需要复核。</strong>2025 年 9 月至 2026 年 9 月，应收账款从 75.05 亿升至 106.60 亿元（+42.0%），存货从 332.41 亿升至 427.54 亿元（+28.6%）。均快于同期收入增长 11.51%，但经营现金同步增加。下一期分别核对账龄、库存量和并表范围，避免把金属价格抬高库存金额直接解释为积压。大额关联交易占比、高管减持及同行同口径毛利率波动仍缺完整同期样本。</p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-22.pdf">紫金半年报</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1017/2025101701315_c.pdf">2025 年三季报</a></p>
+</section>
+<section class="card" id="projects"><h2>六、项目进展与股东回报</h2>
+<h3>6.1 朱诺、卡莫阿与赤峰的兑现时间不同</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">项目</th><th scope="col">已发生的事</th><th scope="col">下一项能改变判断的证据</th></tr></thead><tbody><tr><td>朱诺铜矿</td><td>项目配套 100 兆瓦光伏与 100 兆瓦／500 兆瓦时储能于 11 月 30 日并网。12 月 7 日采访仍把矿山投产列为年底计划。</td><td>采选系统投料、首批铜精矿、连续运行的处理量与回收率。满产年产能不能计入投产当季。</td></tr><tr><td>卡莫阿－卡库拉</td><td>合作方 11 月 3 日披露全矿三季度可售产品含铜量 76,401 吨。预计 2026 年约 29 万吨，2027 年 30–35 万吨，2027 年 C1 现金成本预计 2.50–3.00 美元/磅。</td><td>看复产、品位与供电。合作方确认 60 兆瓦基荷光储供电，可缓解柴油压力。预计 2027 年 3 月更新全矿寿命计划。</td></tr><tr><td>赤峰黄金</td><td>10 月 22 日交割完成，紫金通过全资子公司合计持有赤峰 25.85% 的股份并取得控制权。12 月 4 日公司表示将导入矿山运营方法、加强深部勘探。</td><td>全年报告首次包含交割后经营。分开看新增销量、少数股东损益、购买价分摊及维持性资本开支。</td></tr></tbody></table></div>
+<p class="source">资料　<a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="https://www.zjky.cn/news/news-detail-123056.htm">公司 12 月 7 日转载采访</a> · <a href="https://www.ivanhoemines.com/wp-content/uploads/20261103-IVN-Q3-Financial-Results-ABF.pdf">艾芬豪矿业三季报</a> · <a href="https://www.ivanhoemines.com/news-stories/story/kamoa-kakulas-hybrid-solar-facility-delivering-60-mw-of-baseload-power/">卡莫阿项目供电进展</a> · <a href="../../../sources/601899/Filings/02899_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91%E4%BA%A4%E5%89%B2%E5%AE%8C%E6%88%90%E5%85%AC%E5%91%8A_2026-10-22.pdf">赤峰交割公告</a> · <a href="https://sns.sseinfo.com/qadetail.do?weiboId=1809103">赤峰整合问答原页</a></p>
+<h3>6.2 已花去的回购资金与未来可能发行的股份</h3>
+<p>11 月末累计回购 3,071.20 万股，支付 7.2635 亿元。之后四笔新增 380 万股，支付 9,263.06 万元。截至 12 月 9 日，本轮累计回购 <strong>3,451.20 万股，支付 8.19 亿元</strong>，为 20 亿元计划下限的 40.95%。股份按方案拟用于员工持股或股权激励。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">成交日或基数</th><th scope="col">回购股数</th><th scope="col">实际支付 · 元</th><th scope="col">原件</th></tr></thead><tbody><tr><td>11 月末累计</td><td>30,711,978</td><td>726,346,496.70</td><td><a href="../../../sources/601899/Filings/601899_2026-12-02_A%E8%82%A1%E5%9B%9E%E8%B4%AD%E8%BF%9B%E5%B1%95%E5%85%AC%E5%91%8A.pdf">11 月回购进展</a></td></tr><tr><td>12 月 1 日</td><td>800,000</td><td>19,576,830.00</td><td><a href="../../../sources/601899/Filings/02899_2026-12-01_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 1 日披露表</a></td></tr><tr><td>12 月 4 日</td><td>600,000</td><td>14,424,622.00</td><td><a href="../../../sources/601899/Filings/02899_2026-12-04_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 4 日披露表</a></td></tr><tr><td>12 月 7 日</td><td>1,000,000</td><td>24,270,000.00</td><td><a href="../../../sources/601899/Filings/02899_2026-12-07_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 7 日披露表</a></td></tr><tr><td>12 月 9 日</td><td>1,400,000</td><td>34,359,195.00</td><td><a href="../../../sources/601899/Filings/02899_2026-12-09_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 9 日披露表</a></td></tr><tr><td>本轮合计</td><td>34,511,978</td><td>818,977,143.70</td><td><span class="src-badge src-e">推算</span></td></tr></tbody></table></div>
+<p>回购方案额度为 20–30 亿元、价格上限为每股 35 元。12 月 9 日 A 股库存股共 39,049,770 股，其中 4,537,792 股早于本轮已在账户。与此同时，2023 年期权计划的 12 名获授权人自 12 月 8 日起可按每股 10.35 元行权，第二个行权期可定向新发最多 1,310 万股，约占已发行总股本 0.049%。回购入库、库存股授予、期权新股登记与最终注销分别改变现金、流通股或总股本。</p>
+<p>公司拟于 12 月 30 日召开临时股东会，审议变更注册资本、修订章程及选举独立非执行董事。拟登记的股本变动来自已完成的第一期行权（1,310 万股 A 股）和此前可转债转股（165,101 股 H 股），两项均已计入本期股本。第二期行权对股本的影响要等实际行权登记后才可确认。正式议案及表决结果待披露。</p><p class="source">资料　<a href="https://www.zjky.cn/upload/file/2026/12/09/5612335f8537430faef33d28ec0259c9.pdf">12 月 9 日临时股东会安排</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-11-14/1225671841.PDF">注册资本及章程变更议案</a></p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_2026-11-20_A%E8%82%A1%E5%9B%9E%E8%B4%AD%E6%96%B9%E6%A1%88.pdf">回购方案</a> · <a href="../../../sources/601899/Filings/02899_2026-11-30_%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8.pdf">11 月证券变动月报</a> · <a href="../../../sources/601899/Filings/601899_2026-12-03_%E8%82%A1%E7%A5%A8%E6%9C%9F%E6%9D%83%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%A1%8C%E6%9D%83%E6%9C%9F%E8%87%AA%E4%B8%BB%E8%A1%8C%E6%9D%83%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A.pdf">第二个行权期实施公告</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120900852_c.pdf">港交所 12 月 9 日原表</a></p>
+</section>
+<section class="card" id="policy"><h2>七、政策风险</h2>
+<p>近期可核实的直接变化集中在塞尔维亚的扩建规划程序，以及加纳金矿已计入成本的阶梯特许权费。前者改变远期铜增量兑现的时间，后者已经改变部分矿山每盎司黄金留下的现金。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">事项／影响</th><th scope="col">主管机关或企业披露</th><th scope="col">与经营的联系及下次核验</th></tr></thead><tbody><tr><td>塞尔维亚 · 扩建时点／高</td><td>空间规划机构 11 月 20 日公布，博尔 Jama 矿二期规划已完成早期公众查阅，收到中止请求；新政府就项目作出决定前，暂停下一步规划。12 月 7 日议会环境保护委员会另行讨论蒂莫克矿业活动及相关行政程序，一致决定邀请矿业和能源部长参加下次会议。</td><td>博尔项目由紫金持股 63% 的塞尔维亚紫金铜业运营。集团在该国两大矿区 2025 年合计产铜 29.6 万吨，仅用于衡量当地经营规模。已披露行动限于规划及审议，不能把这 29.6 万吨列作损失。看新政府决定、具体矿权范围和存量矿山运行数据。</td></tr><tr><td>加纳 · 黄金税费／高</td><td>L.I. 2517 按金价设阶梯特许权费。赤峰黄金披露，自 2026 年 4 月起加纳适用口径由 5% 转为 5%–12%；瓦萨前三季全维持成本升至 2,788.69 美元/盎司，同比增 52.61%。</td><td>涨价会同时抬高毛收入和特许权费。设备维修及基础设施投入也推高成本，无法单拆费率贡献。跟踪瓦萨实际费率、全维持成本及交割后少数股东分配。</td></tr><tr><td>中国 · 采矿及复垦／中</td><td>国务院第 839 号令《矿产资源法实施条例》自 2026 年 6 月 15 日施行，规定矿区生态修复方案、验收及费用提取。</td><td>工程验收及修复现金支出影响投产时间与有限矿龄末期的股东现金。看项目验收、预计负债与实际支出。</td></tr></tbody></table></div>
+<p>在目前可见的证据中，加纳税费已进入在产矿山成本，塞尔维亚的直接影响落在待批扩建工期，境内修复义务更多体现在全寿命现金支出。若塞尔维亚出具恢复规划或正式变更既有采矿权的文件，应分别调整扩建进度和存量产量假设。</p>
+<p class="source">资料　<a href="https://www.appurs.gov.rs/%D0%BE%D0%B1%D0%B0%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0/">塞尔维亚规划机构 11 月 20 日通知</a> · <a href="https://www.parlament.gov.rs/Second_Sitting_of_the_Environmental_Protection_Committee.54231.537.html">塞尔维亚国民议会 12 月 7 日会议记录</a> · <a href="https://www.zjky.cn/global/program-detail-47385.htm">公司博尔矿区资料</a> · <a href="https://africanlii.org/en/akn/gh/act/li/2025/2517/eng%402025-12-19/source.pdf">加纳矿产特许权费条例 L.I. 2517</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a> · <a href="https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1815">国家行政法规库</a></p>
+</section>
+<section class="card" id="market-expectations"><h2>八、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">11 月全球黄金 ETF 减持 21 吨，证实上期观察到的流出；12 月 1–9 日沪金同合约收盘却反弹 3.26%。朱诺供电已并网，采选投产待证，塞尔维亚博尔二期的后续规划仍待政府决定。跟踪四季度金锭每克毛利、朱诺首批精矿及博尔规划文件。仅核到一宗近期 H 股目标价修订，A 股一致盈利预期与社区观点覆盖不足。<a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12">世界黄金协会 11 月月报</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261209.dat">上期所 12 月 9 日日表</a> · <a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="https://www.appurs.gov.rs/%D0%BE%D0%B1%D0%B0%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0/">塞尔维亚规划机构 11 月 20 日通知</a> · <a href="https://www.parlament.gov.rs/Second_Sitting_of_the_Environmental_Protection_Committee.54231.537.html">塞尔维亚国民议会 12 月 7 日会议记录</a> · <a href="https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1558316&amp;NewsSource=HK6&amp;NewsType=">阿思达克对汇丰报告的报道</a></p>
+<p>上期基线为 12 月 1 日盘后行情及当时已取得的公告。近七日为 12 月 3–9 日，此前 30 日为 11 月 3 日–12 月 2 日。12 月 1 日晚披露和 12 月 2 日取得的新材料归在前一窗口；同一回购、问答或研报的多处转载各计一次。<a href="../../../reports/601899/2026-12-01/index.html">12 月 1 日上期报告</a></p>
+<h3>8.1 黄金资金流的月度确认，与价格反弹同时存在</h3>
+<p>上期依据世界黄金协会周报，截至 11 月 27 日一周实物支持黄金 ETF 持仓需求约减 8.3 吨，欧洲约增 5.3 吨。协会 12 月 8 日发布整月结果，全球 11 月净流出约 16 亿美元、持仓减少 21 吨至 4,254 吨，结束连续四个月净流入。北美流出最多，欧洲整月也录得流出。上期周度与本期整月的窗口有重合，不能相加。</p>
+<p><strong>反证与跟踪。</strong>截至 11 月末年内持仓仍净增 225 吨。上期所 AU2702 在 12 月 1 日和 9 日分别收于 782.68 与 808.20 元/克。世界银行公布的 10、11 月国际黄金月均价从 4,105 降至 3,821 美元/盎司；月均下降与十二月初人民币期价反弹可以并存。下一次用公司四季度金锭实现价、单位成本及人民币汇率判断，是否扭转 Q3 每克毛利 539.40 元的下降趋势。</p>
+<p class="source">资料　<a href="https://www.gold.org/download/file/21448/WMM_30_Nov_2026_Dollar-done-for_now.pdf">协会 11 月 30 日周报</a> · <a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12">世界黄金协会 11 月月报</a> · <a href="https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf">世界银行 12 月商品价格表</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261201.dat">上期所 12 月 1 日日表</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261209.dat">上期所 12 月 9 日日表</a></p>
+<h3>8.2 铜的供给证据分地区变化</h3>
+<p>上期等待国内扩产弥补卡莫阿缺口。朱诺配套电站 11 月 30 日投运的信息由日喀则于 12 月 2 日发布，补上了供电这一项前置条件。另一方面，11 月 20 日博尔二期规划暂停推进是本期补查的历史信息，12 月 7 日塞尔维亚议会委员会审议蒂莫克地区矿业活动则属本周新增监督行动。两地项目的时间风险方向不同。</p>
+<p><strong>反证与跟踪。</strong>世界银行 11 月铜月均价由 10 月 14,508 降至 13,109 美元/吨，上期所 12 月 4 日铜库存小计却由上周 35,477 降至 30,003 吨；12 月 1–9 日 CU2701 同合约收盘由 92,590 升至 93,750 元/吨。地区去库和短期反弹不足以验证全年铜销量。继续查朱诺出矿、卡莫阿可售铜、塞尔维亚规划决定及集团铜精矿单位毛利。</p>
+<p class="source">资料　<a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf">世界银行 12 月商品价格表</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html">上期所 12 月 4 日库存周报</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261201.dat">上期所 12 月 1 日日表</a> · <a href="https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261209.dat">上期所 12 月 9 日日表</a> · <a href="https://www.appurs.gov.rs/%D0%BE%D0%B1%D0%B0%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D1%9A%D0%B5-%D0%BE-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0/">塞尔维亚规划机构 11 月 20 日通知</a> · <a href="https://www.parlament.gov.rs/Second_Sitting_of_the_Environmental_Protection_Committee.54231.537.html">塞尔维亚国民议会 12 月 7 日会议记录</a></p>
+<h3>8.3 券商下调 H 股目标，回购提高现金支出</h3>
+<p>12 月 4 日经济通记录汇丰将紫金矿业 H 股目标从 51 调至 43 港元，评级维持“买入”；12 月 7 日阿思达克对同一研究补充，汇丰按远期金价调整模型。两篇报道只代表一家机构。同期行业报道中的纯金矿商盈利下修幅度，以及子公司紫金黄金国际（02259）的评级变化，应分别归到原披露对象。</p>
+<p>公司层面，港交所 12 月 9 日的回购披露将本轮累计支出从上期 7.26 亿元推进至 8.19 亿元。公司 12 月 4 日在上证 e 互动回应投资者关于回购及注销的提问，沿用既有安排；另一个期权计划已进入可新发行股份的窗口。进一步验证要看实际授予、注销和行权登记，以及同一家机构后续对母公司盈利和金铜价格的假设。</p>
+<p><strong>来源覆盖。</strong>取得两处媒体对汇丰同一项修订的记录，研报全文及母公司 A 股同期盈利修订序列仍缺。12 月 4 日上证 e 互动有七条可核答复，雪球和微博缺足量近七日可追溯独立原帖。股价、互动平台的问句和单家目标价都不足以推断市场一致预期。</p>
+<p class="source">资料　<a href="https://mpf.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?code=2899&amp;newsid=20261204992&amp;page=1&amp;section=research">经济通 12 月 4 日评级记录</a> · <a href="https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1558316&amp;NewsSource=HK6&amp;NewsType=">阿思达克对汇丰报告的报道</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120900852_c.pdf">港交所 12 月 9 日原表</a> · <a href="https://static.cninfo.com.cn/finalpage/2026-12-03/1225703905.PDF">巨潮行权公告</a> · <a href="https://sns.sseinfo.com/qadetail.do?weiboId=1810187">回购与注销问答原页</a> · <a href="../../../sources/601899/Filings/601899_%E4%B8%8A%E8%AF%81e%E4%BA%92%E5%8A%A8%E4%B8%83%E9%A1%B9%E9%97%AE%E7%AD%94%E6%91%98%E8%A6%81_2026-12-04.html">12 月 4 日七项互动问答</a></p>
+</section>
+<section class="card" id="valuation"><h2>九、估值与股东现金门槛</h2>
+<p>A 股现价对应 9.23 倍滚动归母利润。若按人民币 9% 的股权回报要求、20 年等额现金与零期末残值计算，每年需产生约 722 亿元归母股东现金。取两年同期金铜实现价中点的情景约为 538 亿元。差额取决于金铜价差、扩产投入及可分配给母公司股东的比例。</p>
+<h3>9.1 历史位置与盈利分母</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">截至 12 月 9 日</th><th scope="col">当前</th><th scope="col">五年日频最低／中位／最高</th><th scope="col">当前经验分位</th></tr></thead><tbody><tr><td>A 股 PE（滚动归母）</td><td>9.23×</td><td>8.55／15.60／25.36×</td><td>1.16%（14／1,212）</td></tr><tr><td>A 股 PB（扣其他权益工具）</td><td>3.16×</td><td>2.43／3.46／6.28×</td><td>26.32%（319／1,212）</td></tr></tbody></table></div>
+<p>如果金铜盈利周期回落，倍数会随利润分母缩小。股价不动、滚动归母利润下降 20% 时，PE 升至 11.54 倍；以 2023–2025 三年平均归母利润作分母，约为 18.85 倍。格雷厄姆的盈利正常化视角在此能检验单年利润的代表性。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">同日 A 股同行</th><th scope="col">滚动 PE</th><th scope="col">最近季末 PB</th><th scope="col">比较时需要调整的业务差异</th></tr></thead><tbody><tr><td>紫金矿业</td><td>9.23×</td><td>3.16×</td><td>铜、金矿山与冶炼并存，跨境业务及权益矿较多</td></tr><tr><td>洛阳钼业</td><td>8.92×</td><td>2.84×</td><td>铜、钴及贸易业务并重</td></tr><tr><td>江西铜业</td><td>8.07×</td><td>1.13×</td><td>外购原料冶炼权重较大</td></tr><tr><td>山东黄金</td><td>29.07×</td><td>3.60×</td><td>金价敞口更集中</td></tr></tbody></table></div>
+<p class="source">资料　<a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&amp;columns=TRADE_DATE%2CPE_TTM%2CPB_MRQ&amp;filter=%28SECURITY_CODE%3D%22601899%22%29%28TRADE_DATE%3E%3D%272021-12-09%27%29%28TRADE_DATE%3C%3D%272026-12-09%27%29&amp;pageSize=500&amp;sortTypes=-1&amp;sortColumns=TRADE_DATE&amp;source=WEB&amp;client=WEB&amp;pageNumber=1">东方财富五年估值序列</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a> · <a href="https://qt.gtimg.cn/q=sh601899,sh603993,sh600362,sh600547">腾讯同行盘后行情</a></p>
+<h3>9.2 股息与融资成本</h3>
+
+<p>管理层在 10 月 28 日说明会答复，满足条件时，2026–2028 年三年累计现金分配原则上不少于三年累计可供分配利润的 35%。这一条件以三年累计计量，单年股息须以各次分配决议为准。</p>
+<p class="source">资料　<a href="https://static.cninfo.com.cn/finalpage/2026-08-13/1225470513.PDF">中期分红实施公告</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E5%8D%8A%E5%B9%B4%E6%8A%A5_2026-08-22.pdf">紫金半年报</a> · <a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a> · <a href="../../../sources/601899/Filings/601899_%E4%B8%8A%E8%AF%81e%E4%BA%92%E5%8A%A8%E4%B8%83%E9%A1%B9%E9%97%AE%E7%AD%94%E6%91%98%E8%A6%81_2026-12-04.html">12 月 4 日七项互动问答</a></p>
+<h3>9.3 有限矿龄的现价反推</h3>
+<p>2025 年末权益证实及可信储量为铜 4,463.02 万吨、金 1,637.91 吨。不同矿山的品位、开采许可、回收率与复垦安排各异。这里以 20 年、30 年两档剩余经营期测算集团整体，未把集团储量直接折成年限。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">五类金铜产品售价假设</th><th scope="col">年化归母盈利代理 · 亿元</th><th scope="col">年股东现金代理 · 亿元</th><th scope="col">20 年等额现金现值 · 元/股</th></tr></thead><tbody><tr><td>回到 2025 年前三季各产品实现价</td><td>499.86</td><td>424.88</td><td>14.59</td></tr><tr><td>取 2025、2026 年前三季各产品实现价中点</td><td>633.44</td><td>538.42</td><td>18.48</td></tr><tr><td>2026 年前三季各产品实现价再升 10%</td><td>869.33</td><td>738.93</td><td>25.37</td></tr></tbody></table></div>
+<p>按 9% 要求，期限从 20 年延至 30 年，年现金门槛由 722.41 降至 641.89 亿元。按 20 年、把要求回报率从 7% 调至 11%，门槛由 622.48 升至 828.11 亿元。中点情景按 85% 盈利现金转化率算，距 20 年门槛 183.99 亿元；若转化率降至 75%，现金代理进一步降至 475.08 亿元。<span class="src-badge src-e">推算</span></p>
+<p>三种售价都是压力测试。基数未含赤峰交割后业务，在产矿的维持性资本开支与复垦也未逐矿拆出。年度报告中按权益可取得的现金和新增投资，将决定现价所要求的门槛能否达到。<a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="#model-inputs">复算输入</a></p>
+</section>
+<section class="card" id="bull-bear"><h2>十、多空核心分歧</h2>
+<div class="two-col"><div class="box-green"><h4>多方依据</h4><ul><li>剔除卡莫阿后，前三季矿产铜同比增约 6.1%。巨龙二期已投产，朱诺电站已并网，国内产能具备接续的工程基础。</li><li>赤峰带来在产金矿，整合从资源勘查延伸到矿山运营。合并经营现金充足，为后续扩建提供内部资金。</li><li>12 月初人民币计价金铜期货较上期回升，若销售价改善并延续到整季，单位毛利有上行空间。</li></ul></div><div class="box-red"><h4>空方依据</h4><ul><li>2026 年初金铜产量计划要求 Q4 产量分别比 Q3 增 48.8%、36.6%。并网之后还要投料、爬坡并形成可售精矿。</li><li>金锭每克毛利环比缩减约 13.0%。加纳税费、设备维护和塞尔维亚扩建程序可能抑制金铜增量转成现金的速度。</li><li>回购股份拟用于激励，还存在期权行权增发股份的可能。集团现金流和母公司每股现金的增幅可能不同。</li></ul></div></div>
+<p>两种判断可由同一组数字区分。若四季度销量增加、金铜单位毛利保持、扣除维持性投入后的权益现金提高，量增对每股收益有支持。若只有合并收入或产量增长，少数股东损益、单位成本和新增资本开支会解释归母现金为何跟不上。</p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a> · <a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="../../../sources/601899/Filings/601899_2026-12-03_%E8%82%A1%E7%A5%A8%E6%9C%9F%E6%9D%83%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%A1%8C%E6%9D%83%E6%9C%9F%E8%87%AA%E4%B8%BB%E8%A1%8C%E6%9D%83%E5%AE%9E%E6%96%BD%E5%85%AC%E5%91%8A.pdf">第二个行权期实施公告</a></p>
+</section>
+<section class="card" id="analysts"><h2>十一、券商分析师样本</h2>
+<p>11 月以来可核实的机构意见中，东吴给出了自身旧预测和新预测，浙商给出了三年绝对盈利值，汇丰的近期变更来自 H 股目标价。三类证据回答的问题不同。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">机构／来源日期</th><th scope="col">2026E／2027E 归母利润</th><th scope="col">同机构变化或假设</th><th scope="col">可验证的经营量</th></tr></thead><tbody><tr><td>东吴证券 · 刘奕町等，11 月 3 日</td><td>747.27／916.01 亿元</td><td>前次预测约 779／954 亿元，报告内下调至当期预测。维持“买入”。</td><td>全年预测隐含 Q4 约 172.01 亿元归母，2027 年要靠新增项目放量。</td></tr><tr><td>浙商证券 · 毕春晖，11 月 20 日转载</td><td>740.07／773.49 亿元</td><td>认为金价下行令单季利润环比回落，并跟踪金、铜、锂产量释放。维持“买入”。</td><td>全年预测隐含 Q4 约 164.81 亿元，2027 年同比约增 4.52%。</td></tr><tr><td>汇丰环球研究 · 12 月 4、7 日媒体记录</td><td>母公司预测数未取得</td><td>H 股目标 51 → 43 港元，评级维持“买入”。媒体提及对纯金矿商另有下调。</td><td>核对之后同机构紫金母公司盈利预测、远期金价及可售量参数。</td></tr></tbody></table></div>
+<p>按 12 月 9 日 A 价股权价值和上述两份 A 股研报测算，2026E PE 为 8.82–8.91 倍。若用各自预测的 2027 年归母增速作为分母，东吴 PEG 约 0.39、浙商约 1.97。两家的 2026 年预测接近，2027 年预测却相差 142.52 亿元，差异主要体现在远期盈利假设而非当前股价。<span class="src-badge src-e">推算</span></p>
+<p class="source">资料　<a href="https://pdf.dfcfw.com/pdf/H3_AP202611031831373091_1.pdf">东吴证券报告原件</a> · <a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/848474304040/index.phtml">浙商证券具名研报转载</a> · <a href="https://mpf.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?code=2899&amp;newsid=20261204992&amp;page=1&amp;section=research">经济通 12 月 4 日评级记录</a> · <a href="https://secure.aastocks.com/sc/mobile/News.aspx?NewsID=NOW.1558316&amp;NewsSource=HK6&amp;NewsType=">阿思达克对汇丰报告的报道</a></p>
+</section>
+<section class="card" id="reddit"><h2>十二、个人投资者在问什么</h2>
+<p>上证 e 互动 12 月 4 日可读的七条公司答复中，三条涉及回购或分红。提问者关心实际回购进度、资金用途，以及能否注销股份。公司重申既有回购和分红安排，并未承诺按提问者设想注销。另有问题涉及成本控制、找矿、赤峰整合和股东户数。三条相似提问来自非随机样本，不能外推为股东意见比例。</p>
+<p>此前窗口中，11 月 18 日的雪球讨论聚焦矿山寿命与债务期限，11 月 24 日的讨论关注回购和金价。按“紫金矿业、601899、矿产金铜、巨龙、朱诺、卡莫阿、回购”检索后，近七日雪球独立原帖和微博原文覆盖有限。可交叉验证的指标包括实际回购用途、全年金铜单位毛利、短债续作，以及矿山的维持性投入。</p>
+<p class="source">资料　<a href="../../../sources/601899/Filings/601899_%E4%B8%8A%E8%AF%81e%E4%BA%92%E5%8A%A8%E4%B8%83%E9%A1%B9%E9%97%AE%E7%AD%94%E6%91%98%E8%A6%81_2026-12-04.html">12 月 4 日七项互动问答</a> · <a href="https://sns.sseinfo.com/qadetail.do?weiboId=1810187">回购与注销问答原页</a> · <a href="https://xueqiu.com/6451611049/417451092">11 月 18 日雪球讨论</a> · <a href="https://xueqiu.com/6411296025/418381385">11 月 24 日雪球讨论</a></p>
+</section>
+<section class="card" id="conclusion"><h2>十三、综合判断与论点追踪</h2>
+<p>四季度要验证的是金铜销量能否弥补金锭价差收窄。赤峰全季产量目标上端仅相当于紫金较三季度所需黄金增量的约 35%，交割后归母贡献还受少数股东和成本影响。朱诺供电已有进展，塞尔维亚博尔二期后续规划待决，国内外新增铜量应按各项目实际投产进度估算。</p>
+<h3>13.1 四种经营情景</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">情景</th><th scope="col">成立条件</th><th scope="col">可在披露中观察的结果</th></tr></thead><tbody><tr><td>量与单位毛利同升</td><td>金铜实现价覆盖成本、朱诺稳定出矿、赤峰超出整合前产量水平。</td><td>矿产品销量及单位毛利同步提高，归母收益和股东现金的增幅接近。</td></tr><tr><td>增量抵消部分价差收缩</td><td>赤峰贡献部分季度，既有矿山增产；金锭毛利仍低于 Q2。</td><td>总量增长，扣非归母和经营现金的变化较温和。</td></tr><tr><td>商品下行压过放量</td><td>金铜实现价持续回落，矿山固定成本摊薄不足或加纳税费高企。</td><td>金锭低于每克 539.40 元、铜精矿低于每吨 61,889 元的 Q3 毛利基准，滚动 PE 分母缩小。</td></tr><tr><td>扩建延迟、现金需求上升</td><td>博尔二期后续规划继续暂停，卡莫阿复产较慢，扩建或整合仍需支付现金。</td><td>可售量推迟、投资支付增加、归母现金与模型门槛的差额扩大。</td></tr></tbody></table></div>
+<h3>13.2 上期各项判断如何验证</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">上期判断与观察窗口</th><th scope="col">本期证据、反证与结论</th><th scope="col">下一次验证</th></tr></thead><tbody><tr><td>年底境内新增量能否抵消卡莫阿缺口</td><td>部分支持。朱诺配套供电已投运；集团年初铜目标仍要求 Q4 提升 36.6%。合作方 11 月指引给出的复产速度仍低于最初规划。</td><td>朱诺首批精矿、全国与海外各矿可售量；卡莫阿 2027 年 3 月计划。</td></tr><tr><td>赤峰并表是否提高每股现金</td><td>取得控制权与治理交接已证实。赤峰 Q4 整季目标 3.5–4 吨；交割后盈利、维持性投入仍待核。</td><td>2026 年度披露核对并表天数、实际销量、少数股东损益、购买价分摊。</td></tr><tr><td>黄金周度资金流出会否延续</td><td>11 月整月净流出得到确认，12 月净申赎待核。同期沪金反弹削弱了金价会随此前流出而持续下跌的判断。</td><td>黄金 ETF 12 月吨数、人民币汇率、集团四季度金锭售价减单位成本。</td></tr><tr><td>回购能否改善长期每股回报</td><td>执行加强。累计 7.26 → 8.19 亿元，用途仍为激励；另有最多 1,310 万股进入可行权期。</td><td>拟于 12 月 30 日召开的临时股东会、下一份股份月报及实际行权登记。</td></tr><tr><td>20 年股东现金门槛是否接近</td><td>同口径由上期每年 720.95 亿变为 722.41 亿元。两年价格中点下的 538.42 亿元为估算，期间尚无新集团定期报表。</td><td>按年报给出的权益产量、可分配现金及项目现金支出重算。</td></tr></tbody></table></div>
+
+<p class="source">资料　<a href="../../../reports/601899/2026-12-01/index.html">12 月 1 日上期报告</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a> · <a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12">世界黄金协会 11 月月报</a> · <a href="https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202612/t20261202_712969.html">日喀则市委门户引项目建设方</a> · <a href="https://www.parlament.gov.rs/Second_Sitting_of_the_Environmental_Protection_Committee.54231.537.html">塞尔维亚国民议会 12 月 7 日会议记录</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120900852_c.pdf">港交所 12 月 9 日原表</a></p>
+</section>
+<section class="card" id="notes"><h2>十四、数据说明</h2>
+<h3>14.1 数据口径与方法论</h3>
+<p>A 股采用上交所未复权日线收盘价，H 股采用腾讯同日日线；腾讯当日盘后快照时间分别为 16:14:37 和 16:08:44（北京时间／香港时间）。A/H 溢价＝24.80 ÷（25.36 × 0.85649）−1。采用港元兑人民币当日中间价，实际可交易汇率可不同。12 月 9 日披露及 11 月月报给出的含库存 A 股 20,601,793,140 股、H 股 5,989,005,101 股，合计 26,590,798,241 股。尚未实际行权或转股的潜在股份未计入已发行普通股。<a href="https://yunhq.sse.com.cn:32042/v1/sh1/dayk/601899?select=date,open,high,low,close,volume&amp;begin=4473&amp;end=4482">上交所 A 股日线</a> · <a href="https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=hk02899,day,2026-12-01,2026-12-09,10">腾讯 H 股日线</a> · <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">外汇管理局中间价</a> · <a href="../../../sources/601899/Filings/02899_2026-12-09_%E7%BF%8C%E6%97%A5%E6%8A%AB%E9%9C%B2%E6%8A%A5%E8%A1%A8_A%E8%82%A1%E5%9B%9E%E8%B4%AD.pdf">12 月 9 日披露表</a> · <a href="../../../sources/601899/Filings/02899_2026-11-30_%E8%AF%81%E5%88%B8%E5%8F%98%E5%8A%A8%E6%9C%88%E6%8A%A5%E8%A1%A8.pdf">11 月证券变动月报</a></p>
+<p>估值历史样本为 2021-12-09 至 2026-12-09 的 1,212 个有效交易日，分位按不高于当日数值的天数除以样本数。TTM 归母为 2025 全年 517.77 亿减当年前三季 378.64 亿，再加本年前三季 575.26 亿元，使用未四舍五入的原数得 714.39 亿元。普通股账面权益取三季末归母权益 2,124.74 亿扣除其他权益工具 38.99 亿元。不同股类分价市值未用于 A 股相对估值。<a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&amp;columns=TRADE_DATE%2CPE_TTM%2CPB_MRQ&amp;filter=%28SECURITY_CODE%3D%22601899%22%29%28TRADE_DATE%3E%3D%272021-12-09%27%29%28TRADE_DATE%3C%3D%272026-12-09%27%29&amp;pageSize=500&amp;sortTypes=-1&amp;sortColumns=TRADE_DATE&amp;source=WEB&amp;client=WEB&amp;pageNumber=1">东方财富五年估值序列</a> · <a href="../../../sources/601899/Filings/601899_2025%E5%B9%B4_%E5%B9%B4%E6%8A%A5_2026-03-21.pdf">紫金 2025 年报</a> · <a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a></p>
+<p>单位毛利＝实现售价减单位销售成本，分产品经营表未经内部销售抵销且排除非控股企业。到期目标差额依据年初指导性产量计划，不等同最新预测。赤峰目标的宽松情景用整季目标上端比较，并未推断交割日前后每日产量相同。集团归母利润和经营现金为不同归属口径，应收和存货用两个 9 月末余额同比。<a href="../../../sources/601899/Filings/601899_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">紫金三季报</a> · <a href="../../../sources/601899/Filings/600988_%E8%B5%A4%E5%B3%B0%E9%BB%84%E9%87%91_2026%E5%B9%B4%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-24.pdf">赤峰黄金三季报</a> · <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1017/2025101701315_c.pdf">2025 年三季报</a></p>
+<p>估值底稿固定前三季五类金铜产品销量、单位成本、汇率及其他业务贡献，按各产品情景与基准售价之差计算税前增量。用集团有效税率 21.47%、归母利润占比 78.25% 估算增量归属，基准归母加增量后乘 4/3 年化，再按 85% 转为股东现金。两年实现价中点是演算假设；9% 为人民币名义股权回报情景，反映周期、项目和辖区风险。算式为年现金门槛＝A 价股权价值 × r ÷ [1−(1+r)<sup>−N</sup>]，其中 r 为股权回报要求、N 为经营年数。每年年末支付，期末残值为零。</p>
+<div class="reading" id="model-inputs"><details class="model-raw"><summary>查看估值底稿原始输入（JSON）</summary><pre id="model-raw"><code>{
+  "mode": "finite_equity",
+  "currency": "CNY",
+  "amount_unit": "billion",
+  "price": 24.8,
+  "shares": 26.590798241,
+  "discount_rate": 0.09,
+  "years": [
+    20,
+    30
+  ],
+  "annual_cash": {
+    "2025同期实现价": 42.48843346500657,
+    "两期实现价中点": 53.84209758180329,
+    "2026同期实现价再升10%": 73.89320856214675
+  },
+  "evidence": {
+    "ticker": "601899",
+    "research_date": "2026-12-09",
+    "price_date": "2026-12-09",
+    "financial_period": "2026-01-01/2026-09-30",
+    "sources": {
+      "上交所日线": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/601899?select=date,open,high,low,close,volume&amp;begin=4473&amp;end=4482",
+      "H股日线": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=hk02899,day,2026-12-01,2026-12-09,10",
+      "汇率": "https://www3.xinhuanet.com/fortune/20261209/4450e4965b6541cbbd7c0e3c6205e4a7/c.html",
+      "股本月报": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700142.PDF",
+      "三季报": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+      "2025年报": "../Filings/601899_2025年_年报_2026-03-21.pdf",
+      "五年日频估值": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&amp;columns=TRADE_DATE%2CPE_TTM%2CPB_MRQ&amp;filter=%28SECURITY_CODE%3D%22601899%22%29%28TRADE_DATE%3E%3D%272021-12-09%27%29%28TRADE_DATE%3C%3D%272026-12-09%27%29&amp;pageSize=500&amp;sortTypes=-1&amp;sortColumns=TRADE_DATE&amp;source=WEB&amp;client=WEB&amp;pageNumber=1",
+      "人民币中间价公布平台": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do"
+    },
+    "share_count": {
+      "balance_date": "2026-11-30",
+      "class_A_issued_including_treasury": 20601793140,
+      "class_H_issued": 5989005101,
+      "class_A_options_possible_new_or_treasury": 26200000,
+      "potential_H_shares_2029_convertible": 836031904,
+      "potential_H_shares_2031_convertible": 189723618,
+      "basis": "两地含库存已发行股本按A价估值，回购转作库存并不减少含库存股数。以相同股份基础对照上期和市场倍数。未假定期权行使、库存股转让或可转债转股，未模拟相应现金流。",
+      "2023_plan_second_window": {
+        "announcement_date": "2026-12-03",
+        "maximum_options": 13100000,
+        "exercise_price_CNY": 10.35,
+        "source": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703905.PDF",
+        "basis": "11 月月报列示未行使期权总数 26,200,000 份。12 月 3 日实施公告明确，第二个行权期的 13,100,000 份以定向发行 A 股供股；新增股份以实际登记为准。"
+      }
+    },
+    "close": {
+      "A_CNY": 24.8,
+      "H_HKD": 25.36,
+      "CNY_per_HKD_parity": 0.85649,
+      "H_close_timestamp_HKT": "2026-12-09T16:08:44+08:00",
+      "A_feed_timestamp_CST": "2026-12-09T16:14:37+08:00",
+      "AH_premium_fraction": 0.14177396241935725,
+      "equity_at_A_price_billion_CNY": 659.4517963768001,
+      "two_market_value_including_treasury_billion_CNY": 641.0091726183113
+    },
+    "five_year_history": {
+      "from": "2021-12-09",
+      "to": "2026-12-09",
+      "days": 1212,
+      "definition": "小于等于本期读数的样本数除以已核实交易日数。",
+      "page_numbers": [
+        1,
+        2,
+        3
+      ],
+      "PE_TTM": {
+        "latest": 9.23092847,
+        "minimum": 8.54977528,
+        "median": 15.60011382,
+        "maximum": 25.36009565,
+        "count_at_or_below_latest": 14
+      },
+      "PB_MRQ": {
+        "latest": 3.16170281,
+        "minimum": 2.42583014,
+        "median": 3.462145365,
+        "maximum": 6.28110911,
+        "count_at_or_below_latest": 319
+      }
+    },
+    "financial_inputs_billion_CNY": {
+      "2025FY_parent_profit": 51.777327785,
+      "2025_9M_parent_profit": 37.863620974,
+      "2026_9M_parent_profit": 57.525672087,
+      "2026_9M_profit_before_tax": 93.607543261,
+      "2026_9M_income_tax_expense": 20.096782485,
+      "2026_9M_net_profit": 73.510760776,
+      "2026_Q3_parent_equity": 212.473843949,
+      "2026_Q3_other_equity_instruments": 3.898960381
+    },
+    "sales": [
+      {
+        "name": "金锭",
+        "unit": "kg, RMB/g",
+        "sold": 40663,
+        "factor": 1e-06,
+        "price_25": 746.43,
+        "price_26": 995.77,
+        "unit_cost_26": 356.96
+      },
+      {
+        "name": "金精矿",
+        "unit": "kg, RMB/g",
+        "sold": 26130,
+        "factor": 1e-06,
+        "price_25": 685.21,
+        "price_26": 903.25,
+        "unit_cost_26": 207.6
+      },
+      {
+        "name": "铜精矿",
+        "unit": "t, RMB/t",
+        "sold": 547769,
+        "factor": 1e-09,
+        "price_25": 60878,
+        "price_26": 84545,
+        "unit_cost_26": 25075
+      },
+      {
+        "name": "电积铜",
+        "unit": "t, RMB/t",
+        "sold": 69930,
+        "factor": 1e-09,
+        "price_25": 67108,
+        "price_26": 91828,
+        "unit_cost_26": 37904
+      },
+      {
+        "name": "电解铜",
+        "unit": "t, RMB/t",
+        "sold": 87208,
+        "factor": 1e-09,
+        "price_25": 68545,
+        "price_26": 92327,
+        "unit_cost_26": 38870
+      }
+    ],
+    "source_notes": "三季报第7页前三季产品销量、实现价格与单位成本。分产品表未经内部销售抵销，不含非控股企业。年度归母利润取2025年年度报告。"
+  },
+  "assumptions": {
+    "formula": "各情景年度股东现金代理＝[前三季归母利润＋Σ(前三季销量×单位换算×情景实现价与2026前三季实现价之差)×(1−集团有效税率)×归母占合并净利润比例]×4/3×85%。",
+    "price_cases": [
+      "2025同期实现价",
+      "两期实现价中点",
+      "2026同期实现价再升10%"
+    ],
+    "sales_and_cost": "数量、单位成本、汇率、非控股企业的贡献及其他金属利润按基期不变。两年同期价格的中点仅为演算参数，周期均衡价格未知。",
+    "cash_conversion": "85%为归母盈利转成股东现金的情景参数。以75%作敏感性。季度合并经营现金减总购建支出不能直接视为同口径归母现金。",
+    "period_and_discounts": "人民币名义年末等额股东现金；20年与30年为组合剩余经营期限假设，9%为研究者设定的名义人民币股权回报要求，覆盖价格周期、项目和运营国风险，无市场WACC估计。终值为零。",
+    "exclusions": "不单估新增储量、赤峰并表增量、未开发项目、回收资金或期末残值。维持性资本开支、复垦、少数股东分配、营运资本、并购和债务净融资未分矿预测，均影响实际可分配现金。"
+  },
+  "scenario_checks": {
+    "2026_9M_effective_tax": 0.21469191247723923,
+    "parent_share_of_group_net_profit": 0.7825476362881166,
+    "income_proxy_annual_billion": {
+      "2025同期实现价": 49.98639231177244,
+      "两期实现价中点": 63.34364421388622,
+      "2026同期实现价再升10%": 86.93318654370206
+    },
+    "midpoint_cash_at_75pct_conversion_billion": 47.507733160414666,
+    "required_annual_cash_billion_at_9pct": {
+      "20": 72.24061973092304,
+      "30": 64.18863177748577
+    },
+    "required_annual_cash_billion_20yr_discount_sensitivity": {
+      "0.07": 62.24758444665189,
+      "0.09": 72.24061973092304,
+      "0.11": 82.81107931979224
+    }
+  }
+}
+</code></pre></details><a href="#model-raw" id="model-download">取得本期估值底稿（JSON）</a><p class="caveat-inline">内含行情来源、逐产品输入、三档价格、两档期限及折现交叉核对值。金额单位为十亿元人民币，股数单位为十亿股。</p></div>
+<h3>14.2 与上期报告的变化</h3>
+<p>与 12 月 1 日版相比，本期纳入 12 月新增四笔回购、期权第二行权期、12 月 4 日公司互动、黄金月报、同合约期货与塞尔维亚议会记录。补入早于上期的博尔二期规划通知、赤峰四季度目标和 10 月说明会更多答复；这些属于重新取得的历史信息。估值分位更新到当日，用上交所原始日线复核两期 A 股收盘价。<a href="../../../reports/601899/2026-12-01/index.html">12 月 1 日上期报告</a></p>
+<h3>14.3 取数更正记录</h3>
+<p>12 月 9 日港交所原表的当日最高／最低回购价两栏出现倒序，本报告采用同一原表的成交股数和付款总额。11 月月报和十二月初进展公告都覆盖 11 月末同一笔回购基数，累计只加一次。上期存档仅摘录两组业绩会问答，本次按上证路演公开问答接口的两页记录核对并归档 17 项管理层答复。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120900852_c.pdf">港交所 12 月 9 日原表</a> · <a href="../../../sources/601899/Filings/601899_2026-12-02_A%E8%82%A1%E5%9B%9E%E8%B4%AD%E8%BF%9B%E5%B1%95%E5%85%AC%E5%91%8A.pdf">11 月回购进展</a> · <a href="../../../sources/601899/Filings/601899_2026Q3_%E4%B8%9A%E7%BB%A9%E8%AF%B4%E6%98%8E%E4%BC%9A%E7%AE%A1%E7%90%86%E5%B1%82%E7%AD%94%E5%A4%8D_2026-10-28.html">上证路演 17 项管理层答复</a></p>
+<h3>14.4 已知局限</h3>
+<p>紫金四季度销量、金铜实现价与单位成本、赤峰购买价分摊、分矿维持性开支及复垦时点尚无完整同口径数据。证券研究样本中只有一项近期 H 股目标修订，缺少 A 股同步盈利预测序列；上证 e 互动、雪球及微博的覆盖与受众不同。公开听取意见、议会讨论与矿权生效各有独立程序；待取得主管机关正式决定后再更新对塞尔维亚扩产工期的测算。</p>
+</section>
+<footer class="footnote"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p>
+<p>紫金矿业集团股份有限公司 · 上海证券交易所 601899 · 香港交易所 02899</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%B4%AB%E9%87%91%E7%9F%BF%E4%B8%9A%EF%BC%88601899%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
