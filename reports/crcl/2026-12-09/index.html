@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-09T19:08:00+08:00"><title>Circle 2026-12-09 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+.mobile-toc{display:none} .chart svg{display:block;width:100%;height:auto} .table-wrap{overflow-x:auto} .market-mobile-summary{background:var(--bg-stripe);padding:12px;border-left:3px solid var(--accent)} @media(max-width:640px){.page-layout>.sidebar{display:none} .mobile-toc{display:block} .mobile-toc a{display:block;padding:5px 0}}</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/crcl/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20Circle%EF%BC%88CRCL%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ACircle%EF%BC%88CRCL%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">CRCL <span>·</span> 2026-12-09 <span>·</span> PC 完整版</div><h1>Circle</h1></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、商业模式与渠道分配</a></li><li><a href="#core-metric">四、核心指标：USDC 流通量</a></li><li><a href="#financials">五、三季度财务与盈利质量</a></li><li><a href="#policy">六、利率与政策风险</a></li><li><a href="#platform">七、支付与 Arc：用量如何转为收入</a></li><li><a href="#market-expectations">八、市场预期发生了什么变化</a></li><li><a href="#valuation">九、估值：现价要求多少现金流</a></li><li><a href="#debate">十、多空分歧与披露动态</a></li><li><a href="#monitor">十一、综合判断与跟踪</a></li><li><a href="#data-notes">十二、数据说明</a></li></ul></aside><main class="main-content report-body">
+<details class="card mobile-toc"><summary>报告目录</summary></details>
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p>研究截止：2026-12-09 19:03:30（北京时间）。行情采用 12/8 美东常规收盘；发行人余额截至 12/3，链上代理截至 12/9 00:00 UTC。最新核得定期报告为截至 9/30 的 10-Q（11/4 申报）。<a href="https://data.sec.gov/submissions/CIK0001876042.json">SEC 申报索引</a>与 <a href="https://investor.circle.com/news/">Circle IR</a>交叉检查。申报、IR、监管和合作方披露为一手；行情和卖方摘录为二手；链上聚合是独立口径；自算值标作推算。</p>
+<p><a href="../../../sources/crcl/SEC_Filings/CRCL_2026-Q3_10-Q_2026-11-04.htm">10-Q 本地</a> · <a href="../../../sources/crcl/SEC_Filings/CRCL_Q3-2026_%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA%E7%A8%BF_2026-11-04_%E5%AE%98%E6%96%B9.pdf">IR 演示稿</a> · <a href="../../../sources/crcl/SEC_Filings/CRCL_Q3-2026_%E4%B8%9A%E7%BB%A9%E7%94%B5%E8%AF%9D%E4%BC%9A%E8%AE%B0%E5%BD%95_2026-11-04_%E5%AE%98%E6%96%B9%E4%BF%AE%E8%AE%A2%E7%89%88.pdf">IR 修订版电话会</a> · <a href="../../../sources/crcl/SEC_Filings/CRCL_USDC_Reserve_Examination_September_2026.pdf">9 月储备鉴证</a> · <a href="../../../sources/crcl/Filings/USDC_2026-10_%E5%82%A8%E5%A4%87%E9%89%B4%E8%AF%81.pdf">10 月储备鉴证</a> · <a href="../../../sources/crcl/Filings/ICE_26-172_2026-12-06.pdf">ICE 保证金规则申报</a>。</p></section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm">SEC 10-Q 封面</a>确认 CRCL 为 Circle Internet Group, Inc. 在纽交所上市的 A 类普通股，以美元计价；不是 USDC、基金或指数。股东获得发行和基础设施业务的剩余收益，不能按持股比例赎回 USDC 储备。</p>
+<div class="summary-grid"><div class="summary-item"><div class="value">$46.42</div><div class="label">12/8 常规收盘</div></div><div class="summary-item"><div class="value">$119.09 亿</div><div class="label">估计股权市值</div></div><div class="summary-item"><div class="value">25.73 倍</div><div class="label">滚动普通股股东净利倍数</div></div><div class="summary-item"><div class="value">$732.64 亿</div><div class="label">Q3 日均 USDC</div></div><div class="summary-item"><div class="value">3.54%</div><div class="label">Q3 储备年化收益率</div></div><div class="summary-item"><div class="value">$2.715 亿</div><div class="label">Q3 剔除 ARC 后的留存收入</div></div></div>
+<p>储备利率、日均 USDC 与渠道留存率决定储备业务赚多少。支付量增长提供采用证据，但是否带来新增沉淀余额和净收费，仍需验证。</p></section>
+<section class="card" id="business"><h2>三、商业模式与渠道分配</h2>
+<h3>3.1 储备收益与其他收入</h3><p>Reserve income（储备收益）主要来自对应稳定币的短期流动资产；Other revenue（其他收入）含服务收费以及当季 ARC 预售确认，二者是披露收入行，不是分别披露利润的经营分部。USDC 铸造和赎回改变计息本金，但客户储备不属于可供股东分配的资金。</p>
+<h3>3.2 网络效应并不等于全部利润归发行人</h3><p>Q3 分销及交易成本 4.092 亿美元，其中 Coinbase 相关成本 3.313 亿美元，约占 81%。<a href="https://investor.coinbase.com/files/content_files/Q3_26-Earnings-Deck.pdf">Coinbase Q3 投资者材料</a>显示其产品内平均 USDC 约 220 亿美元，稳定币收入 3.07 亿美元；该收入与 Circle 相关成本不是会计镜像，不能直接抵销。<a href="../../../sources/crcl/SEC_Filings/CRCL_8-K_Binance_Placement_2026-09-22.htm">Binance 五年合作和认购 8-K</a>中的 1 亿美元是股权融资；指定钱包余额激励才影响渠道经济。Q4 是观察 Binance 续约与 Hyperliquid 安排完整季度成本的窗口。</p></section>
+<section class="card" id="core-metric"><h2>四、核心指标：USDC 流通量</h2>
+<h3>4.1 季末回升不等于日均回升</h3>
+<figure class="chart"><figcaption>2026 年季度日均 USDC（十亿美元，Circle 10-Q；横轴按日期）</figcaption><svg aria-label="季度日均 USDC：一季度75.20，二季度76.52，三季度73.26" role="img" viewbox="0 0 600 150"><path d="M55 30H560 M55 70H560 M55 110H560" fill="none" stroke="#d9e4db"></path><polyline fill="none" points="65,66 307,40 552,105" stroke="#2d6a4f" stroke-width="3"></polyline><g fill="#2d6a4f" font-size="16" text-anchor="middle"><text x="65" y="55">75.20</text><text x="307" y="29">76.52</text><text x="552" y="94">73.26</text><text x="65" y="139">03/31</text><text x="307" y="139">06/30</text><text x="552" y="139">09/30</text></g></svg></figure>
+<p>Q3 期末 738.79 亿美元，较 Q2 期末增加 6.10 亿；但日均减少 32.60 亿。<a href="https://www.circle.com/usdc">Circle 流通量</a>：12/3 约 672 亿美元，低于 11/23 的约 678 亿；这是两个时点的余额，不是整个季度的日均值。</p><h3>4.2 赎回保障与需求是两个问题</h3><p>10/30 鉴证时点的储备为 705.32 亿美元，流通为 704.54 亿。两者相差约 0.78 亿；这是持币人的兑付保障，不是股东可分配现金，也不能证明 12 月每天的覆盖水平。</p><p><a href="https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2">DefiLlama 链上序列</a>从 12/1 的 692.95 亿降至 12/4 的 684.79 亿，12/9 回到 693.63 亿美元。八天净增仅 0.68 亿；短期反弹尚不能证实季度日均余额回升。两种来源的链覆盖和排除项不同，不拼接计算。</p></section>
+<section class="card" id="financials"><h2>五、三季度财务与盈利质量</h2>
+<h3>5.1 ARC 预售改变了同比方向</h3>
+<div class="table-wrap"><table><thead><tr><th>百万美元</th><th>2025 Q3</th><th>2026 Q3</th></tr></thead><tbody><tr><td>Reserve income</td><td>711.241</td><td>657.624</td></tr><tr><td>Other revenue</td><td>28.518</td><td>207.264</td></tr><tr><td>总收入及储备收益</td><td>739.759</td><td>864.888</td></tr><tr><td>扣分销、交易及其他成本后的收入（RLDC）</td><td>292.147</td><td>453.254</td></tr><tr><td>剔除 ARC 的 RLDC（推算）</td><td>292.147</td><td>271.454</td></tr><tr><td>营业费用</td><td>211.127</td><td>244.920</td></tr><tr><td>归属普通股股东净利</td><td>214.385</td><td>226.024</td></tr></tbody></table></div>
+<p>账面总收入增 16.9%，但剔除 1.818 亿美元 ARC 预售确认后降 7.7%，对应 RLDC 降 7.1%。Q3 单季经营现金流约 −1553 万美元（前九个月减上半年）；确认收入、收款与股权稀释需分别审视。由 <a href="../../../sources/crcl/SEC_Filings/CRCL_2026-Q2_10-Q_2026-08-05.htm">Q2 10-Q</a>与 Q3 10-Q 复算。</p>
+<h3>5.2 全年指引与基准</h3><p><a href="../../../sources/crcl/SEC_Filings/CRCL_Q3-2026_%E4%B8%9A%E7%BB%A9%E6%96%B0%E9%97%BB%E7%A8%BF_2026-11-04_%E5%AE%98%E6%96%B9.pdf">公司 11/4 披露</a>预计全年其他收入（含 ARC）3.10–3.30 亿美元，RLDC 率（含 ARC）41.7%–43.7%，调整后营业费用 5.70–5.85 亿美元。修订版电话会中，CFO Jeremy Fox-Geen 将非 ARC 其他收入环比下滑部分归因于接入收入确认较少，不宜将预售或接入一次性确认直接年化。</p></section>
+<section class="card" id="policy"><h2>六、利率与政策风险</h2>
+<h3>6.1 利率通过收益与需求两条路径传导</h3><p><a href="../../../sources/crcl/Filings/FOMC_2026-10-28_%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.pdf">FOMC 纪要</a>显示 10/28 维持 3.75%–4.00% 政策区间。按 Circle 10-Q，在 9 月末余额及资产配置不变的压力测试中，短端利率上下 100 个基点，未来 12 个月储备收益与分销成本相抵后税前影响约 ±3.68 亿美元。若利率上升伴随链上流动性萎缩，固定余额敏感性不能直接当利润预测。</p>
+<h3>6.2 监管执行阶段</h3><p><a href="../../../sources/crcl/Filings/OCC_GENIUS_2026-10-23.pdf">OCC 最终规则</a>已刊登，2027/1/18 生效，涵盖适用发行人的储备、赎回和许可；这不是 Circle 已取得最终许可的证明。<a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html">OCC 公告</a>指出反洗钱、制裁等另行制定。欧盟方面，Circle 10-Q 载明 Circle France 发行的 USDC 自 11/12 进入 MiCA 重大电子货币代币双重监管。跟踪美国许可与过渡决定，其次是欧盟储备及赎回运营成本；合规门槛既可能减少部分竞争，也可能增加成本并便利合规竞争者进入。</p><h3>6.3 英国沙盒与美国保证金：两种不同的准入</h3><div class="table-scroll"><table><thead><tr><th>事项／阶段</th><th>对盈利的影响与验证点</th></tr></thead><tbody><tr><td>英国 · 12/8，<a href="https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement">Circle 声明</a>称 USDC、EURC 可用于数字证券沙盒；<a href="https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard">英格兰银行沙盒公告</a>按机构、用途审批。</td><td>短期影响未量化。不是面向全市场的授权；查参与者获批通知、实际结算币种和金额。</td></tr><tr><td>美国 · ICE 12/6 自认证申报，尚未到拟生效日。</td><td>扩大抵押品选择；2% 折扣、托管与会员采用意愿限制需求。不能预记保证金余额。</td></tr></tbody></table></div></section>
+<section class="card" id="platform"><h2>七、支付与 Arc：用量如何转为收入</h2><p>Circle 三季度演示披露 CPN 年化支付量约 410 亿美元，这是运行率，不是收入。12/7 的<a href="https://www.circle.com/blog/cpn-by-the-numbers-what-2026-payment-data-means-for-2027">Circle 支付网络数据</a>显示，样本中 70% 的已完成付款在传统银行营业时间外结算，前五条走廊占支付金额逾 80%。前者回答客户什么时候需要它，后者说明收入仍可能依赖少数路线。8 月有 95% 的付款在三分钟内完成链上结算；不含入金和本地出金。</p><p>Arc 则是另一种经济模型。Jeremy Allaire 在<a href="https://stockanalysis.com/stocks/crcl/transcripts/807329-goldman-sachs-2026-u-s-financial-services-conference/">12/7 会议逐字稿</a>把质押与持续手续费联系到公司预计于 2027 年启动的权益证明机制。主网上线、验证者获得费用、费用归属 Circle 是三个阶段；均不能用三季度一次性预售金额代替。</p></section>
+<section class="card" id="market-expectations"><h2>八、市场预期发生了什么变化</h2><h3>8.1 管理层确认愿意分利，但没有上调留存率指引</h3><p>上期（<a href="../../../reports/crcl/2026-12-01/index.html">12 月 1 日报告</a>）把 12/7 高盛会议作为验证支付变现的节点。会上高盛分析师 James Yaro 问及 Binance 合作是否进一步压低四季度留存率；CEO Jeremy Allaire 表示会继续与大型平台分享收益以扩大分销，未给出长期 RLDC 率。问题不等于高盛调低盈利预测，管理层回答也不等于新的定量指引。来源：<a href="https://stockanalysis.com/stocks/crcl/transcripts/807329-goldman-sachs-2026-u-s-financial-services-conference/">12/7 会议逐字稿</a>、<a href="https://investor.circle.com/overview/default.aspx">Circle IR 活动入口</a>。</p><h3>8.2 使用场景有了规则依据，盈利仍需余额验证</h3><p>12/6，<a href="https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf">ICE 规则申报 26-172</a>拟允许会员接收客户 USDC 作为指定数字资产期货保证金，拟于 12/21 生效。初始交易所折扣为 2%，并受会员自身风控约束。它改变的是保证金可用范围，不代表 ICE 已收到 USDC。若只调拨既有余额，或会员未启用，就没有新增发行；观察会员通知、托管安排和实际余额。</p><p>12/7 公司披露的非营业时段付款与英国沙盒进展提高了真实使用的可信度，但并未披露对应净费率。反证是发行人时点余额从 11/23 约 678 亿降至 12/3 约 672 亿美元。下一期用日均 USDC 和剔除 ARC 的 RLDC 同向改善检验；若支付量增而两者不增，网络扩张尚未改善股东经济收益。</p><h3>8.3 机构与社区覆盖边界</h3><p>截止前 7 天和此前 30 天，订阅返回候选 96、15 条，并非个股观点数。近期同题会议转载与逐字稿归为一次事件；此前窗口包含支付及流通量的作者标题，不据标题推断模型。上期 Jefferies 首评属于历史比较；本期未核实新的独立卖方模型或一致盈利修订。Reddit 两版分别返回 429、404，X 未取得可核实原帖，不推断散户态度。</p><p class="market-mobile-summary">支付网络的用途比上期更清楚，但盈利尚未同步得到验证：<a href="https://stockanalysis.com/stocks/crcl/transcripts/807329-goldman-sachs-2026-u-s-financial-services-conference/">12/7 会议逐字稿</a>确认继续分利，<a href="https://www.circle.com/usdc">Circle 流通量</a>显示 12/3 余额约 672 亿美元，低于 11/23 约 678 亿。下季看日均 USDC 能否超过 732.64 亿美元、剔除 ARC 的 RLDC 能否超过 2.715 亿美元（<a href="https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm">SEC 三季度 10-Q</a>）。未取得新增卖方完整模型及可核实散户样本，不能据此判断市场一致预期。</p></section>
+<section class="card" id="valuation"><h2>九、估值：现价要求多少现金流</h2><h3>9.1 固定股数与盈利口径看价格变化</h3><p><a href="https://finance.yahoo.com/quote/CRCL/history/">Yahoo Finance 常规时段日线</a>：12/8 收于 46.42 美元，较 11/30 的 48.35 美元低 4.0%。按 10/29 在外 A/B 类合计 2.56553 亿股估算，股权市值 119.09 亿美元；这是旧股数按新价重估，不是完全摊薄市值。按 TTM 普通股股东净利 4.629 亿、总收入 30.306 亿、剔 ARC 的 RLDC 11.564 亿美元，对应 25.73、3.93、10.30 倍。前者包含预售确认；上市历史不足以给出五年分位，缺正常化增长率，不列 PEG。Coinbase 有交易与质押收入，不能照搬其整体倍数。</p><h3>9.2 股价对应的现金流门槛</h3><p>假设可分配公司现金 12 亿美元，推算经营价值 107.09 亿美元。前五年企业自由现金流依次假设为 3.5、4.5、5.5、6.5、7.5 亿美元，按美元折现率 11%、永续增速 3%，现价要求第六年现金流 11.80 亿美元（上期 12.47 亿）。减少的是价格要求，不是经营端已经多赚了现金。</p><div class="table-scroll"><table><thead><tr><th>假设稳态现金流率</th><th>第六年所需收入</th><th>相对扣 ARC 的 TTM 收入年增速</th></tr></thead><tbody><tr><td>12%</td><td>98.33 亿美元</td><td>22.9%</td></tr><tr><td>16%</td><td>73.75 亿美元</td><td>17.2%</td></tr><tr><td>20%</td><td>59.00 亿美元</td><td>12.9%</td></tr></tbody></table></div><p>11% 是承受美元股权及业务风险的情景参数，不是市场报价；若折现率上升或渠道分走更多利润，支持同一经营价值所需的现金流或收入会提高。</p></section>
+<section class="card" id="debate"><h2>十、多空分歧与披露动态</h2>
+<p><span class="tag tag-bull">多方</span> 巴菲特视角：受监管银行接入、稳定赎回和流动性可降低机构整合成本；若支付业务沉淀余额且收费，价值可从纯储备利息扩展。<span class="tag tag-bear">空方</span> 芒格逆向检验：若流通与支付量上升，而管道合作方拿走边际收益，股东现金并不会随网络增长。马克斯周期视角：币市风险偏好和短利率可同时改变余额与折现率，不能把当季 P/E 当穿越周期的估值。</p>
+<p>SEC 于 12/3 收到六份 Form 4。<a href="../../../sources/crcl/SEC_Filings/CRCL_2026-12-03_Form4_0001876042-26-000324.xml">CFO Jeremy Fox-Geen 的申报</a>含 10 万股行权和同量卖出，另有代扣税及其他销售；不是把各行相加都算作主动出售。<a href="../../../sources/crcl/SEC_Filings/CRCL_2026-12-07_Form144_0001968582-26-001230.xml">12/7 Jeremy Allaire 的 Form 144</a>涉及拟售 236,928 股，不据此认定实际成交或推断管理层对盈利的判断。</p></section>
+<section class="card" id="monitor"><h2>十一、综合判断与跟踪</h2><div class="table-scroll"><table><thead><tr><th>上期关切</th><th>本期核验</th><th>下一验证点</th></tr></thead><tbody><tr><td>短期余额能否持续修复</td><td>证据不一致：发行人时点下降，链上同源序列回到月初附近。</td><td>连续四个不重叠周的净发行、Q4 日均是否超过 732.64 亿美元。</td></tr><tr><td>12/7 能否确认支付变现</td><td>已到期。管理层确认分销换规模，未量化长期留存率；支付用途得到支持，收费仍待证。</td><td>净储备利润率对照 Q3 的 37.8%；剔 ARC 的 RLDC、经营现金流能否同时增长。</td></tr><tr><td>监管准入能否转为余额</td><td>英国限沙盒，ICE 尚处申报阶段。</td><td>12/21 复核规则和会员启用；美国 GENIUS 规则 2027/1/18 生效节点另查许可。</td></tr></tbody></table></div><p>若日均余额和净留存同时增加，网络效应开始体现于股东收益；若仅交易笔数增加而分成挤压留存，支付网络可以更有用、股东收益却没有相同比例增长。若持续脱锚或赎回受限，则先重新审视兑付与业务连续性，而非仅调整增长率。估值、替代机会与集中度需独立复核。</p></section>
+<section class="card" id="data-notes"><h2>十二、数据说明</h2><h3>12.1 数据口径与方法论</h3><p>TTM＝FY2025－2025 前九个月＋2026 前九个月。RLDC 是收入扣分销、交易及其他成本后的余额，不等于营业利润或自由现金流。反推采用年末折现：第六年现金流＝（107.09－前五年现金流现值 19.56）×1.11⁵×（11%－3%），单位亿美元；可分配现金不含客户储备。收入增速从剔 ARC 的 TTM 28.49 亿美元起算六年，未计未来稀释。</p><h3>12.2 与上期报告的变化</h3><p><a href="../../../reports/crcl/2026-12-01/index.html">12 月 1 日报告</a>研究截至北京时间 12/1 16:24。本期更新余额、股价、渠道分成问答、ICE 规则申报、英国沙盒及内部人记录。10 月鉴证是新纳入的历史原件，不是 12 月余额。尚无新季度财报。</p><h3>12.3 取数更正记录</h3><p>估值取带交易日的 12/8 日线，不使用盘前报价或行情商自带 P/E；盈利分母保持与上期一致。链上代理与发行人余额仅在各自序列内比较。</p><h3>12.4 已知局限</h3><p>未取得 Q4 渠道逐项结算、支付单位净费率、ICE 实际抵押额或全市场一致预测。高盛会议发言按第三方转写核对，不当作高盛评级。订阅只覆盖滚动返回内容，两个时间窗的数量不可直接比较。</p></section>
+<footer class="footnote"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20Circle%EF%BC%88CRCL%EF%BC%89%20%7C%202026-12-09&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ACircle%EF%BC%88CRCL%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-09%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
