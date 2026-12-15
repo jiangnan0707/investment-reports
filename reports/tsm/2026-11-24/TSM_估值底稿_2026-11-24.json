@@ -1,0 +1,74 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 363.6,
+  "shares": 5.186473,
+  "net_debt": -89.37753439732482,
+  "cash_flows": [
+    58,
+    75,
+    93,
+    111,
+    130
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.035,
+  "revenue_bases": {
+    "TTM": 150.32123423012615,
+    "Q3x4": 186.88
+  },
+  "steady_margins": [
+    0.25,
+    0.3,
+    0.35
+  ],
+  "quote_date": "2026-11-23",
+  "fiscal_period": "TTM to 2026-09-30",
+  "fx_twd_per_usd": 32.895,
+  "ordinary_shares_billion": 25.932365,
+  "ordinary_per_ads": 5,
+  "net_claims_twd_billion": {
+    "interest_bearing_debt": 1031.58,
+    "cash_and_marketable_securities": 4016.98,
+    "book_noncontrolling_interests": 45.326006
+  },
+  "sources": [
+    "https://stockanalysis.com/stocks/tsm/history/?period=daily",
+    "https://www.cbc.gov.tw/en/lp-700-2-1-40.html",
+    "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+  ],
+  "notes": "显式期税后企业自由现金流为研究假设；将报表列示现金及有价证券作为可扣减资产的近似，未另估营运必需现金、租赁负债、少数权益市价或期后投资；折现率并非实测资本成本。",
+  "adr_premium_snapshot": {
+    "as_of": "2026-11-24T17:51:00+08:00",
+    "ads": {
+      "symbol": "TSM",
+      "price_usd": 363.0,
+      "trade_time": "2026-11-24T04:51:00-05:00",
+      "session": "pre-market",
+      "source": "https://api.nasdaq.com/api/quote/TSM/info?assetclass=stocks"
+    },
+    "ordinary": {
+      "symbol": "2330",
+      "price_twd": 2230.0,
+      "trade_time": "2026-11-24T13:30:00+08:00",
+      "session": "regular close",
+      "source": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_2330.tw&json=1&delay=0"
+    },
+    "fx": {
+      "twd_per_usd": 32.939,
+      "date": "2026-11-24",
+      "type": "Taipei interbank closing rate",
+      "source": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html"
+    },
+    "ordinary_per_ads": 5,
+    "ratio_source": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+    "equivalent_usd": 338.5,
+    "premium_pct": 7.24,
+    "us_regular_close_comparison": {
+      "price_usd": 363.6,
+      "date": "2026-11-23",
+      "premium_pct": 7.41
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 323.2,
+  "shares": 5.186472994,
+  "net_debt": -88.98529037530268,
+  "cash_flows": [
+    58,
+    75,
+    93,
+    111,
+    130
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.035,
+  "revenue_bases": {
+    "TTM": 156.55,
+    "Q3x4": 186.88
+  },
+  "steady_margins": [
+    0.25,
+    0.3,
+    0.35
+  ],
+  "as_of": "2026-12-14 NYSE USD close; 2026Q3 balance sheet, TWD 33.040/USD",
+  "share_basis": "2026-11-26 common shares / 5, billion ADS equivalent",
+  "sources": [
+    "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+    "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+    "https://www.investing.com/equities/taiwan-semicond.manufacturing-co-historical-data"
+  ],
+  "assumptions": "FCFF scenarios, not management guidance; reinvestment and utilization affect steady margins. Net claims include minority interests, subtract cash and securities."
+}
