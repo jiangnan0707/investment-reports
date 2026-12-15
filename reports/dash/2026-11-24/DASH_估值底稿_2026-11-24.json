@@ -1,0 +1,33 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 161.35,
+  "shares": 0.435976331,
+  "net_debt": -4.059,
+  "cash_flows": [
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 17.061,
+    "Q3x4": 18.464
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "price_date": "2026-11-23 16:00 EST",
+  "fiscal_period": "2026-09-30",
+  "source": [
+    "https://stockanalysis.com/stocks/dash/history/",
+    "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm"
+  ],
+  "assumptions": "独立业务。显式期为假设的税后企业自由现金流，含股权激励经济成本。现金全额作为简化超额现金代理。"
+}

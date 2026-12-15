@@ -1,0 +1,107 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 172.4,
+  "shares": 0.436002349,
+  "net_debt": -4.059,
+  "cash_flows": [
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 17.061,
+    "2026Q3x4": 18.464
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "ticker": "DASH",
+  "research_cutoff": "2026-12-15T15:32:37+08:00",
+  "quotation_date": "2026-12-14",
+  "close_session": "Nasdaq 常规收盘，2026-12-14 16:00 America/New_York",
+  "fiscal_period_end": "2026-09-30",
+  "share_count_date": "2026-11-15",
+  "share_counts": {
+    "A": 412052719,
+    "B": 23949630,
+    "C": 0,
+    "definition": "12月14日 Form S-4、Security Ownership of Certain Beneficial Owners and Management/ DoorDash，11月15日已发行在外股数。A 与 B 经济权益按每股同价估算。无潜在交易发行股、未归属股权激励和可转换票据潜在股数。"
+  },
+  "net_claims_basis": {
+    "as_of": "2026-09-30",
+    "cash_and_cash_equivalents": 5.053,
+    "short_term_investments": 0.929,
+    "long_term_investments": 0.805,
+    "convertible_notes_net": 2.728,
+    "note": "可转票据按债务账面值，现金及投资全额视为超额现金。该简化处理低估经营所需现金，未另调租赁、少数股东权益。未计入为未交割交易取得的承诺额度、预计对价、新股、协同或目标公司现金流。"
+  },
+  "trailing_fundamentals": {
+    "period": "2025Q4至2026Q3",
+    "revenue": 17.061,
+    "net_income_attributable_to_common_stockholders": 1.063,
+    "adjusted_ebitda": 3.508,
+    "operating_cash_flow": 2.953,
+    "cash_purchases_of_property_equipment": 0.262,
+    "capitalized_software_and_website_development": 0.488,
+    "reported_free_cash_flow": 2.203,
+    "income_statement_check": "FY2025 + 2026年前九月 − 2025年前九月。收入 13.717 + 13.106 − 9.762；归母净利 0.935 + 0.850 − 0.722；调整后 EBITDA 2.779 + 2.728 − 1.999。"
+  },
+  "assumptions": [
+    "仅测 DoorDash 独立业务，不为拟议收购分配独立的协同、成交概率或融资。",
+    "前五年 FCFF 为与12月9日报告一致的年末情景值，按股权激励的经济成本计量。公司定义的已实现 FCF 含营运资金变动和非现金加回，不能等同于模型 FCFF。",
+    "10% 名义美元折现率、3% 长期名义增长率为延续上期的研究假设；9%与11%反映资本成本变化。15%、20%、25%是假设的稳态 FCFF/收入。",
+    "净资产负债表日、期点股数观察日和价格日分别列示；TTM 是已确认收入，Q3×4 是单季运行率，无季节调整。"
+  ],
+  "sensitivity_required_year6_fcff_usd_bn_by_discount_rate": {
+    "0.09": 5.69763,
+    "0.1": 6.988568,
+    "0.11": 8.391854
+  },
+  "comparison_to_prior": {
+    "prior_price_date": "2026-12-08",
+    "prior_close": 174.04,
+    "prior_shares": 0.435976331,
+    "prior_required_year6_fcff_usd_bn": 7.069,
+    "prior_report": "../2026-12-09/DASH_DoorDash_2026-12-09_分析报告.html"
+  },
+  "historical_equity_value_to_annual_net_income": {
+    "method": "回溯各年末普通股收盘价乘该年末期点股数，再除以随后公布的该财年归母净利润，非当时可见的未来信息。两项盈利年份观察值不足以计算历史分位。",
+    "FY2024": {
+      "price": 167.75,
+      "shares": 0.419677,
+      "earnings": 0.123
+    },
+    "FY2025": {
+      "price": 226.48,
+      "shares": 0.434247,
+      "earnings": 0.935
+    }
+  },
+  "comparison_uber": {
+    "close": 60.23,
+    "quote_date": "2026-12-14",
+    "shares": 2.04189807,
+    "share_date": "2026-10-30",
+    "ttm_gaap_common_income": 3.465,
+    "method": "2025 全年 10.053 − 2025 前九月 9.757 + 2026 前九月 3.169。含出行、配送和货运，权益证券重估影响归母净利。"
+  },
+  "sources": {
+    "DASH 日线": "https://stockanalysis.com/stocks/dash/history/",
+    "DASH 历史价格核对": "https://finance.yahoo.com/quote/DASH/history/",
+    "2026年12月14日 Form S-4": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/ny20084575x1_s4.htm",
+    "DoorDash 2026 Q3 10-Q": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+    "DoorDash 2025 10-K": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
+    "DoorDash 2026 Q3 公司业绩公告": "https://s22.q4cdn.com/280253921/files/content_files/Q3-2026-Earnings-Press-Release.pdf",
+    "Uber 10-Q": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm",
+    "Uber FY2025": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+    "Uber 价格": "https://finance.yahoo.com/quote/UBER/history/"
+  }
+}
