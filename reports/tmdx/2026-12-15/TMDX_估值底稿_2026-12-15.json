@@ -1,0 +1,108 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "million",
+  "price": 95.12,
+  "shares": 34.733883,
+  "net_debt": 373.571,
+  "cash_flows": [
+    65,
+    90,
+    120,
+    155,
+    195
+  ],
+  "discount_rate": 0.105,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 727.65,
+    "Q3x4": 812.02
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "price_date": "2026-12-14",
+  "filing_period": "2026-09-30",
+  "share_date": "2026-11-02",
+  "net_debt_components": {
+    "bank_principal": 55,
+    "convertible_principal": 460,
+    "finance_lease_book_value": 351.533,
+    "cash_and_equivalents": 492.962
+  },
+  "sensitivity_rates": [
+    0.095,
+    0.105,
+    0.115
+  ],
+  "sources": [
+    "https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&fromdate=2026-12-03&todate=2026-12-14",
+    "../SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm",
+    "../SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/tmdx-20251231.htm",
+    "https://stockanalysis.com/stocks/tmdx/history/",
+    "../SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm",
+    "https://stockanalysis.com/stocks/tmdx/financials/ratios/"
+  ],
+  "notes": "金额及股数分别以百万美元和百万股计。股数采用 2026-11-02 实际在外普通股，可转债按本金列入债务。扣减现金及等价物，排除受限现金；假设全部非受限现金均可抵扣。融资租赁计入净债务，显式与稳态 FCFF 均在现有融资租赁本息之前。显式为 2027–2031 五个等长年度的企业自由现金流情景，起点近似为 2026 年末，2032 为第一年稳态。美元名义折现率 10.5% 和长期增长率 3% 沿用 12/9 情景，均为研究假设。12/14 美国 10 年期国债收益率为 4.86%，折现率较之高 5.64 个百分点，用于呈现经营风险敏感性。",
+  "regular_close": "2026-12-14T16:00:00-05:00",
+  "research_cutoff": "2026-12-15T15:32:15+08:00",
+  "historical_inputs": {
+    "Q3_2026": {
+      "revenue": 203.005,
+      "equity": 550.712
+    },
+    "FY2025": {
+      "revenue": 605.494,
+      "net_income": 190.291,
+      "operating_cash": 192.84,
+      "cash_capex": 59.251,
+      "tax_valuation_allowance_release": 103.3
+    },
+    "9M2025": {
+      "revenue": 444.73,
+      "net_income": 84.908,
+      "operating_cash": 158.327,
+      "cash_capex": 43.737
+    },
+    "9M2026": {
+      "revenue": 566.886,
+      "net_income": 39.07,
+      "operating_cash": 77.846,
+      "cash_capex": 52.149
+    },
+    "quarterly_diluted_EPS_Q4_2025_through_Q3_2026": [
+      2.62,
+      0.2,
+      0.41,
+      0.46
+    ]
+  },
+  "year_end_comparables": [
+    {
+      "year": 2023,
+      "last_close": 78.93,
+      "end_shares_million": 32.670803,
+      "reported_sales_million": 241.623,
+      "diluted_eps": -0.77
+    },
+    {
+      "year": 2024,
+      "last_close": 62.35,
+      "end_shares_million": 33.617972,
+      "reported_sales_million": 441.54,
+      "diluted_eps": 1.01
+    },
+    {
+      "year": 2025,
+      "last_close": 121.65,
+      "end_shares_million": 34.267802,
+      "reported_sales_million": 605.494,
+      "diluted_eps": 4.87
+    }
+  ]
+}

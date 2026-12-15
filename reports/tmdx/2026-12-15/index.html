@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-15T15:47:14+08:00"><title>TransMedics 2026-12-15 · 投资研究档案</title>
+<style>
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+.main-content {width:100%}
+.card {scroll-margin-top:16px}
+.card p {margin:.65em 0}
+.card a {color:#245b43;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.table-wrap {overflow-x:auto;max-width:100%;margin:18px 0}
+.table-wrap table {margin:0}
+.table-wrap th {white-space:normal;text-align:left}
+.table-wrap td {vertical-align:top}
+.data-svg {display:block;width:100%;height:auto;font-size:16px;font-variant-numeric:tabular-nums}
+.chart-source {font-size:12px;color:var(--text-muted);line-height:1.65}
+.summary-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.evidence {border:1px solid var(--border);border-radius:6px;padding:12px 16px}
+.evidence summary,.mobile-toc summary {cursor:pointer;font-weight:650;color:var(--accent)}
+pre {max-height:22em;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.market-mobile-summary {padding:14px 18px;background:#eff7f1;border-left:3px solid var(--accent)}
+.mobile-toc {display:none}
+@media(max-width:900px) {.main-content{width:100%}.sidebar{display:none}.mobile-toc{display:block}.mobile-toc a{display:block;margin:.4em 0}}
+@media(max-width:768px) {.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.table-wrap table{display:table;min-width:480px}.data-svg{font-size:17px}.chart{padding:12px 8px}.two-col{grid-template-columns:1fr}}
+@media print {.mobile-toc{display:none}.table-wrap{overflow:visible}.table-wrap table{min-width:0}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=reading2">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/tmdx/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20TransMedics%EF%BC%88TMDX%EF%BC%89%20%7C%202026-12-15&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ATransMedics%EF%BC%88TMDX%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-15%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">TMDX <span>·</span> 2026-12-15 <span>·</span> PC 完整版</div><h1>TransMedics</h1><p>2026 年 12 月 15 日分析报告 ｜ Nasdaq · 美元 ｜ 行情截至美东 12/14 收盘 ｜ 财报截至 9/30</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、商业模式与竞争壁垒</a></li><li><a href="#core-metric">四、核心指标与美国 OCS 移植例数</a></li><li><a href="#financials">五、最新财务与全年指引</a></li><li><a href="#cash">六、现金流、总部购置与债务</a></li><li><a href="#pipeline">七、临床项目与欧洲扩张</a></li><li><a href="#risk">八、财务质量与公司治理</a></li><li><a href="#policy">九、政策风险</a></li><li><a href="#valuation">十、估值与历史位置</a></li><li><a href="#bull-bear">十一、多空核心分歧</a></li><li><a href="#analysts">十二、华尔街分析师全景</a></li><li><a href="#community">十三、社区讨论与短仓</a></li><li><a href="#market-expectations">十四、市场预期发生了什么变化</a></li><li><a href="#conclusion">十五、综合判断框架</a></li><li><a href="#data-notes">十六、数据说明</a></li></ul></aside><main class="main-content report-body"><details class="card mobile-toc"><summary>报告目录</summary><a href="#reliability">一、数据可靠性声明</a><a href="#snapshot">二、公司速览</a><a href="#business">三、商业模式与竞争壁垒</a><a href="#core-metric">四、核心指标与美国 OCS 移植例数</a><a href="#financials">五、最新财务与全年指引</a><a href="#cash">六、现金流、总部购置与债务</a><a href="#pipeline">七、临床项目与欧洲扩张</a><a href="#risk">八、财务质量与公司治理</a><a href="#policy">九、政策风险</a><a href="#valuation">十、估值与历史位置</a><a href="#bull-bear">十一、多空核心分歧</a><a href="#analysts">十二、华尔街分析师全景</a><a href="#community">十三、社区讨论与短仓</a><a href="#market-expectations">十四、市场预期发生了什么变化</a><a href="#conclusion">十五、综合判断框架</a><a href="#data-notes">十六、数据说明</a></details>
+<section class="card" id="reliability">
+<h2>一、数据可靠性声明</h2>
+<p>研究截止为北京时间 <b>2026 年 12 月 15 日 15:32</b>，当时美国东部仍是 12 月 15 日凌晨。行情采用 12 月 14 日 16:00 美东时间的常规收盘。SEC 季报封面把 TMDX 列为 Nasdaq Global Market 的无面值普通股，发行人为 TransMedics Group, Inc.。最近定期财报截至 9 月 30 日，于 11 月 5 日提交。全文以美元计价。</p>
+<p><span class="src-badge src-s">一手</span> 公司与 SEC、买方采购文件、监管机构及交易所记录　<span class="src-badge src-2">二手</span> 评级汇总与报道　<span class="src-badge src-3">三方</span> 独立作者与社区　<span class="src-badge src-e">推算</span> 基于披露的算术或估值情景　<span class="src-badge src-t">时效</span> 截止日和预计窗口</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm">SEC · Q3 10-Q</a> · <a href="https://data.sec.gov/submissions/CIK0001756262.json">SEC 发行人申报清单</a> · <a href="https://investors.transmedics.com/news-releases/">公司 IR 新闻</a> · <a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a></p>
+<p><a href="#source-docs">本地披露与原始出处清单</a></p>
+</section>
+<section class="card" id="snapshot">
+<h2>二、公司速览</h2>
+<div class="summary-grid"><div class="summary-item"><div class="value">95.12</div><div class="label">12/14 收盘 · 美元</div></div><div class="summary-item"><div class="value">33.04 亿</div><div class="label">基本股权市值 · 美元</div></div><div class="summary-item"><div class="value">25.78×</div><div class="label">市价 ÷ 四季稀释 EPS 之和</div></div><div class="summary-item"><div class="value">2.03 亿</div><div class="label">Q3 收入 · 美元</div></div><div class="summary-item"><div class="value">5,139</div><div class="label">2025 年美国 OCS 移植例数</div></div><div class="summary-item"><div class="value">2,570 万</div><div class="label">2026 前九月自由现金流 · 美元</div></div></div>
+<p>TransMedics 通过 <b>Net product revenue（器官保存设备、耗材及配套产品收入）</b>和 <b>Service revenue（器官获取、临床支持、运输等服务收入）</b>收费。Q3 两项分别为 1.134 亿和 0.896 亿美元。每多做一例使用 Organ Care System（OCS）的移植，公司就多一次耗材销售机会；医院交由公司承担哪些服务，决定这例移植还会带来多少服务收入。</p>
+<p class="quote"><strong>犹他大学的采购公示说明了医院为什么愿意把设备、临床团队与运输交给同一家公司。</strong> 公示规模为五年超过 5,600 万美元，异议期仍在进行。另一边，美国器官获取组织进入分区复核阶段。能把这两条消息转成经营判断的数据，是实际付费的常规移植例数，以及每例带来的毛利和回款。</p>
+<p>12 月 14 日收涨 5.40%，较上期采用的 12 月 8 日收盘高 1.43%。期间最低收盘为 12 月 10 日的 85.75 美元。价格已经变化，公司的四季度病例和全年实际收入仍待发布。</p>
+<figure class="chart"><figcaption class="chart-title">12 月 8 日至 14 日常规收盘价（美元）</figcaption><svg aria-label="收盘价从93.78跌至85.75美元，再回到95.12美元，横轴按自然日间距" class="data-svg" role="img" viewbox="0 0 630 195"><g fill="var(--text-secondary)" font-size="14"><line stroke="var(--border)" x1="50" x2="600" y1="150" y2="150"></line><text text-anchor="end" x="42" y="155">84</text><line stroke="var(--border)" x1="50" x2="600" y1="114" y2="114"></line><text text-anchor="end" x="42" y="119">88</text><line stroke="var(--border)" x1="50" x2="600" y1="78" y2="78"></line><text text-anchor="end" x="42" y="83">92</text><line stroke="var(--border)" x1="50" x2="600" y1="42" y2="42"></line><text text-anchor="end" x="42" y="47">96</text><polyline fill="none" points="57,61.98 143,77.82 229,134.25 315,93.75 573,49.92" stroke="var(--accent)" stroke-width="3"></polyline><circle cx="57" cy="61.98" fill="var(--accent)" r="4"></circle><text text-anchor="middle" x="57" y="49.98">93.78</text><text text-anchor="middle" x="57" y="180">12/8</text><circle cx="143" cy="77.82" fill="var(--accent)" r="4"></circle><text text-anchor="middle" x="143" y="65.82">92.02</text><text text-anchor="middle" x="143" y="180">12/9</text><circle cx="229" cy="134.25" fill="var(--accent)" r="4"></circle><text text-anchor="middle" x="229" y="122.25">85.75</text><text text-anchor="middle" x="229" y="180">12/10</text><circle cx="315" cy="93.75" fill="var(--accent)" r="4"></circle><text text-anchor="middle" x="315" y="81.75">90.25</text><text text-anchor="middle" x="315" y="180">12/11</text><circle cx="573" cy="49.92" fill="var(--accent)" r="4"></circle><text text-anchor="middle" x="573" y="37.92">95.12</text><text text-anchor="middle" x="573" y="180">12/14</text></g></svg><p class="chart-source"><a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a> · <a href="https://stockanalysis.com/stocks/tmdx/history/">Stock Analysis 日线</a></p></figure>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a></p>
+</section>
+<section class="card" id="business">
+<h2>三、商业模式与竞争壁垒</h2>
+<h3>3.1 为什么一家医院愿意打包采购</h3>
+<p>OCS 可以在运输期间维持离体器官灌注并提供评估数据。National OCS Program（NOP，全国 OCS 项目）进一步提供耗材、专业临床人员、获取手术支持和空陆运输。医院买到的是在供体医院有器官可用时，按时把可评估的器官送入移植手术室的能力。医院自备获取团队、分项采购设备和运输，也可以完成其中若干环节。</p>
+<p>犹他大学移植团队在 12 月 11 日说明，它要求供应方同时覆盖心、肝常温灌注和获取、运输等服务，市场审查后提出单一来源申请。巴菲特的转换成本框架在这里有了买方证词。大学医学院此前已参与公司 2024 年 OHP-II 心灌注登记研究和 2025 年 ENHANCE 项目，因而本次公示不能当作新开医院，也不能把公示规模全部计为新增收入。</p>
+<p class="chart-source"><a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://medicine.utah.edu/surgery/cardiothoracic/research">犹他大学医学院研究项目</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a></p>
+<h3>3.2 耗材和服务对毛利的贡献不同</h3>
+<figure class="chart"><figcaption class="chart-title">2025 Q3 和 2026 Q3 产品及服务收入（百万美元）</figcaption><svg class="data-svg" role="img" viewbox="0 0 640 265"><title id="chart-title-0">2025 Q3 和 2026 Q3 产品及服务收入</title><desc id="chart-desc-0">截至两个年度 9 月 30 日的三个月，单位为百万美元。产品从 87.677 增至 113.419，服务从 56.146 增至 89.586。</desc><line stroke="var(--border-light)" x1="55" x2="588" y1="220.0" y2="220.0"></line><text fill="var(--text-muted)" text-anchor="end" x="48" y="224.0">0</text><line stroke="var(--border-light)" x1="55" x2="588" y1="132.0" y2="132.0"></line><text fill="var(--text-muted)" text-anchor="end" x="48" y="136.0">100</text><line stroke="var(--border-light)" x1="55" x2="588" y1="44.0" y2="44.0"></line><text fill="var(--text-muted)" text-anchor="end" x="48" y="48.0">200</text><rect fill="var(--accent)" height="77.16" width="102" x="128" y="142.84"></rect><rect fill="#8ebca3" height="49.41" width="102" x="128" y="93.44"></rect><text fill="white" text-anchor="middle" x="179" y="186.42">87.7</text><text fill="#143621" text-anchor="middle" x="179" y="123.14">56.1</text><text fill="var(--text-primary)" text-anchor="middle" x="179" y="245">Q3 2025</text><rect fill="var(--accent)" height="99.81" width="102" x="410" y="120.19"></rect><rect fill="#8ebca3" height="78.84" width="102" x="410" y="41.36"></rect><text fill="white" text-anchor="middle" x="461" y="175.10">113.4</text><text fill="#143621" text-anchor="middle" x="461" y="85.77">89.6</text><text fill="var(--text-primary)" text-anchor="middle" x="461" y="245">Q3 2026</text><line stroke="var(--border)" stroke-dasharray="4 4" stroke-width="2" x1="230" x2="410" y1="142.84" y2="120.19"></line><line stroke="var(--border)" stroke-dasharray="4 4" stroke-width="2" x1="230" x2="410" y1="93.44" y2="41.36"></line><line stroke="var(--border)" stroke-dasharray="4 4" stroke-width="2" x1="230" x2="410" y1="220.00" y2="220.00"></line><text fill="var(--text-primary)" font-weight="700" text-anchor="middle" x="320" y="180.76">产品 +29.4%</text><text fill="var(--text-primary)" font-weight="700" text-anchor="middle" x="320" y="104.46">服务 +59.6%</text></svg>
+<div class="chart-legend"><span><i style="background:var(--accent)"></i>产品</span><span><i style="background:#8ebca3"></i>服务</span></div>
+<p class="chart-source"><span class="src-badge src-s">一手</span> <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">2026 Q3 10-Q</a> · <a href="https://transmedicsinc.gcs-web.com/static-files/817e715b-4ed9-4f3e-853c-82506c3f38c8">公司 Q3 业绩演示</a></p></figure>
+<div class="table-wrap"><table><thead><tr><th scope="col">2026 Q3（百万美元）</th><th scope="col">收入</th><th scope="col">毛利率</th><th scope="col">占合并收入</th><th scope="col">占合并毛利</th></tr></thead><tbody><tr><td>Net product revenue</td><td>113.419</td><td>79.2%</td><td>55.9%</td><td>75.7%</td></tr><tr><td>Service revenue</td><td>89.586</td><td>32.2%</td><td>44.1%</td><td>24.3%</td></tr><tr><td>合计</td><td>203.005</td><td>58.5%</td><td>100%</td><td>100%</td></tr></tbody></table></div>
+<p>服务毛利率由上年同期的 27.8% 升到 32.2%，但服务增速高于产品，产品在总收入中的权重下降。Q3 合并毛利率因此由 58.8% 回落至 58.5%。自有飞机执行当季约 86% 的 NOP 空运任务。空机调位、地面任务、外包运力和 PAD 商业包机都会改变航班与病例的比例。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://transmedicsinc.gcs-web.com/static-files/817e715b-4ed9-4f3e-853c-82506c3f38c8">公司 Q3 演示</a></p>
+<h3>3.3 替代方案因器官和服务范围而异</h3>
+<p>肝脏已有 FDA 批准的 OrganOx metra，医院可以单购设备再自组团队。XVIVO 在 9 月宣布 FDA 已收到其心脏运输系统的上市前申请，后续竞争取决于获批范围、临床结果及医院能否协调人手。单家医院对心、肝一体化服务的要求支持 NOP 的差异化；其他中心的实施条件、服务预算和替代设备各有不同。</p>
+<p class="chart-source"><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P200035">FDA · OrganOx metra 批件</a> · <a href="https://www.xvivogroup.com/us/pressreleases/xvivo-announces-fda-receipt-of-pma-application-for-the-xvivo-heart-assist-transport-system/">XVIVO 心脏系统申报进展</a> · <a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a></p>
+</section>
+<section class="card" id="core-metric">
+<h2>四、核心指标与美国 OCS 移植例数</h2>
+<figure class="chart">
+<figcaption class="chart-title">2022–2025 年美国 OCS 年度移植例数（例）</figcaption>
+<svg class="data-svg" role="img" viewbox="0 0 640 255"><title id="chart-title-1">2022–2025 年美国 OCS 年度移植例数</title><desc id="chart-desc-1">完成例数依次为 986、2,356、3,735 和 5,139 例。</desc>
+<g fill="var(--text-muted)"><line stroke="var(--border-light)" x1="60" x2="608" y1="216.00" y2="216.00"></line><text text-anchor="end" x="52" y="221.00">0</text><line stroke="var(--border-light)" x1="60" x2="608" y1="154.67" y2="154.67"></line><text text-anchor="end" x="52" y="159.67">2,000</text><line stroke="var(--border-light)" x1="60" x2="608" y1="93.33" y2="93.33"></line><text text-anchor="end" x="52" y="98.33">4,000</text><line stroke="var(--border-light)" x1="60" x2="608" y1="32.00" y2="32.00"></line><text text-anchor="end" x="52" y="37.00">6,000</text></g>
+<polyline fill="none" points="60.00,185.76 242.50,143.75 425.50,101.46 608.00,58.40" stroke="var(--accent)" stroke-linejoin="round" stroke-width="3"></polyline>
+<g fill="var(--text-muted)"><circle cx="60.00" cy="185.76" fill="var(--accent)" r="4.2"><title>2022-12-31 · 986</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="start" x="60.00" y="173.76">986</text><text text-anchor="start" x="60.00" y="245">2022</text><circle cx="242.50" cy="143.75" fill="var(--accent)" r="4.2"><title>2023-12-31 · 2,356</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="middle" x="242.50" y="131.75">2,356</text><text text-anchor="middle" x="242.50" y="245">2023</text><circle cx="425.50" cy="101.46" fill="var(--accent)" r="4.2"><title>2024-12-31 · 3,735</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="middle" x="425.50" y="89.46">3,735</text><text text-anchor="middle" x="425.50" y="245">2024</text><circle cx="608.00" cy="58.40" fill="var(--accent)" r="4.2"><title>2025-12-31 · 5,139</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="end" x="608.00" y="46.40">5,139</text><text text-anchor="end" x="608.00" y="245">2025</text></g>
+</svg><p class="chart-source"><a href="https://investors.transmedics.com/static-files/e36cdd38-8ec5-4324-aa2b-726daf96580d#page=12">公司经营数据演示 · 第 12 页</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a></p>
+</figure>
+<p>2025 年完成 5,139 例，占公司口径下全美心、肺、肝移植共 19,833 例的 25.9%。三季报及电话会确认 2026 Q3 病例创新高，但缺少可比的逐季绝对数、逐器官常规与试验病例拆分。对下一个季度，先看美国常规肝 OCS 完成量，再看附加服务和运输是否增加。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a> · <a href="https://investors.transmedics.com/static-files/e36cdd38-8ec5-4324-aa2b-726daf96580d#page=12">公司经营数据演示 · 第 12 页</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a></p>
+<h3>4.1 美国肝脏贡献了九成移植收入增量</h3>
+<figure class="chart"><figcaption class="chart-title">2025 Q3 与 2026 Q3 美国三类器官收入（百万美元）</figcaption><svg class="data-svg" role="img" viewbox="0 0 640 250"><title id="chart-title-2">2025 Q3 与 2026 Q3 美国三类器官收入</title><desc id="chart-desc-2">单位百万美元。肝脏从 107.883 增至 150.220，心脏从 27.401 增至 33.349，肺从 3.725 降至 1.956。</desc><line stroke="var(--border-light)" x1="52" x2="610" y1="205.0" y2="205.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="210.0">0</text><line stroke="var(--border-light)" x1="52" x2="610" y1="126.0" y2="126.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="131.0">80</text><line stroke="var(--border-light)" x1="52" x2="610" y1="47.0" y2="47.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="52.0">160</text><rect fill="#a0b8a7" height="106.53" rx="2" width="31" x="105" y="98.47"></rect><text fill="var(--text-primary)" text-anchor="middle" x="120.5" y="90.47">107.9</text><rect fill="var(--accent)" height="148.34" rx="2" width="31" x="151" y="56.66"></rect><text fill="var(--text-primary)" text-anchor="middle" x="166.5" y="48.66">150.2</text><text fill="var(--text-muted)" text-anchor="middle" x="143" y="233">肝脏</text><rect fill="#a0b8a7" height="27.06" rx="2" width="31" x="290" y="177.94"></rect><text fill="var(--text-primary)" text-anchor="middle" x="305.5" y="169.94">27.4</text><rect fill="var(--accent)" height="32.93" rx="2" width="31" x="336" y="172.07"></rect><text fill="var(--text-primary)" text-anchor="middle" x="351.5" y="164.07">33.3</text><text fill="var(--text-muted)" text-anchor="middle" x="328" y="233">心脏</text><rect fill="#a0b8a7" height="3.68" rx="2" width="31" x="475" y="201.32"></rect><text fill="var(--text-primary)" text-anchor="middle" x="490.5" y="193.32">3.7</text><rect fill="var(--accent)" height="1.93" rx="2" width="31" x="521" y="203.07"></rect><text fill="var(--text-primary)" text-anchor="middle" x="536.5" y="195.07">2.0</text><text fill="var(--text-muted)" text-anchor="middle" x="513" y="233">肺</text></svg><div class="chart-legend"><span><i style="background:#a0b8a7"></i>Q3 2025</span><span><i style="background:var(--accent)"></i>Q3 2026</span></div><p class="chart-source"><span class="src-badge src-s">一手</span> <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">2026 Q3 10-Q</a></p></figure>
+<p>美国肝脏收入由 107.883 增至 150.220 百万美元，占美国移植收入同比增量 46.953 百万美元的 <strong>90.2%</strong>。心脏由 27.401 增至 33.349 百万美元，部分增长来自 ENHANCE Part A 试验；肺由 3.725 降至 1.956 百万美元。若公司继续只给例数方向，可用美国肝收入和全美同器官移植量交叉观察，但合同价格、服务范围和运输距离仍会干扰份额估计。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://www.hrsa.gov/optn/data-calculators/data-reports">OPTN 移植统计入口</a></p>
+</section>
+<section class="card" id="financials">
+<h2>五、最新财务与全年指引</h2>
+<h3>5.1 收入增长快于营业利润</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">百万美元，EPS 除外</th><th scope="col">2025 Q3</th><th scope="col">2026 Q3</th><th scope="col">2025 前九月</th><th scope="col">2026 前九月</th></tr></thead><tbody><tr><td>收入</td><td>143.823</td><td>203.005</td><td>444.730</td><td>566.886</td></tr><tr><td>毛利</td><td>84.575</td><td>118.657</td><td>269.392</td><td>333.016</td></tr><tr><td>营业利润</td><td>23.300</td><td>28.141</td><td>87.310</td><td>65.174</td></tr><tr><td>营业利润率</td><td>16.2%</td><td>13.9%</td><td>19.6%</td><td>11.5%</td></tr><tr><td>净利润</td><td>24.319</td><td>17.073</td><td>84.908</td><td>39.070</td></tr><tr><td>GAAP 稀释 EPS（美元）</td><td>0.66</td><td>0.46</td><td>2.28</td><td>1.08</td></tr></tbody></table></div>
+<p>Q3 收入同比增长 41.1%，剔除欧洲 PAD 客运包机收入后增长 34.6%。研发及临床费用增加 13.922 百万美元，销售、一般及行政费用增加 15.319 百万美元，两者合计吸收新增毛利的 86%。税前利润微升，所得税由收益 1.288 变为费用 7.028 百万美元，净利润随之下降。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_Q3-2026_8-K_Ex99.1_Earnings_2026-11-05.htm">8-K 业绩附件</a> · <a href="https://transmedicsinc.gcs-web.com/static-files/817e715b-4ed9-4f3e-853c-82506c3f38c8">公司 Q3 演示</a></p>
+<h3>5.2 四季度需要多少收入才能达到全年指引</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">百万美元</th><th scope="col">全年指引</th><th scope="col">前九月已实现</th><th scope="col">隐含 Q4</th><th scope="col">隐含 Q4 中点</th></tr></thead><tbody><tr><td>合并收入</td><td>764–774</td><td>566.886</td><td>197.114–207.114</td><td>202.114</td></tr><tr><td>剔除 PAD</td><td>750–760</td><td>557.501</td><td>192.499–202.499</td><td>197.499</td></tr></tbody></table></div>
+<p>11 月 5 日公司提高收入指引，预计全年 PAD 贡献约 14 百万美元，全年调整后营业利润率为 12.5%–14%。隐含合并 Q4 中点接近 Q3 的 203.005 百万美元。即使合并收入达标，也要看其来自常规耗材、临床试验、运输还是包机。2027 年 20%–25% 的增长讨论出自 11 月管理层会议，正式年度指引待全年业绩公告。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_Q3-2026_8-K_Ex99.1_Earnings_2026-11-05.htm">8-K 业绩附件</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://investors.transmedics.com/events/event-details/stifel-2026-healthcare-conference">11/10 管理层会议</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/">12/1 Piper Sandler 管理层问答</a></p>
+</section>
+<section class="card" id="cash">
+<h2>六、现金流、总部购置与债务</h2>
+<figure class="chart"><figcaption class="chart-title">2025 和 2026 年截至 9 月 30 日的九个月现金流（百万美元）</figcaption><svg class="data-svg" role="img" viewbox="0 0 640 250"><title id="chart-title-3">2025 和 2026 年截至 9 月 30 日的九个月现金流</title><desc id="chart-desc-3">单位百万美元。经营现金流由 158.327 降至 77.846，现金资本支出由 43.737 升至 52.149，自由现金流由 114.590 降至 25.697。</desc><line stroke="var(--border-light)" x1="52" x2="610" y1="205.0" y2="205.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="210.0">0</text><line stroke="var(--border-light)" x1="52" x2="610" y1="126.0" y2="126.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="131.0">90</text><line stroke="var(--border-light)" x1="52" x2="610" y1="47.0" y2="47.0"></line><text fill="var(--text-muted)" text-anchor="end" x="45" y="52.0">180</text><rect fill="#a0b8a7" height="138.98" rx="2" width="31" x="105" y="66.02"></rect><text fill="var(--text-primary)" text-anchor="middle" x="120.5" y="58.02">158.3</text><rect fill="var(--accent)" height="68.33" rx="2" width="31" x="151" y="136.67"></rect><text fill="var(--text-primary)" text-anchor="middle" x="166.5" y="128.67">77.8</text><text fill="var(--text-muted)" text-anchor="middle" x="143" y="233">经营现金流</text><rect fill="#a0b8a7" height="38.39" rx="2" width="31" x="290" y="166.61"></rect><text fill="var(--text-primary)" text-anchor="middle" x="305.5" y="158.61">43.7</text><rect fill="var(--accent)" height="45.78" rx="2" width="31" x="336" y="159.22"></rect><text fill="var(--text-primary)" text-anchor="middle" x="351.5" y="151.22">52.1</text><text fill="var(--text-muted)" text-anchor="middle" x="328" y="233">现金资本支出</text><rect fill="#a0b8a7" height="100.58" rx="2" width="31" x="475" y="104.42"></rect><text fill="var(--text-primary)" text-anchor="middle" x="490.5" y="96.42">114.6</text><rect fill="var(--accent)" height="22.56" rx="2" width="31" x="521" y="182.44"></rect><text fill="var(--text-primary)" text-anchor="middle" x="536.5" y="174.44">25.7</text><text fill="var(--text-muted)" text-anchor="middle" x="513" y="233">自由现金流</text></svg><div class="chart-legend"><span><i style="background:#a0b8a7"></i>9M 2025</span><span><i style="background:var(--accent)"></i>9M 2026</span></div><p class="chart-source"><span class="src-badge src-s">一手</span> <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">2026 Q3 10-Q</a> <span class="src-badge src-e">推算</span></p></figure>
+<p>前三季度经营现金流由 158.327 降至 77.846 百万美元，资本开支由 43.737 升至 52.149 百万美元。应收账款上年同期释放 17.532 百万美元，本期占用 28.067；存货占用由 1.185 增至 19.357。两项合计解释经营现金流降幅的 79.2%。Q3 单季自由现金流为 27.604 百万美元，上半年合计为负 1.907 百万美元。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q2_10-Q_2026-08-04.htm">Q2 季报</a></p>
+<h3>6.1 2027 年的资金需求集中在总部和银行贷款</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">9 月末项目</th><th scope="col">百万美元</th><th scope="col">现金含义</th></tr></thead><tbody><tr><td>可用现金</td><td>492.962</td><td>另列受限现金 18.438，后者不计入可动用余额。</td></tr><tr><td>总部融资租赁负债</td><td>351.533</td><td>按预计行使购买选择权，2027 年付款表列 374.590。</td></tr><tr><td>CIBC 银行贷款本金</td><td>55.000</td><td>公司已开始还本，剩余贷款于 2027 年 7 月到期。</td></tr><tr><td>可转债本金</td><td>约 460.000</td><td>2028 年 6 月到期，票息 1.50%，可采用现金、股票或组合结算。</td></tr></tbody></table></div>
+<p>固定 9 月末现金，同时扣去总部预计付款及银行本金，余约 63.4 百万美元，尚未计入后续经营收现、利息和融资。12 月 14 日收盘 95.12 美元略高于约 94 美元的初始转股价。提前转股有多项合同条件，其中一项按上一季度末的连续 30 个交易日检验，要求至少 20 日达到当时转股价的 130%，按初始价格约 122.20 美元。单日越过 94 美元不足以确定现金偿付或股权稀释。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a> · <a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a></p>
+</section>
+<section class="card" id="pipeline">
+<h2>七、临床项目与欧洲扩张</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">项目</th><th scope="col">已发生</th><th scope="col">管理层下一预期</th><th scope="col">验证依据</th></tr></thead><tbody><tr><td>ENHANCE Heart</td><td>Part A 于 9 月完成 175 例入组。10 月获准延续使用，最多新增 90 例。</td><td>Part A 首批结果预计约 2027 年 5 月；Part B 预计 2027 年初启动，结果或至 2028 年。</td><td>随访结果、实际首例、各中心入组速度；分清试验与常规付费病例。</td></tr><tr><td>DENOVO Lung</td><td>10 月获 FDA 研究性器械豁免，允许开展试验。</td><td>预计 2027 年初开始入组。</td><td>实际启用中心、疗效与安全终点、后续适应症申请。</td></tr><tr><td>OCS Kidney</td><td>公司正在研发和开展临床前工作。</td><td>公司目标为 2027 年下半年首次人体使用。</td><td>实际获准开展人体研究及首例；以获批和商业付费为后续节点。</td></tr><tr><td>欧洲 NOP</td><td>7 月并表 PAD，10 月获意大利首个移植物流标。</td><td>计划 2027 上半年推进意大利、荷兰和比利时网络；管理层预计下半年才有实质收入。</td><td>各国支付、交付、移植物流收入与服务毛利。</td></tr></tbody></table></div>
+<p>PAD 在 Q3 贡献 9.385 百万美元客运包机收入，同期海外移植收入为 6.592 百万美元。欧洲网络规模扩大后，能否把航班转换成常规付费的移植服务，是独立于包机营收的验证点。费雪的客户验证法在此可用来核对逐家医院是否重复采用。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司 Q3 业绩公告</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/">12/1 Piper Sandler 管理层问答</a></p>
+</section>
+<section class="card" id="risk">
+<h2>八、财务质量与公司治理</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">观察项</th><th scope="col">最近披露</th><th scope="col">下一份证据</th></tr></thead><tbody><tr><td>回款</td><td>9 月末应收 114.935 百万美元，同比增 42.4%，接近季度营收增速 41.1%。</td><td>全年经营现金流、应收账龄和坏账。</td></tr><tr><td>存货</td><td>9 月末 58.373 百万美元，同比增 31.2%。库存流转内控重大缺陷仍在整改。</td><td>公司预计 Q4 完成新增控制的有效性测试，结论以年报为准。</td></tr><tr><td>股权薪酬</td><td>前九个月股票薪酬 31.155 百万美元，上年同期 27.466。</td><td>实际发行与归属、基本和稀释股数差额。</td></tr><tr><td>客户集中</td><td>Q3 及前九个月均无单一客户超过收入的 10%。</td><td>区域之间可能共用供体渠道；此指标无法衡量按服务区划分的政策敞口。</td></tr><tr><td>诉讼与申报</td><td>据 10-Q，证券集体诉讼的驳回动议获部分准许，余下请求进入证据开示；损失金额尚无法估算。11/12 Form 4 确认董事于 11/9 出售 4,059 股。</td><td>法院裁定或后续 SEC 披露；同笔拟售和成交只计一次。</td></tr></tbody></table></div>
+<p>判断增长质量时，现金转化和库存控制已有具体压力。报表仍显示正的经营现金流，近期公示的采购金额没有提供回款时间表。</p>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2025-Q3_10-Q_2025-10-29.htm">上年同期季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-11-09_Form144_%E9%98%85%E8%AF%BB%E7%89%88.html">董事 11/9 Form 144</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-11-12_Form4_%E9%98%85%E8%AF%BB%E7%89%88.html">董事 11/12 Form 4</a> · <a href="https://data.sec.gov/submissions/CIK0001756262.json">SEC 发行人申报清单</a></p>
+</section>
+<section class="card" id="policy">
+<h2>九、政策风险</h2>
+<h3>9.1 服务区何时更换运营方</h3>
+<p>美国医疗保险和医疗补助服务中心（CMS）监管器官获取组织（OPO）。OPO 负责协调供体、器官获取与分配；TransMedics 向医院等客户出售保存设备和服务。地区组织更替可能影响供体获取节奏、人员关系和运输合作。它对 TMDX 收入的直接影响取决于医院继续交给 NOP 的项目量。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">事件或风险</th><th scope="col">已核实的状态</th><th scope="col">传导强度与观察项</th></tr></thead><tbody><tr><td>12/10 首发、12/11 修订的 OPO 分层</td><td>按 2024 年表现划分：14 个 Tier 3 中，1 家另案撤证、3 家已合并，仍有 10 家面临绩效撤证；21 个 Tier 2 服务区中扣除合并影响，19 个将进入竞争。</td><td>中高。关注逐区通知、申诉及供体转移，缺少 TMDX 按服务区披露的收入或病例。</td></tr><tr><td>2027 年指定与交接</td><td>最终规则 1/4 生效，CMS 预计年初发可申诉通知。竞争与过渡预计持续 9–12 个月，继任指定预计在 2027 年底至 2028 年初生效。</td><td>缓冲。CMS 可延长原协议维持服务；名单公布当天并未因本轮绩效撤证。</td></tr><tr><td>循环死亡后捐献（DCD）及体内常温区域灌注（NRP）</td><td>DCD 流程修改已于 11/18 生效；NRP 征询 12/28 截止，第一阶段安全与记录要求 2027/1/7 生效，第二阶段日期待定。</td><td>中。NRP 在供体体内实施，OCS 在器官离体后使用。两者可相继采用，也有替代路线。跟踪分器官 DCD 量和医院采用。</td></tr><tr><td>FDA 耗材质量</td><td>历史召回事件 100092 的记录含 1,179 套肝灌注套件，企业行动始于 2025 年 11 月；同批公开记录还列有其他批次。</td><td>中。跟踪供应中断、替换及事件关闭；所列产品数量不能折算成患者数或收入。</td></tr></tbody></table></div>
+<p>AOPO（美国器官获取组织协会）在 12 月 10 日声明中担忧人员流失和医院关系中断，12 月 14 日依 CMS 修订更新数量。该协会代表相关组织。若受影响地区供体和移植完成量稳定，短期扰动论会减弱；若变化集中在肝业务覆盖较高地区，合并收入能否承受影响还取决于当地常规病例占比。按 CMS 逐区绩效原表，犹他州 DonorConnect（UTOP）为 Tier 1。没有依据将犹他大学采购意向归因于当地 OPO 被撤证。</p>
+<p class="chart-source"><a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="../../../sources/tmdx/Filings/CMS_QSO-27-01-OPO_Revised_2026-12-11.pdf">CMS 12/11 备忘录存档</a> · <a href="https://qcor.cms.gov/documents/Aggregate%202026%20OPO%20Report.xlsx">CMS 逐区绩效原表</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-03/html/2026-22381.htm">CMS-3409-F 最终规则</a> · <a href="https://aopo.org/aopo-statement-on-cms-opo-performance-tier-announcements/">AOPO 声明（12/14 更新）</a> · <a href="https://www.hrsa.gov/optn/policies-bylaws/public-comment/normothermic-regional-perfusion-policy">HRSA 分阶段实施表</a> · <a href="../../../sources/tmdx/Filings/FDA_TransMedics_%E5%8F%AC%E5%9B%9E%E5%85%AC%E5%BC%80%E8%AE%B0%E5%BD%95_2026-12-09.json">FDA 12/9 查询存档</a></p>
+<h3>9.2 哪些政策能给公司带来收入</h3>
+<p>CMS 最终规则删除 42 CFR §486.303(e) 原有条件，并把新 OPO 的首次认证与分区指定办法留待后续立规。12 月备忘录给出现有合资格 OPO 参与竞争的程序。公司即使通过合作方服务相关区域，也要取得具体合同才能据此计入业务。12 月 1 日管理层曾在公开会上讨论参与意向，彼时新 OPO 的资格和程序仍待明确。截至研究截止，没有核到向 TransMedics 指定服务区或授标的原件。</p>
+<p>众议员 Paul Gosar 在 10 月 28 日署名致函 CMS 局长 Mehmet Oz，质疑捆绑销售、计费与医保支出，并针对拟议规则提出防范要求。规则讨论中曾出现把未用灌注技术纳入不当作业的意见；最终规则未设购买 OCS 的义务。这封信是本期补充核实的历史监督材料，函中指称及议员请求不能认定为执法结论。实际支付、稽核或处罚变化以相应机关文件为准。</p>
+<p class="chart-source"><a href="https://cdn01.dailycaller.com/wp-content/uploads/2026/11/Trans%20Medics%20Letter%20-%20Dr.%20Oz%20%20%283%29.pdf">Gosar 致 CMS 署名函（媒体托管原件）</a> · <a href="https://www.regulations.gov/comment/CMS-2026-0364-0089">公司 3/31 向 CMS 提交的意见</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-03/html/2026-22381.htm">CMS-3409-F 最终规则</a> · <a href="https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&amp;page=ajax%2FcanaccordgenuityDisclosures.jsp&amp;firmId=16975&amp;companyList=9157">Canaccord 公司专项披露</a></p><p>公司在 3 月 31 日的规则意见里建议取消 §486.303(b) 非营利资格要求，并把临床适用却未使用获准便携灌注设备等情况列为需报告事件的示例。最终规则保留了 (b) 的非营利要求。Gosar 以众议院监督委员会成员身份要求 CMS 在 11 月 20 日前说明利益冲突的处理、仅为试验发生的运输可否计入 Medicare 器官获取成本，并提供有关沟通记录。11 月 30 日的直接采访中，议员办公室称当时尚未收到回函，CMS 称将直接向议员回复，公司否认有关指控。截止本期，公开材料仍缺 CMS 对具体计费的实质裁定、追缴金额或公司业务被取消的证据。犹他大学的采购理由只代表该中心，其他医院是否受到不当捆绑仍须逐案核实。</p><p class="chart-source"><a href="../../../sources/tmdx/Filings/TMDX_CMS3409P_%E6%84%8F%E8%A7%81%E5%87%BD_2026-03-31.pdf">公司规则意见存档</a> · <a href="../../../sources/tmdx/Filings/Gosar_%E8%87%B4CMS_TransMedics%E7%9B%91%E7%9D%A3%E5%87%BD_2026-10-28.pdf">Gosar 署名函存档</a> · <a href="https://equibles.com/stocks/tmdx/documents/ed26698c-1f4d-44bd-aa91-71306c3c794a">12/1 管理层对新 OPO 资格的答复</a> · <a href="https://dailycaller.com/2026/11/30/paul-gosar-transmedics-medicare-force-bundles-organ-transplants/">11/30 对议员办公室、CMS 和公司的直接采访</a></p>
+<p>判断政策传导，先看受影响地区实际完成的移植，再看中心采购和支付变化。若过渡组织能保持供体量且更多医院采用专业运输，NOP 可能增加业务；若供体协调延迟或支付方限制单例收费，例数与利润率可能同时受压。</p>
+</section>
+<section class="card" id="valuation">
+<h2>十、估值与历史位置</h2>
+<h3>10.1 同一股价对应三种盈利读数</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">12/14 收盘 95.12 美元</th><th scope="col">读数</th><th scope="col">分母或调整</th></tr></thead><tbody><tr><td>四季稀释 EPS 市盈率</td><td>25.78×</td><td>按季相加的稀释 EPS 为 3.69 美元。</td></tr><tr><td>基本市值 / TTM GAAP 净利</td><td>22.87×</td><td>基本市值 3,303.887 百万美元，TTM 净利 144.453 百万美元。</td></tr><tr><td>剔除一项税务收益后的净利倍数</td><td>80.28×</td><td>仅扣除 2025 Q4 税务估值备抵释放的 103.3 百万美元，分母为 41.153；此为研究推算。</td></tr><tr><td>市销率 / 市净率</td><td>4.54× / 6.00×</td><td>TTM 收入 727.650 百万美元，9 月末股东权益 550.712 百万美元。</td></tr><tr><td>自由现金流收益率 / 现金股息率</td><td>1.35% / 0%</td><td>TTM 自由现金流 44.696 百万美元，未派付普通股现金股息。</td></tr></tbody></table></div>
+<p>2023、2024、2025 三个年末市销率依次为 10.67、4.75、6.88 倍，本期 4.54 倍低于这三个离散观察点。2023 年亏损，2024 和 2025 年末市盈率分别为 61.73 和 24.98 倍，两个盈利年度样本及一次性税项不足以支持稳定的 PE 分位或 PEG。竞争产品多在综合器械集团内经营，母公司倍数很难代表单个器官灌注业务。</p>
+<p class="chart-source"><a href="https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm">SEC · Q3 10-Q</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a> · <a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a> · <a href="https://stockanalysis.com/stocks/tmdx/financials/ratios/">年度收盘价与比率</a> · <a href="#valuation-inputs">估值底稿与复算输入</a></p>
+<h3>10.2 现价要求多少企业自由现金流</h3>
+<p>按 11 月 2 日实际在外普通股 34,733,883 股估算市值，加回净有息义务 373.571 百万美元，企业价值为 3,677.458 百万美元。沿用上期企业自由现金流（FCFF）情景，2027–2031 年末分别为 65、90、120、155、195 百万美元。2032 年起长期名义增速假设 3%。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">美元折现率</th><th scope="col">2032 年所需 FCFF¹</th><th scope="col">若 FCFF 率 15%</th><th scope="col">若 FCFF 率 20%</th><th scope="col">若 FCFF 率 25%</th></tr></thead><tbody><tr><td>9.5%</td><td>329.5</td><td>2,197</td><td>1,647</td><td>1,318</td></tr><tr><td>10.5%</td><td>399.5</td><td>2,664</td><td>1,998</td><td>1,598</td></tr><tr><td>11.5%</td><td>475.6</td><td>3,171</td><td>2,378</td><td>1,902</td></tr></tbody></table></div>
+<p>¹ 金额均为百万美元，后三列是同一现金门槛所需的年收入。在 10.5% 折现率和 20% FCFF 率下，2032 年需约 19.98 亿美元收入。从已确认的 TTM 收入起算，六年复合增速为 18.33%；从 Q3 年化运行率 8.12 亿美元起算为 16.19%。若相同收入只能留下 15% 企业自由现金流，所需收入升至 26.64 亿美元，这使回款和服务毛利率与病例增长同样值得跟踪。</p>
+<p>研究假设的 10.5% 名义美元折现率比 12 月 14 日美国 10 年期国债收益率 4.86% 高 5.64 个百分点。它代表对经营、临床和资本配置不确定性的情景要求。相同假设下，12 月 8 日收盘隐含 2032 年 FCFF 为 393.8 百万美元，本期高约 5.7 百万美元。</p>
+<p class="chart-source"><a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a> · <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&amp;type=daily_treasury_yield_curve">美国财政部收益率曲线</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="#valuation-inputs">估值底稿与复算输入</a></p>
+</section>
+<section class="card" id="bull-bear">
+<h2>十一、多空核心分歧</h2>
+<div class="two-col"><div class="box-green"><h4>多方所需的经营证据</h4><ul><li>医院要求设备、人员和运输一并到位，中心重复使用可增加总服务收入，单例收入还取决于服务范围与运输距离。犹他大学为该采购动机提供了买方原文。</li><li>Q3 肝脏耗材及服务带动增长。若常规病例增长、现有机队承担更多付费任务，增量收入可能有较好的现金转化。</li><li>试验、美国新适应症和欧洲服务如期兑现，可扩大可服务市场。</li></ul></div><div class="box-red"><h4>空方所需的经营证据</h4><ul><li>该中心已有研究合作，既有采购占比未知。采购异议或条款变化可能影响执行；单一中心难以代表全国。</li><li>前三季度自由现金流降至上年同期约 22%。临床研发、机队开支和总部资金需求增加了扩张成本。</li><li>供体协调调整可能压低常规肝病例；试验量和包机收入可能暂时掩盖这项放缓。</li></ul></div></div>
+<p>按马克斯的风险框架，永久性损失风险来自现金流长期低于估值要求，或被迫以不利条件融资。按巴菲特的框架，采购理由支持转换成本，但仍需重复订单与单例利润证明其经济价值。对这两种解释的检验顺序是常规病例、服务毛利、经营收现及总部融资条款。</p>
+<p class="chart-source"><a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a></p>
+</section>
+<section class="card" id="analysts">
+<h2>十二、华尔街分析师全景</h2>
+<h3>12.1 Canaccord 的 122 美元如何得出</h3>
+<p>Canaccord Genuity 的评级历史图显示，11 月 6 日为 Buy、120 美元，12 月 9 日维持 Buy 并上调至 122 美元（+1.67%）。公司专项披露列出当前估值依据：将相对高增长医疗器械可比组均值折让 25% 后的 5.2 倍 EV/Sales，用于其预估的 2028 年收入 10.37 亿美元。相对 2026 年指引中点 7.69 亿美元，后者意味着两年约 16.1% 的收入复合增长。</p>
+<p>该机构同时列出 OCS 平台集中与医保支付风险，并披露其或关联方在过去 12 个月向 TransMedics 提供投行服务并获报酬。原始披露能验证目标价和现行方法；旧版同口径收入、倍数及完整模型未获核实，不能把这 2 美元分摊为病例增加、同业估值或其他因素。</p>
+<p class="chart-source"><a href="https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&amp;page=ajax%2FcanaccordgenuityDisclosures.jsp&amp;firmId=16975&amp;companyList=9157">Canaccord 公司专项披露</a> · <a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E5%85%AC%E5%8F%B8%E7%89%B9%E5%AE%9A%E7%A0%94%E7%A9%B6%E6%8A%AB%E9%9C%B2_2026-12-15.htm">Canaccord 估值方法存档</a> · <a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E8%AF%84%E7%BA%A7%E5%8E%86%E5%8F%B2%E5%9B%BE_2026-12-15.png">Canaccord 原始评级历史图</a> · <a href="https://www.tipranks.com/news/the-fly/transmedics-price-target-raised-to-122-from-120-at-canaccord-thefly-news">The Fly 对 12/9 行动的报道</a></p>
+<h3>12.2 航班模型与机构覆盖范围</h3>
+<p>11 月 20 日的二手报道显示，Stifel 将目标价从 70 调至 80 美元，同时按季度内航班估计核心收入约 1.90 亿美元。若其核心口径与公司的“剔除 PAD”相同，则较 Q4 隐含中点约低 750 万美元。12 月 1 日公司解释，航班序列只覆盖部分业务。到本期仍没有可以把单家机构的判断推广至全体卖方的逐家修订样本。</p>
+<p>研究截止时，Stock Analysis 汇总的 13 位分析师目标价均值为 105.64 美元，中位数 110，区间 80–125。各评级的发表日期、目标期限和数据覆盖可能不同。</p>
+<p class="chart-source"><a href="https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978">Stifel 观点的 11/20 报道</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/">12/1 Piper Sandler 管理层问答</a> · <a href="https://stockanalysis.com/stocks/tmdx/forecast/">Stock Analysis 评级汇总</a></p>
+</section>
+<section class="card" id="community">
+<h2>十三、社区讨论与短仓</h2>
+<h3>13.1 可核验的个人观点</h3>
+<p>12 月 4 日，The Motley Fool 作者 Josh Kohn-Lindquist 讨论心、肺及欧洲业务的增长空间。12 月 13 日 Simply Wall St 一篇由 Sasha Jovanovic 署名并注明使用 AI 辅助的编辑评论，关注网络扩张后盈利能否跟上。两位作者的取材和立场不同，无法用它们测量个人投资者的态度变化。近七天未取得足量可核验的 Reddit 或 X 个股讨论。</p>
+<p class="chart-source"><a href="https://www.fool.com/investing/2026/12/04/1-unstoppable-growth-stock-down-35-to-buy-on-the-dip-before-2027/">Josh Kohn-Lindquist · 12/4 评论</a> · <a href="https://simplywall.st/stocks/us/healthcare/nasdaq-tmdx/transmedics-group/news/transmedics-group-tmdx-stock-may-still-look-reasonable-on-ea/amp">Simply Wall St · 12/13 评论</a></p>
+<h3>13.2 回补天数上升主要来自成交量下降</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">结算日</th><th scope="col">空头持仓（股）</th><th scope="col">日均成交（股）</th><th scope="col">回补天数</th></tr></thead><tbody><tr><td>11/13</td><td>9,489,248</td><td>1,560,337</td><td>6.08</td></tr><tr><td>11/30（12/9 发布）</td><td>9,507,710</td><td>842,931</td><td>11.28</td></tr></tbody></table></div>
+<p>空头持仓增加 18,462 股（+0.19%），日均成交量则下降约 46%。在分母收缩时，回补天数接近翻倍并不需要大量新增空仓。该指标无法识别交易者的动机、对冲头寸，或 12 月 10–14 日价格波动的原因。下一次结算日为 12 月 15 日，FINRA 日程列示 12 月 24 日公布。</p>
+<p class="chart-source"><a href="https://api.nasdaq.com/api/quote/TMDX/short-interest?assetclass=stocks">Nasdaq 空头持仓</a> · <a href="https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest">FINRA 公布日程</a></p>
+</section>
+<section class="card" id="market-expectations">
+<h2>十四、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary"><strong>医院采购理由有了买方佐证，四季度常规病例仍待验证。</strong>犹他大学 12/11 公示拟单一来源采购五年、超过 5,600 万美元，待 12/18 异议期结束后核对授标、履约和既有采购。CMS 修订列出 10 家 OPO 面临撤证并安排过渡；对供体量的净影响未知。Canaccord 调高目标价，尚无证据显示市场普遍上修病例。社区样本不足。跟踪美国常规肝 OCS 例数与剔除 PAD 的 Q4 收入能否达 1.925–2.025 亿美元。 <a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&amp;page=ajax%2FcanaccordgenuityDisclosures.jsp&amp;firmId=16975&amp;companyList=9157">Canaccord 公司专项披露</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司 Q3 业绩公告</a></p>
+<h3>14.1 航班未能确认病例，医院披露了采购理由</h3>
+<p>12 月 9 日报告以 Stifel 的航班估算、12 月 1 日管理层问答和全年收入指引为参照，仍缺季度常规病例。本期出现了能回答另一半问题的原件。犹他大学 12 月 11 日发布 SS12112026KIF，采购部门收到移植团队将心、肝灌注连同临床和运输服务交由 TransMedics 的单一来源申请。买方预计期限五年、金额超过 5,600 万美元；最早拟采购日及异议截止日均为 12 月 18 日，异议截至山地时间 14:00。</p>
+<p><strong>影响与反证。</strong>买方看重多器官服务能否整体交付。按 5,600 万美元参考额在五年简单摊分约为每年 1,120 万美元，相当于公司 2026 年收入指引中点的 1.46%，仅用于比较规模。公示没有提供既有采购额、合同保底、分年执行或单例价格。异议、实际订购不足或原有业务占比高，都会削弱对新增收入的解释。下一步看正式授标、采购单及完成病例。</p>
+<p class="chart-source"><a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://medicine.utah.edu/surgery/cardiothoracic/research">犹他大学医学院研究项目</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司 Q3 业绩公告</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/">12/1 Piper Sandler 管理层问答</a></p>
+<h3>14.2 同一项 OPO 政策，监管方与行业协会看重不同后果</h3>
+<p>上期掌握了 2027 年 1 月 4 日规则生效日。本期 CMS 首次公布绩效分层并在 12 月 11 日澄清实际范围：10 家 Tier 3 OPO 面临绩效撤证，另有 19 个 Tier 2 服务区进入竞争。12 月公布分层时未因本轮绩效终止服务，CMS 可按需延长现有协议。AOPO 在 12 月 10 日声明、14 日更新中担忧人员和医院合作关系在交接时受损。</p>
+<p>本报告据此把“全国统一冲击”拆成可观察的地区变化：若通知后的供体获取与肝移植量持稳，协调中断的担忧会减弱；若相关区域量降、常规 OCS 使用也降，才有公司层面的支持证据。后续分区通知、实际申诉、过渡安排与分器官统计的证据价值高于服务区数量。</p>
+<p class="chart-source"><a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="https://aopo.org/aopo-statement-on-cms-opo-performance-tier-announcements/">AOPO 声明（12/14 更新）</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-03/html/2026-22381.htm">CMS-3409-F 最终规则</a> · <a href="https://www.hrsa.gov/optn/data-calculators/data-reports">OPTN 移植统计入口</a></p>
+<h3>14.3 可核实的是一家机构改价，季度模型仍待检验</h3>
+<p>Canaccord 12 月 9 日仍列 Buy，12 个月目标价由 120 调至 122 美元。其当前估值用 5.2 倍 EV/Sales 和 2028 年收入 10.37 亿美元，所披露的风险包括支付覆盖。旧版财务预测未公开核对，改价不能单独证明对四季度病例的上修。对上期约 1.975 亿美元的剔除 PAD 收入中点，本期没有新的公司指引或完整的卖方修订序列。</p>
+<p class="chart-source"><a href="https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&amp;page=ajax%2FcanaccordgenuityDisclosures.jsp&amp;firmId=16975&amp;companyList=9157">Canaccord 公司专项披露</a> · <a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E8%AF%84%E7%BA%A7%E5%8E%86%E5%8F%B2%E5%9B%BE_2026-12-15.png">Canaccord 原始评级历史图</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司 Q3 业绩公告</a> · <a href="https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978">Stifel 观点的 11/20 报道</a></p>
+<p><strong>样本覆盖。</strong>以 12 月 15 日 15:32（北京时间）为截止，滚动订阅最近 7 天／此前 30 天分别返回 50／12 条跨主题候选；按 TransMedics、TMDX、Organ Care System 标题筛选为 0／3 条。近期候选均来自同一媒体源，基期含作者文章与旧业绩演示。CNBC Tech 返回 403，视频源超时，Reddit 查询返回 404；补查 X 仍缺可核对的近期原帖。采购公示、CMS、AOPO 与 Canaccord 原件来自定向检索。同一调价在多个平台的转载只计一次。</p>
+</section>
+<section class="card" id="conclusion">
+<h2>十五、综合判断框架</h2>
+<p>现有证据支持医院对一体化服务有真实需求，尚待证明的是这种需求能否同时变成更多常规移植和可持续的现金流。以已完成病例为起点，沿着耗材使用、服务毛利和医院付款依次核验，可以避免把采购公示、飞行记录或政策名单当成当期收入。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">上期（12/9）待验证的经营问题</th><th scope="col">本期证据与当前判断</th><th scope="col">下一验证点</th></tr></thead><tbody><tr><td>常规肝病例能否支撑 Q4 指引</td><td>买方一次公示增强了对服务组合的解释；全美常规例数仍待验证。</td><td>12/18 公示异议期后看正式采购；全年业绩看美国常规肝例数、剔除 PAD 收入及美国肝收入。</td></tr><tr><td>服务扩张能否提高现金回收</td><td>Q3 服务毛利率 32.2%，9M 自由现金流 25.697 百万美元。尚无新财报可更新收现判断。</td><td>全年报表复核应收、库存占款与服务毛利率，随后一个季度核对持续性。</td></tr><tr><td>临床试验和欧洲业务能否形成经常收入</td><td>本周未取得实际入组、审批或欧洲付费病例的新证据。</td><td>2027 年初看 Part B、DENOVO 实际首例，约 5 月看 Part A 结果，下半年看欧洲 NOP 收入。</td></tr><tr><td>OPO 更替对供体流量的影响</td><td>CMS 将过渡具体到服务区及时间，AOPO 提出运营担忧。净影响待验证。</td><td>2027/1/4 规则生效后看通知、申诉与指定；同区域心肝移植量和中心履约。</td></tr><tr><td>总部购置、到期债务与稀释</td><td>新收盘价高于初始转股价；实际偿付、转股条件和融资安排仍待公司披露。</td><td>总部付款或筹资文件、2027 年 7 月银行余款、2028 年到期可转债。</td></tr></tbody></table></div>
+<p class="chart-source"><a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/">12/1 Piper Sandler 管理层问答</a> · <a href="#valuation-inputs">估值底稿与复算输入</a></p>
+<h3>15.1 经营情景与可证伪条件</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">情景</th><th scope="col">可以观察到什么</th><th scope="col">什么会改变解释</th></tr></thead><tbody><tr><td>量与现金同步扩张</td><td>美国常规肝例数增长，服务毛利改善，应收占用下降。</td><td>若主要增长来自包机及试验收入，即使合并达标也需重估常规需求。</td></tr><tr><td>收入达标、现金滞后</td><td>Q4 剔除 PAD 收入落在约 192.5–202.5 百万美元，服务与临床开支继续耗用现金。</td><td>回款改善且后续季度保持，可减轻对扩张资金压力的判断。</td></tr><tr><td>常规采用放缓</td><td>剔除 PAD 的收入低于隐含区间，常规肝病例或美国肝收入同步转弱。</td><td>如病例仍增，收入放缓更可能来自服务组合、距离或价格。</td></tr><tr><td>上游交接影响供应</td><td>受影响地区先出现持续的供体或移植量下滑，再出现客户使用下降。</td><td>服务延续、病例与回款保持，或跌幅集中于未受影响地区，均削弱政策归因。</td></tr></tbody></table></div>
+<p>若核心需求持续走弱并同时损害现金转化，原有长期增长判断需要重做。估值处于极端分位的判断需要更长且可比的盈利样本。比较机会成本时，可用相同美元回报要求比较不同企业的现金流门槛；仓位集中度则需看组合中的个股和医疗行业占比。</p>
+</section>
+<section class="card" id="data-notes">
+<h2>十六、数据说明</h2>
+<h3>16.1 数据口径与方法论</h3>
+<p>金额表默认为百万美元。公司合并四季度收入范围取全年指引减已确认的九个月收入。剔除 PAD 的 Q4 算式为 (764–774 − 约 14) − (566.886 − 9.385)。移植收入按器官与地区划分，其中包含使用耗材及相关服务；与损益表产品／服务两项为交叉分类，不能相加。价格用美东 12/14 常规收盘；比较上期用 12/8 收盘 93.78，比较前交易日用 12/11 收盘 90.25。</p>
+<p>TTM 收入 = 605.494 − 444.730 + 566.886，TTM 净利润 = 190.291 − 84.908 + 39.070。TTM 经营现金流 112.359 减付现资本开支 67.663，得自由现金流 44.696。四季 GAAP 稀释 EPS 为 2.62、0.20、0.41、0.46 美元；季度加权股数和转股摊薄可能变化，市价／稀释 EPS 与基本市值／归母净利润口径不同。</p>
+<p>估值计入银行本金 55、可转债本金约 460、融资租赁账面 351.533，扣除现金 492.962。全部非受限现金假设可抵扣，未来营运所需现金和潜在少数权益未单独估值。使用基本在外股数，可转债仅计债一次；未来按股结算与封顶看涨未估值。FCFF 按支付既有融资租赁本息之前计算，总部付款未在 FCFF 重复扣除。TTM 自由现金流以付现口径披露，与用于折现的 FCFF 定义不同。</p>
+<p>模型将 2026 年末近似为起点，显式现金流折现五次，第六年首次进入稳态。历史年末市销率用年末股数、收盘价及后来披露的全年收入回算，不代表该交易日已知的滚动口径。</p>
+<details class="evidence" id="valuation-inputs"><summary>估值底稿与折现输入</summary><p><a href="../../../reports/tmdx/2026-12-15/TMDX_%E4%BC%B0%E5%80%BC%E5%BA%95%E7%A8%BF_2026-12-15.json">下载本期估值底稿 JSON</a></p><pre>{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "million",
+  "price": 95.12,
+  "shares": 34.733883,
+  "net_debt": 373.571,
+  "cash_flows": [
+    65,
+    90,
+    120,
+    155,
+    195
+  ],
+  "discount_rate": 0.105,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 727.65,
+    "Q3x4": 812.02
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "price_date": "2026-12-14",
+  "filing_period": "2026-09-30",
+  "share_date": "2026-11-02",
+  "net_debt_components": {
+    "bank_principal": 55,
+    "convertible_principal": 460,
+    "finance_lease_book_value": 351.533,
+    "cash_and_equivalents": 492.962
+  },
+  "sensitivity_rates": [
+    0.095,
+    0.105,
+    0.115
+  ],
+  "sources": [
+    "https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14",
+    "../SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm",
+    "../SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&amp;type=daily_treasury_yield_curve",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/tmdx-20251231.htm",
+    "https://stockanalysis.com/stocks/tmdx/history/",
+    "../SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm",
+    "https://stockanalysis.com/stocks/tmdx/financials/ratios/"
+  ],
+  "notes": "金额及股数分别以百万美元和百万股计。股数采用 2026-11-02 实际在外普通股，可转债按本金列入债务。扣减现金及等价物，排除受限现金；假设全部非受限现金均可抵扣。融资租赁计入净债务，显式与稳态 FCFF 均在现有融资租赁本息之前。显式为 2027–2031 五个等长年度的企业自由现金流情景，起点近似为 2026 年末，2032 为第一年稳态。美元名义折现率 10.5% 和长期增长率 3% 沿用 12/9 情景，均为研究假设。12/14 美国 10 年期国债收益率为 4.86%，折现率较之高 5.64 个百分点，用于呈现经营风险敏感性。",
+  "regular_close": "2026-12-14T16:00:00-05:00",
+  "research_cutoff": "2026-12-15T15:32:15+08:00",
+  "historical_inputs": {
+    "Q3_2026": {
+      "revenue": 203.005,
+      "equity": 550.712
+    },
+    "FY2025": {
+      "revenue": 605.494,
+      "net_income": 190.291,
+      "operating_cash": 192.84,
+      "cash_capex": 59.251,
+      "tax_valuation_allowance_release": 103.3
+    },
+    "9M2025": {
+      "revenue": 444.73,
+      "net_income": 84.908,
+      "operating_cash": 158.327,
+      "cash_capex": 43.737
+    },
+    "9M2026": {
+      "revenue": 566.886,
+      "net_income": 39.07,
+      "operating_cash": 77.846,
+      "cash_capex": 52.149
+    },
+    "quarterly_diluted_EPS_Q4_2025_through_Q3_2026": [
+      2.62,
+      0.2,
+      0.41,
+      0.46
+    ]
+  },
+  "year_end_comparables": [
+    {
+      "year": 2023,
+      "last_close": 78.93,
+      "end_shares_million": 32.670803,
+      "reported_sales_million": 241.623,
+      "diluted_eps": -0.77
+    },
+    {
+      "year": 2024,
+      "last_close": 62.35,
+      "end_shares_million": 33.617972,
+      "reported_sales_million": 441.54,
+      "diluted_eps": 1.01
+    },
+    {
+      "year": 2025,
+      "last_close": 121.65,
+      "end_shares_million": 34.267802,
+      "reported_sales_million": 605.494,
+      "diluted_eps": 4.87
+    }
+  ]
+}
+</pre></details>
+<p class="chart-source"><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a> · <a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a> · <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&amp;type=daily_treasury_yield_curve">美国财政部收益率曲线</a></p>
+<h3>16.2 与上期报告的变化</h3>
+<p>12/9 稿的研究截止为北京时间 19:03:29，早于当日美国正常交易时段。本期新增犹他采购公示、CMS 分区进度、AOPO 公开回应、Canaccord 评级历史及 11/30 空仓结算公布。价格截至 12/14；期间未发现发行人在 EDGAR 申报新的季报、业绩 8-K 或更新全年区间。既有研究合作、3 月政策意见、10 月议员函和 11 月政府回应相关采访为本期补核的历史材料。</p>
+<p class="chart-source"><a href="../../../reports/tmdx/2026-12-09/index.html">12/9 上期报告</a> · <a href="https://data.sec.gov/submissions/CIK0001756262.json">SEC 发行人申报清单</a> · <a href="https://investors.transmedics.com/news-releases/">公司 IR 新闻</a> · <a href="https://medicine.utah.edu/surgery/cardiothoracic/research">犹他大学医学院研究项目</a> · <a href="https://dailycaller.com/2026/11/30/paul-gosar-transmedics-medicare-force-bundles-organ-transplants/">11/30 对议员办公室、CMS 和公司的直接采访</a></p>
+<h3>16.3 取数更正记录</h3>
+<p>CMS 分层初表列 14 个 Tier 3、21 个 Tier 2，修订备忘录考虑合并和另案撤证后，给出本轮面临行动的 10 家及 19 个区域。政策章节采用 12/11 FAQ 作执行范围，保留原表以便核验。本期没有改列上期季报原数。</p>
+<h3>16.4 已知局限</h3>
+<p>未取得美国当季常规病例绝对数、犹他既有采购额和地区 OPO 与公司收入映射；Canaccord 的旧版完整估值模型未公开核实，单家机构不足以度量市场一致预期。Reddit/X 近期个股原帖覆盖有限。不同数据源的发布日期和结算日分别列示；对未来批准、授标、回款和监管结果均保留条件。</p>
+<h4 id="source-docs">披露原件与存档</h4>
+<div class="table-wrap"><table><thead><tr><th scope="col">原件与用途</th><th scope="col">可核验来源</th></tr></thead><tbody><tr><td>Q3 季报、业绩公告、管理层问答</td><td><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a> · <a href="https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm">SEC · Q3 10-Q</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_Q3-2026_8-K_Ex99.1_Earnings_2026-11-05.htm">8-K 业绩附件</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司 Q3 业绩公告</a> · <a href="https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/">11/5 业绩电话会</a> · <a href="https://investors.transmedics.com/events/event-details/transmedics-q3-2026-earnings-conference-call">公司业绩会入口</a></td></tr><tr><td>2025 年度、上年同期及现金流比较</td><td><a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q2_10-Q_2026-08-04.htm">Q2 季报</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_2025-Q3_10-Q_2025-10-29.htm">上年同期季报</a></td></tr><tr><td>本期买方公示及历史研究关系</td><td><a href="../../../sources/tmdx/Filings/Utah_Sole_Source_SS12112026KIF_2026-12-11.html">采购公示原件</a> · <a href="https://www.purchasing.utah.edu/uofubid/transmedics-organ-procurement-technology/">犹他大学采购公示 SS12112026KIF</a> · <a href="https://medicine.utah.edu/surgery/cardiothoracic/research">犹他大学医学院研究项目</a></td></tr><tr><td>CMS 规则、区域分层及行业观点</td><td><a href="../../../sources/tmdx/Filings/CMS_QSO-27-01-OPO_Revised_2026-12-11.pdf">CMS 12/11 备忘录存档</a> · <a href="https://qcor.cms.gov/documents/Aggregate%202026%20OPO%20Report.xlsx">按区绩效原表（XLSX）</a> · <a href="https://www.cms.gov/files/document/qso-27-01-opo-revised-2026-12-11.pdf">CMS 修订备忘录 · 第 4、8 页</a> · <a href="../../../sources/tmdx/Filings/CMS_3409_F_2026-11-03.pdf">CMS 最终规则存档</a> · <a href="https://aopo.org/aopo-statement-on-cms-opo-performance-tier-announcements/">AOPO 声明（12/14 更新）</a></td></tr><tr><td>政策意见、监督函与 FDA 历史查询</td><td><a href="../../../sources/tmdx/Filings/TMDX_CMS3409P_%E6%84%8F%E8%A7%81%E5%87%BD_2026-03-31.pdf">公司规则意见存档</a> · <a href="../../../sources/tmdx/Filings/Gosar_%E8%87%B4CMS_TransMedics%E7%9B%91%E7%9D%A3%E5%87%BD_2026-10-28.pdf">Gosar 署名函存档</a> · <a href="https://cdn01.dailycaller.com/wp-content/uploads/2026/11/Trans%20Medics%20Letter%20-%20Dr.%20Oz%20%20%283%29.pdf">Gosar 致 CMS 署名函（媒体托管原件）</a> · <a href="../../../sources/tmdx/Filings/FDA_TransMedics_%E5%8F%AC%E5%9B%9E%E5%85%AC%E5%BC%80%E8%AE%B0%E5%BD%95_2026-12-09.json">FDA 12/9 查询存档</a></td></tr><tr><td>Canaccord 机构方法、评级变化与风险披露</td><td><a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E5%85%AC%E5%8F%B8%E7%89%B9%E5%AE%9A%E7%A0%94%E7%A9%B6%E6%8A%AB%E9%9C%B2_2026-12-15.htm">Canaccord 估值方法存档</a> · <a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E8%AF%84%E7%BA%A7%E5%8E%86%E5%8F%B2%E5%9B%BE_2026-12-15.png">Canaccord 原始评级历史图</a> · <a href="https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&amp;page=ajax%2FcanaccordgenuityDisclosures.jsp&amp;firmId=16975&amp;companyList=9157">Canaccord 公司专项披露</a></td></tr><tr><td>市场价格、持仓与公司申报索引</td><td><a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-14">Nasdaq 常规收盘</a> · <a href="https://api.nasdaq.com/api/quote/TMDX/short-interest?assetclass=stocks">Nasdaq 空头持仓</a> · <a href="https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest">FINRA 公布日程</a> · <a href="https://data.sec.gov/submissions/CIK0001756262.json">SEC 发行人申报清单</a></td></tr></tbody></table></div>
+</section>
+<footer class="footnote"><p>不构成投资建议，基于公开信息生成，投资决策以个人独立尽调为准。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20TransMedics%EF%BC%88TMDX%EF%BC%89%20%7C%202026-12-15&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ATransMedics%EF%BC%88TMDX%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-15%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
