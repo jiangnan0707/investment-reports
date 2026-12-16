@@ -1,0 +1,36 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 47.72,
+  "price_date": "2026-11-24",
+  "financial_period": "2026-09-30",
+  "shares": 0.256553104,
+  "shares_as_of": "2026-10-29",
+  "net_debt": -1.2,
+  "cash_flows": [
+    0.35,
+    0.45,
+    0.55,
+    0.65,
+    0.75
+  ],
+  "discount_rate": 0.11,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "已确认TTM": 3.030568,
+    "扣ARC的TTM": 2.848768,
+    "扣ARC的Q3年化": 2.732352,
+    "已确认Q3年化": 3.459552
+  },
+  "steady_margins": [
+    0.12,
+    0.16,
+    0.2
+  ],
+  "sources": [
+    "https://investor.circle.com/stock-info/",
+    "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm"
+  ],
+  "assumptions": "A、B 类在外普通股按 A 类市价。对 1.700 十亿美元公司现金假设 1.2 可分配，持币人储备、自有稳定币隔离资金与其他非经营资产皆不计，账列可转债为零，简化处理少数权益、租赁和潜在稀释。显式 FCFF 与折现率、永续增速、稳态现金流率均为分析假设，FCFF 按年末折现。"
+}

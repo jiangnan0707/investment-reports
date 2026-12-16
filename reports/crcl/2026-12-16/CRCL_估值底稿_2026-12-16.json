@@ -1,0 +1,420 @@
+{
+  "schema_version": "valuation-thresholds.v1",
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "million",
+  "research_cutoff": "2026-12-16T15:30:00+08:00",
+  "price": 40.77,
+  "price_date": "2026-12-15",
+  "price_at": "2026-12-15T16:00:00-05:00",
+  "shares": 256.553104,
+  "shares_as_of": "2026-10-29",
+  "financial_period": "2026-09-30",
+  "net_debt": -1198.572,
+  "cash_flows": [
+    50.6288,
+    143.3626,
+    256.86,
+    439.052,
+    653.458
+  ],
+  "discount_rate": 0.11,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 3030.568,
+    "Q3x4": 3459.552,
+    "TTM_ex_ARC": 2848.768,
+    "Q3x4_ex_ARC": 2732.352
+  },
+  "steady_margins": [
+    0.12,
+    0.16,
+    0.2
+  ],
+  "units_note": "除每股美元、比率、日期和明确标注外，金额为百万美元，股数为百万股。以A类常规收盘对A、B两类同价估算。预测期为估值后第1至5个完整年度，均为研究假设。",
+  "capital_bridge": {
+    "class_a": 237.492044,
+    "class_b": 19.06106,
+    "class_c": 0,
+    "q3_weighted_diluted": 267.776,
+    "ordinary_cash": 1699.951,
+    "assumed_operating_buffer": 499.951,
+    "excess_cash": 1200,
+    "interest_bearing_debt": 0,
+    "NCI": 1.428,
+    "excluded_corporate_segregated": 1016.461,
+    "excluded_customer_segregated": 73574.857,
+    "excluded_restricted": 2.814,
+    "note": "租赁作为经营成本。未计尚未交割的Tazapay及其对价、未另加ARC或持币人储备价值，工资费用含股份支付。"
+  },
+  "reported_order": [
+    "FY2025",
+    "9M2025",
+    "9M2026"
+  ],
+  "reported": {
+    "revenue": [
+      2746.642,
+      1976.41,
+      2260.336
+    ],
+    "reserve_income": [
+      2636.822,
+      1903.426,
+      1977.865
+    ],
+    "distribution_transaction_other": [
+      1663.651,
+      1202.201,
+      1230.885
+    ],
+    "opex": [
+      1179.426,
+      925.831,
+      741.756
+    ],
+    "common_net_income": [
+      -69.508,
+      -202.924,
+      329.498
+    ],
+    "CFO": [
+      542.129,
+      293.034,
+      522.978
+    ],
+    "software": [
+      56.2,
+      40.504,
+      57.535
+    ],
+    "long_lived_assets": [
+      12.432,
+      11.481,
+      30.435
+    ],
+    "SBC_cashflow_addback": [
+      566.177,
+      506.763,
+      148.527
+    ]
+  },
+  "TTM": {
+    "revenue": 3030.568,
+    "reserve_income": 2711.261,
+    "distribution_transaction_other": 1692.335,
+    "opex": 995.351,
+    "common_net_income": 462.914,
+    "CFO": 772.073,
+    "software": 73.231,
+    "long_lived_assets": 31.386,
+    "SBC_cashflow_addback": 207.941
+  },
+  "ARC": {
+    "recognized_Q3": 181.8,
+    "receipts_H1": 222.0,
+    "receipts_9M": 242.2,
+    "deferred_end_Q3": 60.4
+  },
+  "q3": {
+    "revenue": 864.888,
+    "reserve": 657.624,
+    "distribution_transaction": 409.169,
+    "other_costs": 2.465,
+    "opex": 244.92,
+    "usdc_average": 73264,
+    "yield": 0.0354,
+    "net_reserve_margin_rounded": 0.378,
+    "rldc_ex_arc": 271.454
+  },
+  "operating_scenario": [
+    {
+      "year": 1,
+      "average_usdc": 74000,
+      "net_reserve_margin": 0.33,
+      "other_revenue": 160,
+      "opex": 975,
+      "net_reinvestment": 25,
+      "revenue": 2972.0,
+      "rldc": 1071.96,
+      "ebit": 96.96,
+      "fcff": 50.6288,
+      "yield": 0.038
+    },
+    {
+      "year": 2,
+      "average_usdc": 87000,
+      "net_reserve_margin": 0.34,
+      "other_revenue": 210,
+      "opex": 1040,
+      "net_reinvestment": 35,
+      "revenue": 3385.5,
+      "rldc": 1268.67,
+      "ebit": 228.67,
+      "fcff": 143.3626,
+      "yield": 0.0365
+    },
+    {
+      "year": 3,
+      "average_usdc": 102000,
+      "net_reserve_margin": 0.35,
+      "other_revenue": 275,
+      "opex": 1110,
+      "net_reinvestment": 45,
+      "revenue": 3845.0,
+      "rldc": 1497.0,
+      "ebit": 387.0,
+      "fcff": 256.86,
+      "yield": 0.035
+    },
+    {
+      "year": 4,
+      "average_usdc": 119000,
+      "net_reserve_margin": 0.36,
+      "other_revenue": 360,
+      "opex": 1190,
+      "net_reinvestment": 55,
+      "revenue": 4525.0,
+      "rldc": 1823.4,
+      "ebit": 633.4,
+      "fcff": 439.052,
+      "yield": 0.035
+    },
+    {
+      "year": 5,
+      "average_usdc": 138000,
+      "net_reserve_margin": 0.37,
+      "other_revenue": 460,
+      "opex": 1280,
+      "net_reinvestment": 65,
+      "revenue": 5290.0,
+      "rldc": 2201.1,
+      "ebit": 921.1,
+      "fcff": 653.458,
+      "yield": 0.035
+    }
+  ],
+  "operating_formula": "FCFF = (average_usdc × yield × net_reserve_margin + other_revenue × 0.90 − opex) × (1 − 0.22) − net_reinvestment。以日均USDC近似计息资产，净再投资含资本开支减折旧摊销及营运资本增加。",
+  "terminal_balance_test": {
+    "yield": 0.035,
+    "net_reserve_margins": [
+      0.33,
+      0.37,
+      0.4
+    ],
+    "other_revenue": 540,
+    "other_net_ratio": 0.9,
+    "opex": 1370,
+    "tax": 0.22,
+    "net_reinvestment": 75,
+    "formula": "average_usdc = ((required_steady_fcff + 75) / 0.78 + 1370 − 540 × 0.90) / (0.035 × net_reserve_margin)"
+  },
+  "q4_inputs": {
+    "9M_ex_arc_revenue": 2078.536,
+    "9M_ex_arc_rldc": 847.651,
+    "model_average_balance": 70000,
+    "yield": 0.037,
+    "days": 92,
+    "other_mid": 37.529,
+    "nominal_total_rounded": 690,
+    "q4_arc": 0,
+    "formula": "(2078.536 + Q4 revenue) × FY ex-ARC margin − 847.651"
+  },
+  "q4_scenarios": [
+    {
+      "q4_sales": 650,
+      "full_year_margin_ex_arc": 0.38,
+      "q4_rldc": 189.19268,
+      "q4_margin": 0.291066,
+      "full_year_margin_incl_arc": 0.41873
+    },
+    {
+      "q4_sales": 650,
+      "full_year_margin_ex_arc": 0.39,
+      "q4_rldc": 216.47804,
+      "q4_margin": 0.333043,
+      "full_year_margin_incl_arc": 0.428105
+    },
+    {
+      "q4_sales": 650,
+      "full_year_margin_ex_arc": 0.4,
+      "q4_rldc": 243.7634,
+      "q4_margin": 0.375021,
+      "full_year_margin_incl_arc": 0.43748
+    },
+    {
+      "q4_sales": 690,
+      "full_year_margin_ex_arc": 0.38,
+      "q4_rldc": 204.39268,
+      "q4_margin": 0.296221,
+      "full_year_margin_incl_arc": 0.418204
+    },
+    {
+      "q4_sales": 690,
+      "full_year_margin_ex_arc": 0.39,
+      "q4_rldc": 232.07804,
+      "q4_margin": 0.336345,
+      "full_year_margin_incl_arc": 0.427588
+    },
+    {
+      "q4_sales": 690,
+      "full_year_margin_ex_arc": 0.4,
+      "q4_rldc": 259.7634,
+      "q4_margin": 0.376469,
+      "full_year_margin_incl_arc": 0.436972
+    },
+    {
+      "q4_sales": 730,
+      "full_year_margin_ex_arc": 0.38,
+      "q4_rldc": 219.59268,
+      "q4_margin": 0.300812,
+      "full_year_margin_incl_arc": 0.417693
+    },
+    {
+      "q4_sales": 730,
+      "full_year_margin_ex_arc": 0.39,
+      "q4_rldc": 247.67804,
+      "q4_margin": 0.339285,
+      "full_year_margin_incl_arc": 0.427085
+    },
+    {
+      "q4_sales": 730,
+      "full_year_margin_ex_arc": 0.4,
+      "q4_rldc": 275.7634,
+      "q4_margin": 0.377758,
+      "full_year_margin_incl_arc": 0.436478
+    }
+  ],
+  "rate_shock": {
+    "annual_gross_100bp": 739,
+    "annual_cost_100bp": 371,
+    "days_from_effective_date": 22,
+    "formula": "(739 − 371) × 0.25 × 22 / 365"
+  },
+  "issuer_20261214": {
+    "usdc-in-circulation": 68300.0,
+    "usdc-issued-7": 12160.0,
+    "usdc-redeemed-7": 11870.0,
+    "usdc-issued-30": 59580.0,
+    "usdc-redeemed-30": 59050.0,
+    "usdc-issued-365": 403880.0,
+    "usdc-redeemed-365": 412660.0
+  },
+  "issuer_reserves_20261214": {
+    "overnight_reverse_repo": 37610,
+    "short_bills": 20180,
+    "systemic_institutions": 9920,
+    "other_deposits": 800
+  },
+  "llama_totalCirculating_peggedUSD": {
+    "UTC_daily_average_Q3": 73520.839474,
+    "UTC_daily_average_Oct1_Dec15": 70933.243123,
+    "remaining_16_day_average_to_tie_Q3": 85811.9221,
+    "Dec9": 69362.633509,
+    "Dec16": 69049.34935508
+  },
+  "price_history_usd": {
+    "2026-11-04": 76.12,
+    "2026-11-05": 69.48,
+    "2026-11-06": 67.88,
+    "2026-11-09": 67.56,
+    "2026-11-10": 64.98,
+    "2026-11-11": 67.12,
+    "2026-11-12": 63.82,
+    "2026-11-13": 62.2,
+    "2026-11-16": 57.65,
+    "2026-11-17": 54.63,
+    "2026-11-18": 53.31,
+    "2026-11-19": 51.88,
+    "2026-11-20": 47.51,
+    "2026-11-23": 51.34,
+    "2026-11-24": 47.72,
+    "2026-11-25": 48.27,
+    "2026-11-27": 49.29,
+    "2026-11-30": 48.35,
+    "2026-12-01": 49.52,
+    "2026-12-02": 50.39,
+    "2026-12-03": 45.61,
+    "2026-12-04": 44.7,
+    "2026-12-07": 45.57,
+    "2026-12-08": 46.42,
+    "2026-12-09": 48.78,
+    "2026-12-10": 45.88,
+    "2026-12-11": 44.08,
+    "2026-12-14": 43.35,
+    "2026-12-15": 40.77
+  },
+  "prior_scenario": {
+    "prior_close": 46.42,
+    "net_debt": -1200,
+    "cash_flows": [
+      350,
+      450,
+      550,
+      650,
+      750
+    ],
+    "r": 0.11,
+    "g": 0.03
+  },
+  "sources": {
+    "quote": "https://stockanalysis.com/stocks/crcl/history/",
+    "cross_check": "https://qt.gtimg.cn/q=usCRCL",
+    "10Q": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm",
+    "FY25": "../SEC_Filings/CRCL_FY2025_10-K_2026-03-09.htm",
+    "H1": "../SEC_Filings/CRCL_2026-Q2_10-Q_2026-08-05.htm",
+    "guidance": "https://s206.q4cdn.com/265218871/files/doc_earnings/2026/q3/earnings-result/3Q26-Earnings-Release.pdf",
+    "analyst_call": "https://s206.q4cdn.com/265218871/files/doc_earnings/2026/q3/transcript/Q3-2026-Analyst-Call-Transcript.pdf",
+    "issuer": "https://www.circle.com/transparency",
+    "proxy": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2",
+    "FOMC": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+  },
+  "results": {
+    "mode": "enterprise",
+    "currency": "USD",
+    "amount_unit": "million",
+    "enterprise_value": 9261.098050080001,
+    "explicit_fcff_pv": 1026.794321571488,
+    "first_steady_year": 6,
+    "required_steady_fcff": 1110.0224519434892,
+    "margins": [
+      {
+        "fcff_margin": 0.12,
+        "required_revenue": 9250.187099529077,
+        "cagr_by_base": {
+          "TTM": 0.20440092575123092,
+          "Q3x4": 0.1781170530735321,
+          "TTM_ex_ARC": 0.21688322920815994,
+          "Q3x4_ex_ARC": 0.2253748946075842
+        }
+      },
+      {
+        "fcff_margin": 0.16,
+        "required_revenue": 6937.640324646807,
+        "cagr_by_base": {
+          "TTM": 0.1480160448970429,
+          "Q3x4": 0.12296267030152896,
+          "TTM_ex_ARC": 0.15991398049260908,
+          "Q3x4_ex_ARC": 0.1680081025727258
+        }
+      },
+      {
+        "fcff_margin": 0.2,
+        "required_revenue": 5550.112259717445,
+        "cagr_by_base": {
+          "TTM": 0.10610483076855504,
+          "Q3x4": 0.08196609264696586,
+          "TTM_ex_ARC": 0.117568402289987,
+          "Q3x4_ex_ARC": 0.12536702807874978
+        }
+      }
+    ]
+  },
+  "sensitivity_fcff6": {
+    "r_10": 924.205378,
+    "r_12": 1311.546436,
+    "excess_cash_700": 1177.424778,
+    "prior_case": 1179.976234,
+    "price_only": 984.573515
+  }
+}

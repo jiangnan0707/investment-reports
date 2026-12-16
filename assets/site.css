@@ -6,6 +6,9 @@
   --archive-muted: #54685b;
   --archive-line: #dbe4dd;
   --archive-blue: #266546;
+  --archive-fill: #e8f3ee;
+  --archive-negative: #a41e29;
+  --archive-action: #205d45;
   --archive-signal: #c6e8c4;
   --archive-display: "Songti SC", "Noto Serif CJK SC", Georgia, serif;
   --archive-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -59,7 +62,7 @@ body.catalog, body.research, body.source-reader {
   padding: 0 12px;
   min-height: 38px;
   border-radius: 6px;
-  background: #205d45;
+  background: var(--archive-action);
   color: #fff;
   font: 650 14px/1.4 var(--archive-sans);
   text-decoration: none;
@@ -100,7 +103,7 @@ body.research .report-heading p, .reader-title p { margin: 11px 0 0; font-size: 
   width: min(100% - 40px, 1200px);
   margin: 0 auto;
 }
-.report-toc { position: sticky; top: 18px; overflow: auto; max-height: calc(100vh - 36px); padding: 15px; background: #fff; border: 1px solid var(--archive-line); border-radius: 10px; }
+.report-toc { position: sticky; top: 18px; overflow: auto; max-height: calc(100vh - 36px); padding: 15px; background: var(--archive-paper); border: 1px solid var(--archive-line); border-radius: 10px; }
 .report-toc h2 { margin: 0 0 5px; font: 700 15px/1.5 var(--archive-sans); color: var(--archive-ink); }
 .report-toc ul { margin: 0; padding: 0; list-style: none; }
 .report-toc a { display: block; padding: 5px 2px; color: var(--archive-muted); font-size: 13px; text-decoration: none; }
@@ -108,10 +111,10 @@ body.research .report-heading p, .reader-title p { margin: 11px 0 0; font-size: 
 .report-body { min-width: 0; width: 100%; overflow-wrap: anywhere; }
 .report-body :is(.card,.wrap) { max-width: 100%; }
 .report-body :is(svg,img) { max-width: 100%; height: auto; }
-.report-body .table-scroll { max-width: 100%; overflow-x: auto; }
+.report-body .table-scroll, .mobile-report .table-scroll { max-width: 100%; overflow-x: auto; }
 .report-body .table-scroll > table { overflow: visible; }
 .research-footer { margin: 25px auto 0; padding: 18px 20px 26px; text-align: center; color: var(--archive-muted); font: 12px/1.65 var(--archive-sans); }
-.full .research-footer { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
+.research .research-footer { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
 a.report-back-top {
   position: fixed;
   right: max(12px, env(safe-area-inset-right, 0px));
@@ -124,7 +127,7 @@ a.report-back-top {
   min-height: 44px;
   padding: 0 13px;
   border-radius: 8px;
-  background: #205d45;
+  background: var(--archive-action);
   color: white;
   font: 650 14px/1.4 system-ui, sans-serif;
   text-decoration: none;
@@ -201,3 +204,26 @@ a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visibl
 .measure-track i { position: absolute; height: 100%; background: #43845d; border-radius: 2px; }
 .measure-track i.negative { background: #a34656; }
 .measure-track.signed::after { content: ""; position: absolute; top: -2px; bottom: -2px; left: 50%; border-left: 1px solid #5a7764; }
+
+.legacy-coverage { width:min(100% - 40px,1200px); margin:0 auto 16px; color:var(--archive-muted); font-size:13px; }
+.report-brief { color:inherit; overflow-wrap:anywhere; }
+.report-brief .brief-judgment { font-weight:700; }
+.report-brief .brief-source { color:var(--archive-blue); }
+.mobile-report .report-brief > * + * { display:block; margin-top:8px; }
+.mobile-report .market-constituents { width:100%; font-size:14px; }
+.mobile-report .market-constituents td { vertical-align:top; overflow-wrap:anywhere; }
+.mobile-report .market-constituents td:nth-child(2) { white-space:nowrap; }
+@media (prefers-color-scheme: dark) {
+  /* 旧图表有固定的深色前景，正文纸面保持原配色。 */
+  :root:where(:has(body.research,body.ir)) {
+    --archive-bg:#101d17; --archive-paper:#1a2f25; --archive-ink:#edf5ed;
+    --archive-muted:#b7c9bd; --archive-line:#3d584a; --archive-fill:#284737;
+    --archive-blue:#a3e1b4; --archive-negative:#ffacb5; --archive-action:#256347;
+  }
+  .research .report-body, .research .mobile-report {
+    --archive-ink:#1a3024; --archive-blue:#266546; --archive-muted:#54685b;
+    --archive-line:#dbe4dd; --archive-paper:#fff; color:var(--archive-ink);
+  }
+  .research .report-body { background:#fff; border-radius:12px; }
+  .report-back-top { box-shadow:0 0 0 1px var(--archive-line); }
+}
