@@ -1,0 +1,174 @@
+{
+  "ticker": "MU",
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "cutoff": "2026-12-15T17:30:14+08:00",
+  "quote_exchange": "Nasdaq Global Select Market",
+  "regular_session_close": "2026-12-14T16:00:00-05:00",
+  "price": 739.65,
+  "shares": 1.132748958,
+  "shares_basis": "十亿股普通股。基准采用 2026-10-30 已发行在外普通股。9月3日审计数为11.31亿股，10月2日封面为1,131,423,212股。FY26摊薄加权股数为11.43亿股，用于GAAP EPS，不用来乘以股价。基准未逐项加回未来员工股权摊薄。",
+  "alternative_shares": 1.280934313,
+  "share_reconciliation": "11月24日 DEF 14A 受益所有权表列10月30日在外1,132,748,958股，投票问答列11月18日有表决权1,280,934,313股。两项差额148,185,355股，接近但不等于9月3日的1.46亿库存股。查得的期后官方申报和拆股数据不足以解释差额。两数用于敏感性；不据此确认发行、资金到账或回购。12月9日起可按CHIPS限制执行新增授权，尚无相应执行股数。 12月14日高管Form 144列1,131,423,232股，非发行人期末调节表。",
+  "balance_sheet_date": "2026-09-03",
+  "net_debt": -45.274,
+  "enterprise_bridge": {
+    "debt_including_finance_leases": 5.179,
+    "cash": 38.364,
+    "short_term_marketable_investments": 5.07,
+    "long_term_marketable_investments": 30.019,
+    "approximate_debt_like_customer_deposits_nominal": 13,
+    "assumed_operating_cash_retained": 10,
+    "reported_equity": 138.378,
+    "description": "5.179 + 13 + 10 − (38.364 + 5.070 + 30.019)。所列约130亿美元以Note 16合同负债作为可退客户保证金面值近似，按名义值加回，多个年份的实际偿还额与贴现现值或会更低。流动与长期有价投资均为可出售证券。100亿美元经营现金是示例留存，参考上年现金及等价物96.42亿美元。11月底资产负债表尚未公布。未单列可供出售证券之外的非经营投资（包括未上市股权）的价值。"
+  },
+  "cash_flows": [
+    88.45,
+    55.86,
+    41.85
+  ],
+  "operating_scenario": [
+    {
+      "year": 1,
+      "revenue": 230,
+      "ebit_margin": 0.75,
+      "cash_tax_rate": 0.18,
+      "depreciation_and_amortization": 12,
+      "gross_capex": 55,
+      "incremental_working_capital_ex_deposits": 10,
+      "fcff": 88.45
+    },
+    {
+      "year": 2,
+      "revenue": 205,
+      "ebit_margin": 0.6,
+      "cash_tax_rate": 0.18,
+      "depreciation_and_amortization": 16,
+      "gross_capex": 55,
+      "incremental_working_capital_ex_deposits": 6,
+      "fcff": 55.86
+    },
+    {
+      "year": 3,
+      "revenue": 185,
+      "ebit_margin": 0.5,
+      "cash_tax_rate": 0.18,
+      "depreciation_and_amortization": 20,
+      "gross_capex": 50,
+      "incremental_working_capital_ex_deposits": 4,
+      "fcff": 41.85
+    }
+  ],
+  "cash_flow_definition": "自估值日起三个完整12个月，均为年末现金流。FCFF = 销售额 × 营业利润率 × (1−经营现金税率) + 折摊 − 毛资本支出 − 经营性营运资金增量；不加回股权激励，不计补助流入、财务利息以及保证金收付。保证金已在企业价值桥中计入。表内折摊以折旧逐步反映新增资本投入为例。",
+  "assumptions": "情景采用第一年销售2300亿美元（每季度575亿美元，参考2026财年第四季实绩542.29亿及下一季615亿指引中点）。随后假设新增供给带动实现价向下，收入与营业利润率按表下降。资本支出参考公司预计FY27上半年净资本支出约250亿美元且下半年更高，自设毛资本开支和营运资金吸收；滚动年度与公司财年边界不同。后两期不模拟单一客户或产品的订单。现金税率18%包含税负上行缓冲。全套未来经营数字是门槛检验条件。",
+  "discount_rate": 0.1,
+  "terminal_growth": 0.025,
+  "steady_margins": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "discount_and_terminal_basis": "美元名义折现率10%为情景假设，参考12月14日美国十年期国债4.86%加5.14个百分点风险补偿；永续增长2.5%，稳态现金流率已扣再投资。",
+  "revenue_bases": {
+    "FY2026_reported_53_weeks": 133.188,
+    "Q4_14_weeks_times_four": 216.916,
+    "Q4_weekly_run_rate_times_52": 201.422
+  },
+  "price_implied_return_periods": "从基准时点到第4年有四个增长期。Q4乘四对应56周，另列相同周速乘52周；运行率并非已实现全年收入。",
+  "valuation_comparatives": {
+    "historic_sample_method": "每年11月最后一日常规收盘价，除以该日已经披露的当年全年GAAP稀释EPS。负EPS不计算。与当前年度盈利相似的财报时点用于降低前视偏差。",
+    "observations": [
+      {
+        "close_date": "2021-11-30",
+        "close_usd": 84.0,
+        "reported_diluted_eps": 5.14,
+        "filing_accession": "0000723125-21-000065",
+        "filed": "2021-10-08",
+        "pe": 16.3424
+      },
+      {
+        "close_date": "2022-11-30",
+        "close_usd": 57.65,
+        "reported_diluted_eps": 7.75,
+        "filing_accession": "0000723125-22-000048",
+        "filed": "2022-10-07",
+        "pe": 7.4387
+      },
+      {
+        "close_date": "2023-11-30",
+        "close_usd": 76.12,
+        "reported_diluted_eps": -5.34,
+        "filing_accession": "0000723125-23-000054",
+        "filed": "2023-10-06",
+        "pe": null
+      },
+      {
+        "close_date": "2024-11-29",
+        "close_usd": 97.95,
+        "reported_diluted_eps": 0.7,
+        "filing_accession": "0000723125-24-000027",
+        "filed": "2024-10-04",
+        "pe": 139.9286
+      },
+      {
+        "close_date": "2025-11-28",
+        "close_usd": 236.48,
+        "reported_diluted_eps": 7.59,
+        "filing_accession": "0000723125-25-000028",
+        "filed": "2025-10-03",
+        "pe": 31.1568
+      },
+      {
+        "close_date": "2026-11-30",
+        "close_usd": 690.46,
+        "reported_diluted_eps": 74.33,
+        "filing_accession": "0000723125-26-000023",
+        "filed": "2026-10-09",
+        "pe": 9.2891
+      }
+    ],
+    "dividends": {
+      "october_cash_dividend_per_share": 0.15,
+      "annualized_rate": 0.6,
+      "annualized_yield": 0.0008111944838775097
+    },
+    "sandisk": {
+      "quote_date": "2026-12-14",
+      "close_post_split": 86.2,
+      "pre_split_diluted_quarter_eps": [
+        5.15,
+        23.03,
+        43.97,
+        52.6
+      ],
+      "split_factor_2026_11_19": 8,
+      "trailing_diluted_eps": 15.59375,
+      "pe": 5.527855711422846
+    }
+  },
+  "sources": {
+    "10K": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+    "proxy": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+    "edgar": "https://data.sec.gov/submissions/CIK0000723125.json",
+    "8K_ex99": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+    "earnings_materials": "https://investors.micron.com/financials/quarterly-results/default.aspx",
+    "regular_close_history": "https://stockanalysis.com/stocks/mu/history/",
+    "MU_history_api": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=10y&interval=1d&events=div%2Csplits",
+    "quote_cross_check": "https://qt.gtimg.cn/q=usMU",
+    "sec_facts": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+    "treasury_2026_12": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "SNDK_quote": "https://stockanalysis.com/stocks/sndk/history/",
+    "SNDK_facts": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
+    "SNDK_FY26Q4": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-fourth-quarter-2026-financial-results",
+    "SNDK_FY27Q1": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "Form144": "https://www.sec.gov/Archives/edgar/data/723125/000156823826000005/xsl144X01/primary_doc.xml"
+  },
+  "sensitivity_required_year4_fcff": {
+    "base_WACC_10pct": 63.343640519282715,
+    "WACC_9pct": 53.20693412680253,
+    "WACC_11pct": 74.04357921417973,
+    "alt_proxy_voting_shares_same_net_claims": 74.28498937473819,
+    "additional_annual_capex_10bn_each_of_three_years": 65.8261405192827
+  }
+}
