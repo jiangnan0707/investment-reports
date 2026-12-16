@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-16T16:16:21+08:00"><meta name="report-schema" content="research.v2"><title>博时标普500联结A 2026-12-16 · 投资研究档案</title>
+<style>
+  .main-content { min-width:0; overflow-wrap:anywhere; }
+  .report-brief p { margin-bottom: 8px; }
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+html{scroll-padding-top:18px} main p{margin:0 0 13px}main p:last-child{margin-bottom:0}main a{color:#21624b;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#97baa9}main a:hover{color:#123e2d;text-decoration-color:currentColor}
+header .meta{opacity:.88}.main-content{width:100%}.mobile-toc{display:none}.sidebar-group a{font-size:14px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.09em;font-weight:700;margin-bottom:10px}
+.lead{border-top:4px solid var(--accent);background:linear-gradient(110deg,#fff,#f8fcf9)}.brief-judgment{font-size:22px;line-height:1.52;font-weight:700;letter-spacing:-.015em;color:#163a2a}.brief-metric{color:#805019;font-weight:650}.brief-links,.library,.fine,small,.footnote{font-size:13px;color:#465c51;line-height:1.75}.brief-links{margin-top:16px}.library{margin-top:17px;padding-top:13px;border-top:1px solid var(--border-light)}.library p{margin-bottom:6px}.library a,.brief-links a{display:inline}
+.summary-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.summary-item .label{color:#496054;font-size:12.5px}.summary-item .value{color:#1b503b}.chain{display:flex;align-items:center;justify-content:space-around;border-block:1px solid var(--border);margin:20px 0 14px;padding:16px 0;gap:5px;color:var(--accent);text-align:center}
+.chain small,.chart small{display:block;margin-top:5px}.chain b{font-size:18px}.chain>span{font-size:20px}.chain small{line-height:1.4}
+.table-wrap{overflow-x:auto;max-width:100%;margin:17px 0 20px;-webkit-overflow-scrolling:touch}.table-wrap table{display:table;margin:0;text-align:left;line-height:1.6}.table-wrap caption{text-align:left;padding:0 0 9px;font-size:13px;color:#496054;font-weight:600}
+th,td{vertical-align:top}thead th{white-space:normal}.numtab td:not(:first-child),.numtab th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.numtab td:first-child{width:33%}.macro td:first-child{width:19%;font-weight:600}.macro td:nth-child(2){width:39%}
+.market-constituents td:nth-child(2),.market-constituents th:nth-child(2){white-space:nowrap;text-align:right;font-weight:650;color:#1c513c}.market-constituents td:first-child{width:40%}.market-constituents td:last-child{width:46%}
+.chart-title small{display:inline;font-size:12px;margin-left:8px}.chart .c-sub{color:#102e20}.chart small{line-height:1.6}.keyline{font-weight:600;font-size:13px;display:flex;flex-wrap:wrap;gap:7px 17px;color:#166647}.linefigure svg{max-width:680px;margin:auto}
+.pairbars{display:flex;justify-content:space-around;gap:12px;margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;flex:1;min-width:0}.stick{height:170px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px;min-width:0;font-variant-numeric:tabular-nums}.stick b{font-size:13px;font-weight:550}.stick .col-seg{width:80%;max-width:58px;flex-shrink:0;border-radius:3px 3px 0 0}.pairlabel{grid-column:span 2;border-top:1px solid #9ab5a4;text-align:center;font-size:13px;padding-top:7px}
+.tl-item{margin-top:18px}.tl-date{font-size:14px}.tl-text{font-size:14px;line-height:1.75;color:var(--text-secondary)}.timeline{margin-bottom:27px}.two-col p{font-size:14px}.market-mobile-summary{border-inline-start:3px solid var(--accent);background:#f3f9f5;padding:14px 18px;margin-bottom:22px}.card h3:first-of-type:not(:first-child){margin-top:16px}.card h2+h3:first-of-type{margin-top:0}
+@media(max-width:1100px){.page-layout{gap:20px}.sidebar{width:252px;padding:22px 15px}.card{padding:26px 22px}.summary-item{padding:12px 7px}.summary-item .value{font-size:19px}}
+@media(max-width:900px){.sidebar{display:none}.mobile-toc{display:block;width:100%;padding:13px 17px;border-radius:10px;background:white;border:1px solid var(--border);color:var(--accent)}.mobile-toc summary{cursor:pointer;font-weight:600}.mobile-toc a{display:block;padding:8px 0;color:var(--accent);text-decoration:none}.page-layout{align-items:stretch}.container{padding-top:0}header{margin-bottom:18px}}
+@media(max-width:640px){.card{padding:20px 15px;margin-bottom:16px}.container{padding:0 12px 70px}.page-layout{gap:15px}.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.brief-judgment{font-size:18px}.brief-links,.library,.fine,small,.footnote{font-size:12.5px}.chain small{font-size:11px}.chain b{font-size:15px}.chain>span{font-size:15px}.chart{padding:12px 8px}.keyline{font-size:11.5px;gap:4px 10px}.pairbars{gap:6px}.stick{height:142px}.stick b{font-size:11px}.pairlabel{font-size:11.5px;line-height:1.5}.chart-legend{gap:11px}.chart-title small{display:block;margin-left:0}td,th,thead th,tbody td{padding:8px 6px}.numtab{min-width:380px}.numtab td:first-child{width:auto}.macro{min-width:0;table-layout:fixed}.macro th:first-child{width:20%}.macro th:nth-child(2){width:39%}.macro th,.macro td{font-size:12.5px}.market-constituents{table-layout:fixed}.market-constituents th:first-child{width:37%}.market-constituents th:nth-child(2){width:19%}.market-constituents td,.market-constituents th{font-size:12.5px;padding:8px 5px}.two-col{gap:12px}.box-green,.box-red{padding:15px 16px}.tl-item{margin-top:17px}.tl-date,.tl-text{font-size:13px}.stacked-bar{height:24px}.stacked-bar div{font-size:10px}.market-mobile-summary{padding:12px}.card h2{margin-bottom:17px}header h1{font-size:21px}header .meta{font-size:12px}}
+@media print{.mobile-toc{display:none}.table-wrap{overflow:visible}.numtab{min-width:0}.summary-grid{grid-template-columns:repeat(3,1fr)}.two-col{grid-template-columns:1fr 1fr}.chart{break-inside:avoid}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=ecf28f77a3">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/050025/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E5%8D%9A%E6%97%B6%E6%A0%87%E6%99%AE500%E8%81%94%E7%BB%93A%EF%BC%88050025%EF%BC%89%20%7C%202026-12-16&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%8D%9A%E6%97%B6%E6%A0%87%E6%99%AE500%E8%81%94%E7%BB%93A%EF%BC%88050025%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-16%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">050025 <span>·</span> 2026-12-16 <span>·</span> PC 完整版</div><h1>博时标普500联结A</h1><p>数据截至 2026 年 12 月 16 日 · 两层基金最新已核实估值日为 12 月 14 日</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、基金速览</a></li><li><a href="#business">三、两层持仓与费用</a></li><li><a href="#core-metric">四、人民币回报与跟踪效果</a></li><li><a href="#premium">五、申购限制与场内溢价</a></li><li><a href="#market-expectations">六、市场预期发生了什么变化</a></li><li><a href="#policy">七、利率、汇率与政策风险</a></li><li><a href="#conclusion">八、多空分歧与验证日程</a></li><li><a href="#notes">九、数据说明</a></li></ul></aside><main class="main-content report-body">
+<div class="card lead"><div class="eyebrow">研究速读　/　人民币 A 类</div><div class="report-brief">
+<p class="brief-judgment">050025 按目标 ETF 的份额净值估值，513500 在交易所扩大的溢价不会直接抬高联接净值。</p>
+<p class="brief-change">12 月 8 日至 14 日，联接净值下跌 3.59%，目标 ETF 净值下跌 3.78%，而其场内收盘价只跌了 0.47%。</p>
+<p class="brief-metric" data-metric-ref="close-premium">12 月 16 日，513500 收盘价较参考净值高 14.87%。</p>
+<p class="brief-risk">若美股盈利预期下修或人民币升值，联接净值仍会承压，基金在场内溢价买入目标 ETF 还可能增加交易成本。</p>
+<div class="brief-links"><a class="brief-source" href="https://www.bosera.com/fund/050025.html">[1] 博时 A 类净值</a> · <a class="brief-source" href="https://www.bosera.com/fund/513500.html">[2] 目标 ETF 净值</a> · <a class="brief-source" href="../../../sources/050025/Filings/050025_%E6%9B%B4%E6%96%B0%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6_2026-12-07.pdf">[3] 招募说明书</a> · <a class="brief-source" href="https://qdiilens.com/fund/513500">[4] 收盘参考净值</a></div>
+</div></div>
+<section class="card" id="reliability">
+<h2>一、数据可靠性声明</h2>
+<p><span class="src-badge src-t">时效</span> 北京时间 2026 年 12 月 16 日收盘后核查。中国场内报价与人民币中间价截至 16 日，美股收盘及美国国债收益率截至 15 日。两只基金可核实净值、指数权重和等权对照截至 14 日，盈利预测取 11 日周报，基金持仓截至 9 月 30 日。</p>
+<p><span class="src-badge src-s">一手</span> 博时基金、标普道琼斯指数、发行人及监管披露。<span class="src-badge src-2">二手</span> 道富列示指数权重，FactSet 汇总分析师预测。<span class="src-badge src-3">行情</span> 腾讯、新浪、天天基金及 QDII Lens。<span class="src-badge src-e">推算</span> 区间涨跌、穿透比例和敏感性由公开数字计算。</p>
+<div class="library"><p><b>基金文件</b>　<a href="../../../sources/050025/Filings/050025_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-27.pdf">联接三季报</a> · <a href="../../../sources/050025/Filings/050025_2026%E5%B9%B4_%E4%B8%AD%E6%9C%9F%E6%8A%A5%E5%91%8A_2026-08-31.pdf">中期报告</a> · <a href="../../../sources/050025/Filings/513500_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-27.pdf">目标 ETF 三季报</a> · <a href="../../../sources/050025/Filings/050025_%E6%9B%B4%E6%96%B0%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6_2026-12-07.pdf">12 月招募说明书</a> · <a href="https://www.bosera.com/common/downloadFile.do?fileId=C617D5A60EC31770EAEA453EF5520ECD">基金合同</a> · <a href="https://www.bosera.com/common/downloadFile.do?fileId=B86B73CE90D5EDF8A4E6EFFE090BD3DA">托管协议</a> · <a href="https://www.bosera.com/common/downloadFile.do?fileId=D7838CF1D9A564A4F1507D84CDC60E87">增设 T 类</a> · <a href="../../../sources/050025/Filings/050025_%E5%A2%83%E5%A4%96%E5%B8%82%E5%9C%BA%E8%8A%82%E5%81%87%E6%97%A5%E5%85%AC%E5%91%8A_2026-12-09.pdf">假期安排</a></p>
+<p><b>申购与停牌</b>　<a href="../../../sources/050025/Filings/050025_A%E5%8F%8AC%E7%B1%BB%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-05-08.pdf">A、C 类暂停</a> · <a href="../../../sources/050025/Filings/513500_%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-11-04.pdf">ETF 暂停申购</a> · <a href="../../../sources/050025/Filings/031837_T%E7%B1%BB%E5%BC%80%E6%94%BE%E6%97%A5%E5%B8%B8%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-12-14.pdf">T 类开放</a> · <a href="../../../sources/050025/Filings/031837_T%E7%B1%BB%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-12-15.pdf">T 类暂停</a> · <a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E5%8F%8A%E5%81%9C%E5%A4%8D%E7%89%8C%E5%85%AC%E5%91%8A_2026-12-04.pdf">12 月 4 日停牌</a> · <a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E5%8F%8A%E5%81%9C%E5%A4%8D%E7%89%8C%E5%85%AC%E5%91%8A_2026-12-09.pdf">9 日停牌</a> · <a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A_2026-12-09.pdf">9 日风险提示</a> · <a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E5%8F%8A%E5%81%9C%E5%A4%8D%E7%89%8C%E5%85%AC%E5%91%8A_2026-12-16.pdf">16 日停牌</a> · <a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A_2026-12-16.pdf">16 日风险提示</a></p>
+<p><b>底层披露</b>　<a href="../../../sources/050025/Filings/%E7%BE%8E%E8%81%94%E5%82%A8_FOMC%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE_2026-12-09.pdf">美联储决议</a> · <a href="../../../sources/050025/Filings/AAPL_FY2026Q4_%E5%90%88%E5%B9%B6%E8%B4%A2%E5%8A%A1%E6%8A%A5%E8%A1%A8_2026-11-02.pdf">苹果财报</a> · <a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">微软业绩会</a> · <a href="../../../sources/050025/Filings/NVIDIA_NT10Q_2026-12-04.pdf">英伟达延迟通知</a> · <a href="../../../sources/050025/SEC_Filings/NVDA_FY2027Q3_10Q_2026-12-09.pdf">英伟达正式季报</a></p></div>
+</section>
+<section class="card" id="snapshot">
+<h2>二、基金速览</h2>
+<p><a href="https://www.bosera.com/fund/050025.html">博时标普500ETF联接A（人民币）</a>（050025）是境内场外开放式基金，通过合格境内机构投资者（QDII）机制投资海外。博时基金管理，工商银行托管，基金经理万琼。A 类按人民币净值申赎，当前暂停申购。</p>
+<div class="chain"><div><b>050025</b><small>场外联接 A 类</small></div><span>→</span><div><b>513500</b><small>上交所目标 ETF</small></div><span>→</span><div><b>标普 500</b><small>美国大盘股</small></div></div>
+<div class="summary-grid"><div class="summary-item"><div class="value">5.0681 元</div><div class="label">12 月 14 日 · A 类净值</div></div><div class="summary-item"><div class="value">2.2142 元</div><div class="label">12 月 14 日 · ETF 净值</div></div><div class="summary-item"><div class="value">−3.59%</div><div class="label">12 月 8 日至 14 日 · A 类</div></div><div class="summary-item"><div class="value">92.35%</div><div class="label">9 月末 · 目标 ETF 占比</div></div><div class="summary-item"><div class="value">35.83%</div><div class="label">12 月 14 日 · 指数前十证券</div></div><div class="summary-item"><div class="value">6,893.46 点</div><div class="label">12 月 15 日 · 美元价格指数</div></div></div>
+<p><a href="https://www.bosera.com/fund/513500.html">目标 ETF</a>跟踪以人民币折算的标普 500 净总收益指数（Net TR），含税后股息再投资。联接基金的比较基准为人民币调整后的标的指数收益率占 95%，人民币活期存款税后利率占 5%。<a href="https://fred.stlouisfed.org/series/SP500">美元价格指数</a>不含股息，12 月 8 日至 15 日从 7,257.08 点降至 6,893.46 点，跌 5.01%。15 日的美股变化尚未进入上列基金净值。</p>
+</section>
+<section class="card" id="business">
+<h2>三、两层持仓与费用</h2>
+<h3>3.1 每 100 元净资产中，有多少投向美国股票？</h3>
+<p><a href="../../../sources/050025/Filings/050025_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-27.pdf">联接三季报</a>显示，9 月末各类份额净资产合计约 100.33 亿元，其中 A 类约 63.48 亿元。联接基金没有直接持股，持有目标 ETF 92.65 亿元，占净资产 92.35%，较<a href="../../../sources/050025/Filings/050025_2026%E5%B9%B4_%E4%B8%AD%E6%9C%9F%E6%8A%A5%E5%91%8A_2026-08-31.pdf">6 月末</a>的 92.73% 低 0.38 个百分点，仍高于正常情况下 90% 的合同下限。</p>
+<div class="chart"><div class="chart-title">9 月 30 日 · 按两层净资产比例穿透</div><div aria-label="经目标ETF间接持有美国股票88.83%，其余11.17%" class="stacked-bar"><div class="c-main" style="width:88.83%">美国股票 88.83%</div></div><small>约 88.83 元为间接持有的美国股票，其余 11.17 元包含两层的非股票资产及负债净额。</small></div>
+<p><a href="../../../sources/050025/Filings/513500_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-27.pdf">513500 三季报</a>列示美国股票 242.23 亿元，占该 ETF 净资产的 96.19%。按同日仓位折算，英伟达占联接净资产约 7.50%，信息技术行业约 35.51%。两层均列有标普股指期货 ES2612，报表列示的公允价值变动额无法代表期货合约的名义敞口。</p>
+<h3>3.2 两层基金怎样收费？</h3>
+<p>目标 ETF 每年收取 0.60% 管理费和 0.20% 托管费。联接 A 类名义费率相同，计费基数先扣除目标 ETF 部分，且无销售服务费。假设全年维持季末比例，联接层另计的两项费用约占整体净资产 0.061%／年，目标 ETF 内含约 0.739%／年，合计约 0.80%／年。实际开支还包括交易、税费等。</p>
+<p class="fine"><a href="../../../sources/050025/Filings/050025_%E6%9B%B4%E6%96%B0%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6_2026-12-07.pdf">12 月 7 日招募说明书</a>列明，人民币 A 类单笔申购低于 50 万元的标准费率为 1.20%，其后按金额分档。持有不足 7 天、7 天至不足 2 年、2 年至不足 3 年、满 3 年，赎回费率依次为 1.50%、0.50%、0.25%、0%。渠道折扣和申购是否开放须分别确认。</p>
+</section>
+<section class="card" id="core-metric">
+<h2>四、人民币回报与跟踪效果</h2>
+<p><b>同一段行情，场外持有人看到的跌幅更接近目标 ETF 净值。</b>12 月 8 日至 14 日，A 类从 5.2567 元回落至 5.0681 元，目标 ETF 从 2.3012 元回落至 2.2142 元。两者分别跌 3.59% 和 3.78%，同期 ETF 场内收盘价只跌 0.47%。</p>
+<div class="chart linefigure"><div class="chart-title">12 月以来，场内价格与两条净值走势分开了</div><div class="keyline"><span>● 联接净值</span><span style="color:#435ea6">◆ ETF 净值</span><span style="color:#945614">■ ETF 收盘价</span></div><svg role="img" style="width:100%;height:auto;display:block" viewbox="0 0 586 322"><title id="chart-name">三条人民币序列的累计涨跌</title><desc id="chart-desc">以十一月三十日为起点，至十二月十四日，联接与目标基金净值同步下行，交易所收盘价跌幅较小。</desc><path d="M54 43 H466" stroke="#dce7de" stroke-width="1.3"></path><text fill="#52665d" font-size="16" text-anchor="end" x="45" y="48">1%</text><path d="M54 78 H466" stroke="#a1b9aa" stroke-width="1.3"></path><text fill="#52665d" font-size="16" text-anchor="end" x="45" y="83">0%</text><path d="M54 148 H466" stroke="#dce7de" stroke-width="1.3"></path><text fill="#52665d" font-size="16" text-anchor="end" x="45" y="153">-2%</text><path d="M54 218 H466" stroke="#dce7de" stroke-width="1.3"></path><text fill="#52665d" font-size="16" text-anchor="end" x="45" y="223">-4%</text><path d="M54 288 H466" stroke="#dce7de" stroke-width="1.3"></path><text fill="#52665d" font-size="16" text-anchor="end" x="45" y="293">-6%</text><text fill="#52665d" font-size="16" text-anchor="middle" x="54.00" y="310">11/30</text><text fill="#52665d" font-size="16" text-anchor="middle" x="171.71" y="310">12/04</text><text fill="#52665d" font-size="16" text-anchor="middle" x="289.43" y="310">12/08</text><text fill="#52665d" font-size="16" text-anchor="middle" x="377.71" y="310">12/11</text><text fill="#52665d" font-size="16" text-anchor="middle" x="466.00" y="310">12/14</text><polyline fill="none" points="54.00,78.00 83.43,51.08 112.86,51.94 142.29,51.34 171.71,100.91 260.00,133.09 289.43,118.02 318.86,116.70 348.29,214.18 377.71,203.45 466.00,242.16" stroke="#166647" stroke-linejoin="round" stroke-width="3"></polyline><g><title>2026-11-30 · 5.3175 元</title><circle cx="54.00" cy="78.00" fill="#166647" r="3.3"></circle></g><g><title>2026-12-01 · 5.3584 元</title><circle cx="83.43" cy="51.08" fill="#166647" r="3.3"></circle></g><g><title>2026-12-02 · 5.3571 元</title><circle cx="112.86" cy="51.94" fill="#166647" r="3.3"></circle></g><g><title>2026-12-03 · 5.3580 元</title><circle cx="142.29" cy="51.34" fill="#166647" r="3.3"></circle></g><g><title>2026-12-04 · 5.2827 元</title><circle cx="171.71" cy="100.91" fill="#166647" r="3.3"></circle></g><g><title>2026-12-07 · 5.2338 元</title><circle cx="260.00" cy="133.09" fill="#166647" r="3.3"></circle></g><g><title>2026-12-08 · 5.2567 元</title><circle cx="289.43" cy="118.02" fill="#166647" r="3.3"></circle></g><g><title>2026-12-09 · 5.2587 元</title><circle cx="318.86" cy="116.70" fill="#166647" r="3.3"></circle></g><g><title>2026-12-10 · 5.1106 元</title><circle cx="348.29" cy="214.18" fill="#166647" r="3.3"></circle></g><g><title>2026-12-11 · 5.1269 元</title><circle cx="377.71" cy="203.45" fill="#166647" r="3.3"></circle></g><g><title>2026-12-14 · 5.0681 元</title><circle cx="466.00" cy="242.16" fill="#166647" r="3.3"></circle></g><path d="M466 242.15608838739996 L481 232.15608838739996" fill="none" stroke="#166647"></path><text fill="#166647" font-size="18" font-weight="650" x="486" y="238.15608838739996">−4.69%</text><polyline fill="none" points="54.00,78.00 83.43,49.75 112.86,50.66 142.29,50.20 171.71,102.34 260.00,136.45 289.43,120.52 318.86,119.17 348.29,221.79 377.71,210.52 466.00,251.23" stroke="#435ea6" stroke-dasharray="7 4" stroke-linejoin="round" stroke-width="3"></polyline><g><title>2026-11-30 · 2.3295 元</title><rect fill="#435ea6" height="6" transform="rotate(45 54.00 78.00)" width="6" x="51.00" y="75.00"></rect></g><g><title>2026-12-01 · 2.3483 元</title><rect fill="#435ea6" height="6" transform="rotate(45 83.43 49.75)" width="6" x="80.43" y="46.75"></rect></g><g><title>2026-12-02 · 2.3477 元</title><rect fill="#435ea6" height="6" transform="rotate(45 112.86 50.66)" width="6" x="109.86" y="47.66"></rect></g><g><title>2026-12-03 · 2.3480 元</title><rect fill="#435ea6" height="6" transform="rotate(45 142.29 50.20)" width="6" x="139.29" y="47.20"></rect></g><g><title>2026-12-04 · 2.3133 元</title><rect fill="#435ea6" height="6" transform="rotate(45 171.71 102.34)" width="6" x="168.71" y="99.34"></rect></g><g><title>2026-12-07 · 2.2906 元</title><rect fill="#435ea6" height="6" transform="rotate(45 260.00 136.45)" width="6" x="257.00" y="133.45"></rect></g><g><title>2026-12-08 · 2.3012 元</title><rect fill="#435ea6" height="6" transform="rotate(45 289.43 120.52)" width="6" x="286.43" y="117.52"></rect></g><g><title>2026-12-09 · 2.3021 元</title><rect fill="#435ea6" height="6" transform="rotate(45 318.86 119.17)" width="6" x="315.86" y="116.17"></rect></g><g><title>2026-12-10 · 2.2338 元</title><rect fill="#435ea6" height="6" transform="rotate(45 348.29 221.79)" width="6" x="345.29" y="218.79"></rect></g><g><title>2026-12-11 · 2.2413 元</title><rect fill="#435ea6" height="6" transform="rotate(45 377.71 210.52)" width="6" x="374.71" y="207.52"></rect></g><g><title>2026-12-14 · 2.2142 元</title><rect fill="#435ea6" height="6" transform="rotate(45 466.00 251.23)" width="6" x="463.00" y="248.23"></rect></g><path d="M466 251.23459969950628 L481 261.23459969950625" fill="none" stroke="#435ea6"></path><text fill="#435ea6" font-size="18" font-weight="650" x="486" y="267.23459969950625">−4.95%</text><polyline fill="none" points="54.00,78.00 83.43,97.16 112.86,67.05 142.29,35.58 171.71,75.26 260.00,109.47 289.43,82.10 318.86,94.42 348.29,94.42 377.71,119.05 466.00,98.52" stroke="#945614" stroke-linejoin="round" stroke-width="3"></polyline><g><title>2026-11-30 · 2.5580 元</title><rect fill="#945614" height="6" transform="rotate(0 54.00 78.00)" width="6" x="51.00" y="75.00"></rect></g><g><title>2026-12-01 · 2.5440 元</title><rect fill="#945614" height="6" transform="rotate(0 83.43 97.16)" width="6" x="80.43" y="94.16"></rect></g><g><title>2026-12-02 · 2.5660 元</title><rect fill="#945614" height="6" transform="rotate(0 112.86 67.05)" width="6" x="109.86" y="64.05"></rect></g><g><title>2026-12-03 · 2.5890 元</title><rect fill="#945614" height="6" transform="rotate(0 142.29 35.58)" width="6" x="139.29" y="32.58"></rect></g><g><title>2026-12-04 · 2.5600 元</title><rect fill="#945614" height="6" transform="rotate(0 171.71 75.26)" width="6" x="168.71" y="72.26"></rect></g><g><title>2026-12-07 · 2.5350 元</title><rect fill="#945614" height="6" transform="rotate(0 260.00 109.47)" width="6" x="257.00" y="106.47"></rect></g><g><title>2026-12-08 · 2.5550 元</title><rect fill="#945614" height="6" transform="rotate(0 289.43 82.10)" width="6" x="286.43" y="79.10"></rect></g><g><title>2026-12-09 · 2.5460 元</title><rect fill="#945614" height="6" transform="rotate(0 318.86 94.42)" width="6" x="315.86" y="91.42"></rect></g><g><title>2026-12-10 · 2.5460 元</title><rect fill="#945614" height="6" transform="rotate(0 348.29 94.42)" width="6" x="345.29" y="91.42"></rect></g><g><title>2026-12-11 · 2.5280 元</title><rect fill="#945614" height="6" transform="rotate(0 377.71 119.05)" width="6" x="374.71" y="116.05"></rect></g><g><title>2026-12-14 · 2.5430 元</title><rect fill="#945614" height="6" transform="rotate(0 466.00 98.52)" width="6" x="463.00" y="95.52"></rect></g><path d="M466 98.52384675527725 L481 98.52384675527725" fill="none" stroke="#945614"></path><text fill="#945614" font-size="18" font-weight="650" x="486" y="104.52384675527725">−0.59%</text></svg><small>以 11 月 30 日为零点，截至 12 月 14 日。按共同估值日排列，横轴按自然日间隔绘制。境内收盘早于同日美股收盘。</small></div>
+<p>这段时间，标普 500 美元价格指数跌 3.75%，美元兑人民币中间价从 6.7062 降至 6.7057，汇率仅变动约 −0.0075%。按中间价折算，股票价格跌幅约 3.76%。即使汇率基本不动，人民币持有人也会承受美股回撤。</p>
+<p>如果只取目标 ETF 净值变动的 95%，其余 5% 收益暂按零计，结果是 −3.59%，与联接 A 类的实际变动很接近。这只能解释本段回报的量级，不能据此认定基金准确复制了合同基准。</p>
+<h3>4.1 长期跟踪要与各自的基准比较</h3>
+<div class="table-wrap"><table class="numtab"><caption>截至 2026-09-30 的累计回报 · 后两列为各基金减自身基准，单位为百分点</caption><thead><tr><th scope="col">区间</th><th scope="col">A 类收益</th><th scope="col">联接基准</th><th scope="col">A 类差额</th><th scope="col">ETF 差额</th></tr></thead><tbody><tr><td>三个月</td><td>1.00%</td><td>1.04%</td><td>−0.04</td><td>−0.15</td></tr><tr><td>六个月</td><td>13.61%</td><td>13.78%</td><td>−0.17</td><td>−0.26</td></tr><tr><td>一年</td><td>8.66%</td><td>8.90%</td><td>−0.24</td><td>−0.75</td></tr><tr><td>三年</td><td>62.08%</td><td>67.80%</td><td>−5.72</td><td>−4.04</td></tr><tr><td>五年</td><td>76.54%</td><td>88.40%</td><td>−11.86</td><td>−9.04</td></tr></tbody></table></div>
+<p>过去五年，联接 A 类与基准分别年化约 12.04% 和 13.51%，相差约 1.47 个百分点。五年累计差额 11.86 个百分点包含复利、实际仓位、复制、税费和估值时差等影响，不能全部归为管理费。两只基金各自使用不同基准，差额也不能相加。</p>
+<p>跟踪误差衡量每日超额收益的波动。<a href="../../../sources/050025/Filings/050025_%E6%9B%B4%E6%96%B0%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6_2026-12-07.pdf">联接基金</a>力争年跟踪误差不超过 4%，<a href="../../../sources/050025/Filings/513500_2026%E5%B9%B4_%E4%B8%89%E5%AD%A3%E6%8A%A5_2026-10-27.pdf">目标 ETF</a>力争不超过 2%。这些是管理目标，实际检验仍需每日合同基准收益序列。</p>
+<h3>4.2 能分散多少风险？</h3>
+<p>截至 12 月 11 日的 51 个周度区间，人民币 A 类与目标 ETF 净值收益的相关系数为 0.99996，与标普 500 美元价格指数为 0.998，与沪深 300 人民币价格指数为 0.493。只保留相隔恰好七天的 37 段收益，与沪深 300 的相关系数为 0.483。美国大盘与境内大盘有一定分散作用，但叠加持有美国科技指数时，苹果、微软和英伟达等共同暴露依然存在。相关性描述同涨同跌的程度，无法保证压力期的分散效果。</p>
+</section>
+<section class="card" id="premium">
+<h2>五、申购限制与场内溢价</h2>
+<h3>5.1 同样是暂停，影响的是不同业务</h3>
+<div class="timeline">
+<div class="tl-item"><div class="tl-date">5 月 11 日起　·　场外 A 类 050025</div><div class="tl-text"><a href="../../../sources/050025/Filings/050025_A%E5%8F%8AC%E7%B1%BB%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-05-08.pdf">博时 5 月 8 日公告</a>暂停 A、C 类申购、转换转入和定投，其他业务按公告正常办理。12 月 16 日<a href="https://www.bosera.com/fund/050025.html">人民币 A 类产品页</a>仍显示暂停申购。</div></div>
+<div class="tl-item"><div class="tl-date">11 月 4 日起　·　目标 ETF 513500</div><div class="tl-text"><a href="../../../sources/050025/Filings/513500_%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-11-04.pdf">博时暂停一级市场申购</a>，仍允许按规定赎回和在交易所买卖。新增份额的渠道受限时，套利者较难通过申购新份额再卖出来压低溢价。</div></div>
+<div class="tl-item"><div class="tl-date">12 月 15 日至 16 日　·　投顾 T 类 031837</div><div class="tl-text">博时于<a href="../../../sources/050025/Filings/031837_T%E7%B1%BB%E5%BC%80%E6%94%BE%E6%97%A5%E5%B8%B8%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-12-14.pdf">14 日公告</a>，15 日开放该份额申购，随后<a href="../../../sources/050025/Filings/031837_T%E7%B1%BB%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E5%85%AC%E5%91%8A_2026-12-15.pdf">15 日公告</a>自 16 日暂停。<a href="https://www.bosera.com/fund/031837.html">T 类</a>单独计价，这次短暂开放没有改变 A 类状态。</div></div>
+<div class="tl-item"><div class="tl-date">12 月 16 日　·　目标 ETF 场内交易</div><div class="tl-text"><a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E5%8F%8A%E5%81%9C%E5%A4%8D%E7%89%8C%E5%85%AC%E5%91%8A_2026-12-16.pdf">513500 自开市停牌至 10:30 复牌</a>，博时同日另发<a href="../../../sources/050025/Filings/513500_%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A_2026-12-16.pdf">溢价风险提示</a>。停牌影响交易所成交，联接基金是否暂停赎回需另看管理人公告。</div></div>
+<div class="tl-item tl-future"><div class="tl-date">12 月 25 日　·　境外市场休市</div><div class="tl-text"><a href="../../../sources/050025/Filings/050025_%E5%A2%83%E5%A4%96%E5%B8%82%E5%9C%BA%E8%8A%82%E5%81%87%E6%97%A5%E5%85%AC%E5%91%8A_2026-12-09.pdf">博时节假日公告</a>规定当日暂停联接基金申购、赎回等业务。下一开放日仅解除假期限制，其他限制继续按各自公告执行。</div></div>
+</div>
+<h3>5.2 14.87% 的溢价由谁承担？</h3>
+<p id="close-premium">12 月 16 日，513500 收盘价为 <b>2.511 元</b>，较收盘参考净值（IOPV）<b>2.1860 元</b>高 <b>14.87%</b>。<a href="https://qt.gtimg.cn/q=sh513500">腾讯行情</a>与<a href="https://qdiilens.com/fund/513500">QDII Lens</a>的记录一致。12 月 9 日该口径为 10.65%，一周扩大约 4.22 个百分点。</p>
+<div class="table-wrap"><table class="numtab"><caption>同日净值、盘中参考值和滞后净值的含义不同</caption><thead><tr><th scope="col">比较口径</th><th scope="col">场内收盘价</th><th scope="col">分母</th><th scope="col">价差</th></tr></thead><tbody><tr><td>12 月 14 日，同估值日</td><td>2.543 元</td><td>当日净值 2.2142 元</td><td>+14.85%</td></tr><tr><td>12 月 16 日，同一时点</td><td>2.511 元</td><td>收盘 IOPV 2.1860 元</td><td>+14.87%</td></tr><tr><td>12 月 16 日，滞后净值</td><td>2.511 元</td><td>14 日净值 2.2142 元</td><td>+13.40%</td></tr></tbody></table></div>
+<p>如果参考净值暂时不动，交易价格从 2.511 元回到 2.1860 元，对应跌幅为 <b>12.94%</b>。这是二级市场价格的假设情景，分母是成交价。050025 没有单独的场内报价，也没有这项直接的价格损失。</p>
+<p class="quote"><a href="../../../sources/050025/Filings/050025_%E6%9B%B4%E6%96%B0%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6_2026-12-07.pdf">招募说明书的估值条款</a>要求目标 ETF 按当日份额净值入账，当日没有净值时采用最近工作日的份额净值。联接基金可以在交易所买卖目标 ETF，也可通过申赎取得或交付份额。若联接基金在场内以溢价买入，超出净值的部分形成成本，若以溢价卖出，则可能增加收益。目前缺少逐笔执行资料。</p>
+</section>
+<section class="card" id="market-expectations">
+<h2>六、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">12 月 4 日至 11 日两期周报中，标普 500 未来十二个月市盈率从 17.5 倍降至 16.6 倍，四季度盈利增速预测仍接近 29%。<a href="https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-daily-global-markets.pdf">标普 12 月 14 日日报</a>显示，等权指数本月少跌 1.37 个百分点，但<a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf">FactSet 12 月 11 日周报</a>显示，仅 3 个行业较季初上调预计利润。下一步看上调行业数和微软云毛利率能否达到约 65% 的<a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">公司指引</a>。513500 的收盘参考溢价升至 14.87%，场外 A 类仍按净值计价。</p>
+<h3>6.1 为什么指数跌了，利润预测却没跟着大幅下调？</h3>
+<p><a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf">FactSet 分析师 John Butters</a>给出的同口径对照显示，从 9 月末到 12 月 11 日周报的统计时点，指数价格下跌 7.9%，未来十二个月每股收益预测却提高了 5.1%。投资者为每单位预期盈利支付的价格从 19.0 倍降至 16.6 倍。这个过程可以解释价格和盈利预测为何背离，但不能单凭它确定抛售原因。</p>
+<div class="table-wrap"><table class="numtab"><caption>两期周报的公开快照 · FactSet</caption><thead><tr><th scope="col">分析师汇总指标</th><th scope="col"><a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf">12 月 4 日</a></th><th scope="col"><a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf">12 月 11 日</a></th></tr></thead><tbody><tr><td>四季度盈利同比预测</td><td>29.5%</td><td>29.4%</td></tr><tr><td>较季初上调四季度利润的行业</td><td>3 / 11</td><td>3 / 11</td></tr><tr><td>2027 年盈利同比预测</td><td>16.5%</td><td>16.3%</td></tr><tr><td>未来十二个月市盈率</td><td>17.5 倍</td><td>16.6 倍</td></tr></tbody></table></div>
+<p>据 FactSet 12 月 11 日周报第 10 页，四季度预期利润合计较季初增加约 117 亿美元。能源和信息技术两个行业合计增加约 226 亿美元，<b>其余九个行业合计减少约 109 亿美元</b>。能源上调主要由埃克森美孚和雪佛龙推动，信息技术上调主要来自美光和英伟达。指数整体的上修高度集中。</p>
+<div class="chart"><div class="chart-title">四季度预计利润的增量来自哪里？<small>亿美元 · 推算</small></div><div class="chart-legend"><span><i class="c-sub"></i>9 月 30 日</span><span><i class="c-main"></i>12 月 11 日周报</span></div><div class="pairbars"><div class="pair"><div class="stick"><b>8,328</b><div class="col-seg c-sub" style="height:78.566%"></div></div><div class="stick"><b>8,445</b><div class="col-seg c-main" style="height:79.670%"></div></div><div class="pairlabel">指数整体<br/><b>+117 亿</b></div></div><div class="pair"><div class="stick"><b>3,468</b><div class="col-seg c-sub" style="height:32.717%"></div></div><div class="stick"><b>3,694</b><div class="col-seg c-main" style="height:34.849%"></div></div><div class="pairlabel">能源与信息技术<br/><b>+226 亿</b></div></div><div class="pair"><div class="stick"><b>4,860</b><div class="col-seg c-sub" style="height:45.849%"></div></div><div class="stick"><b>4,751</b><div class="col-seg c-main" style="height:44.821%"></div></div><div class="pairlabel">其余九个行业<br/><b>-109 亿</b></div></div></div><small>FactSet 12 月 11 日周报第 10 页。两期均以零为起点，使用同一刻度。数字受原始披露精度影响。</small></div>
+<p>本次周报的五年和十年平均前瞻市盈率为 19.7 倍和 19.1 倍。若价格不变、未来十二个月每股收益预测下调 10%，16.6 倍会变为约 18.4 倍。反过来，若估值倍数再压缩 10%，盈利需增长约 11.1% 才能抵消价格影响。两项均为算术情景。</p>
+<h3>6.2 等权跑赢，是否意味着更多公司在改善？</h3>
+<p><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/">等权指数</a>按季度将每家公司的权重重新调至大致相同，因此较少受超大型公司左右。<a href="https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-daily-global-markets.pdf">标普道琼斯指数 12 月 14 日日报</a>显示，12 月以来市值加权和等权的美元总回报分别为 −4.83% 和 −3.46%。十一大行业全部下跌，信息技术跌 6.60%。等权本月表现较好，体现的是少跌。</p>
+<p>把起点放到三季度末，至 12 月 14 日，等权回报为 +1.12%，市值加权为 −8.49%，相差 9.61 个百分点。价格表现已出现分化，盈利预测的改善仍缺乏多数行业支持。若后续上调预计利润的行业达到 6 个以上，且剔除能源和信息技术后的利润合计也转为上调，盈利扩散的判断才会加强。</p>
+<h3>6.3 芯片收入增长，云服务商能留住多少现金？</h3>
+<p><b>供应商的新证据。</b>博通 12 月 9 日公布的<a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm">财年第四季业绩</a>中，AI 半导体收入 223 亿美元，同比增长 245%，超过<a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm">上季给出的 217 亿美元指引</a>。首席执行官 Hock Tan 预计下一季达到 260 亿美元。这个数字需要后续交付验证。</p>
+<p><b>英伟达补交了季报。</b>继<a href="../../../sources/050025/Filings/NVIDIA_NT10Q_2026-12-04.pdf">12 月 4 日延迟通知</a>后，美国证监会于美东时间<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm">12 月 9 日盘后收到正式 10-Q</a>。截至 10 月 25 日一季，营收 1,158.44 亿美元，数据中心收入同比增长 110%。公司表示内控缺陷未导致历史或本季报表错报，但部分过往内控有效性结论已不可依赖，整改尚未完成。</p>
+<p><b>客户侧的反证来自此前财报。</b><a href="https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast">微软</a>截至 9 月末一季经营现金流为 580 亿美元，扣除购建固定资产的现金支出后余 186.33 亿美元，同比下降约 27.4%。<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">亚马逊</a>同期 AWS 收入同比增长 39.3%，集团过去十二个月自由现金流却由上年同期流入 147.88 亿美元转为流出 423.57 亿美元。客户在扩张时，设备商可以先确认收入，云服务商则要靠后续算力使用率和定价收回投入。</p>
+<h3>6.4 指数的前十只证券来自九家公司</h3>
+<p><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">标普道琼斯指数</a>选择 500 家美国大盘公司，按自由流通市值加权，约覆盖美国可投资市值的 80%。<a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy">道富披露的指数栏</a>共列 503 只证券。前三只合计 18.31%，前十合计 35.83%，较 12 月 7 日的 35.88% 仅低 0.05 个百分点。Alphabet 两类合计 4.68%，计算单一公司风险时应合并。</p>
+<div class="table-wrap"><table class="market-constituents"><caption>2026-12-14 · 标普 500 指数前十只证券，来源为<a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy">道富 Index Top Holdings（指数栏）</a></caption><thead><tr><th scope="col">成分股与主营业务</th><th scope="col">权重</th><th scope="col">跟踪指标与最近一季读数</th></tr></thead><tbody><tr><td>苹果 AAPL · 手机与服务</td><td>8.06%</td><td><a href="../../../sources/050025/Filings/AAPL_FY2026Q4_%E5%90%88%E5%B9%B6%E8%B4%A2%E5%8A%A1%E6%8A%A5%E8%A1%A8_2026-11-02.pdf">iPhone 销售额同比 +17.5%</a></td></tr><tr><td>微软 MSFT · 云与办公软件</td><td>5.28%</td><td><a href="https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1">微软云毛利率 66%，下季指引约 65%</a></td></tr><tr><td>英伟达 NVDA · 加速计算</td><td>4.97%</td><td><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">数据中心收入 1,076.10 亿美元，同比 +110%</a></td></tr><tr><td>亚马逊 AMZN · 电商与云</td><td>4.13%</td><td><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">AWS 营业利润率 38.7%</a></td></tr><tr><td>博通 AVGO · 芯片与基础设施软件</td><td>2.75%</td><td><a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm">AI 半导体收入 223 亿美元，下季指引 260 亿</a></td></tr><tr><td>谷歌母公司 Alphabet A（GOOGL）· 搜索广告</td><td>2.60%</td><td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Google 搜索及其他收入同比 +12%</a></td></tr><tr><td>Meta 平台 META · 社交广告</td><td>2.41%</td><td><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">平均广告价格同比 +14%</a></td></tr><tr><td>谷歌母公司 Alphabet C（GOOG）· 云与广告</td><td>2.08%</td><td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Google Cloud 营业利润率约 36.2%</a></td></tr><tr><td>礼来 LLY · 糖尿病与减重药</td><td>1.81%</td><td><a href="https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full">美国 Zepbound 销售额同比 +48%</a></td></tr><tr><td>伯克希尔 BRK.B · 保险与实业</td><td>1.74%</td><td><a href="https://berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=34">保险承保税后利润 13.52 亿美元</a></td></tr></tbody></table></div>
+<p class="fine">上表为指数权重，随股价变化。道富网页同时展示 SPY 基金持仓，表中取其独立的指数栏。苹果季度截至 9 月 26 日，英伟达截至 10 月 25 日，博通截至 11 月 1 日，其他公司截至 9 月 30 日。Alphabet 两行分别跟踪同一公司的两项业务。链接指向发行人披露或原始存档。</p>
+<div class="chart"><div class="chart-title">标普 500 行业构成<small>2026-12-14 · 道富指数栏</small></div>
+<div aria-label="信息技术34.31%，金融12.54%，医疗保健10.69%，可选消费9.89%，通信服务9.28%，其余23.29%" class="stacked-bar"><div class="c-main" style="width:34.31%">信息技术</div><div class="c-sub" style="width:12.54%">金融</div><div class="c-main" style="width:10.69%">医疗</div><div class="c-sub" style="width:9.89%">消费</div><div class="c-main" style="width:9.28%">通信</div><div class="c-sub" style="width:23.29%">其余行业</div></div>
+<small>信息技术 34.31%　金融 12.54%　医疗保健 10.69%　可选消费 9.89%　通信服务 9.28%<br/>工业 8.54%　必需消费 5.36%　能源 3.50%　公用事业 2.17%　房地产 1.97%　原材料 1.76%</small></div>
+<p>云计算、芯片和数字广告分布在信息技术、可选消费与通信服务三个行业。仅看信息技术占比会漏掉亚马逊和 Alphabet 的云业务。若前三只证券同时下跌 10%，其余不动，按当前权重估算，指数将下跌约 1.83%，其后才叠加汇率和联接层的影响。</p>
+<h3>6.5 哪些公开观点可以被检验？</h3>
+<p><a href="https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027">高盛研究部 Christian Mueller-Glissmann 在 12 月 9 日的访谈</a>预计，2027 年股市表现会向更多行业和风格扩散。<a href="https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf">贝莱德投资研究院 Jean Boivin、Wei Li 等人 12 月 14 日的周评</a>则提出，市场已计入相当部分 AI 基建预期，关注点转向能创造多少经济价值。前一项可看等权相对回报和盈利上调行业数，后一项可看云利润率与资本开支后的现金流。</p>
+<p class="fine">两者分别为投行策略访谈与资管机构评论。尚无可核验的同一作者连续调整评级记录。公开社区订阅不足以判断散户一致预期，不能把缺少样本解释为没有分歧。</p>
+</section>
+<section class="card" id="policy">
+<h2>七、利率、汇率与政策风险</h2>
+<div class="table-wrap"><table class="macro"><caption>利率与汇率分开观察</caption><thead><tr><th scope="col">变量</th><th scope="col">已发生的变化</th><th scope="col">如何影响人民币回报</th></tr></thead><tbody><tr><td>政策利率</td><td><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">美联储</a>于美东 12 月 9 日加息 25 个基点，目标区间升至 4.00%–4.25%。<a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">2027 年末预测中位数</a>由 9 月的 4.1% 升至 4.6%。</td><td>政策利率影响短期融资成本。预测反映参会者判断，后续路径仍会随通胀与就业变化。</td></tr><tr><td>十年期美债</td><td><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">美国财政部</a>数据显示，12 月 8 日至 15 日从 5.01% 降至 4.84%。<a href="https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls">纽约联储 ACM 模型</a>估计的十年期限溢价从 8 日约 61.5 个基点降至 14 日约 53.7 个基点。</td><td>期限溢价反映持有长债要求的额外补偿。长端利率和股指同期下跌，单靠长债利率上行解释这次回撤，证据不足。</td></tr><tr><td>美元与人民币</td><td><a href="https://www.cnfin.com/hs-lb/detail/20261216/4509515_1.html">美元指数 DXY</a>在 12 月 15 日纽约尾市收于 105.721。<a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">美元兑人民币中间价</a>15 日为 6.7066，16 日为 6.7061。</td><td>美元指数衡量美元对六种货币的变化。换算基金回报要看每美元对应的人民币数。美元资产涨 5%、美元兑人民币跌 5%，换算后约为 −0.25%。</td></tr></tbody></table></div>
+<h3>7.1 政策风险</h3>
+<p><b>申购限制直接影响份额供给。</b>博时的申购限制削弱了新增份额对场内溢价的平抑作用。公告未披露该产品剩余外汇额度，无法据此认定额度用尽。若一级申购恢复后溢价仍持续，交易需求和流动性需要另行检验。</p>
+<p><b>出口合规通过权重股间接传导。</b><a href="../../../sources/050025/SEC_Filings/NVDA_FY2027Q3_10Q_2026-12-09.pdf">英伟达 10-Q 第 22 页及内控章节</a>列明美国证监会、司法部、商务部及州级机构正在调查客户交易、出口合规和公司治理等事项。12 月 11 日，<a href="https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518">美国众议员 Maxine Waters</a>向美国证监会提出调查要求，并要求 23 日前书面回复。后者是议员要求，不能据此认定已经作出处罚。若出现许可收紧、客户交付受限或罚款，才分别影响收入确认、成本与现金流。</p>
+<p class="fine">对场内价差，申赎安排的影响更直接。对 A 类净值，美国大盘股和汇率覆盖范围更广，单一公司事件则先按其实际权重传导。</p>
+</section>
+<section class="card" id="conclusion">
+<h2>八、多空分歧与验证日程</h2>
+<h3>8.1 什么证据会改变判断？</h3>
+<div class="two-col"><div class="box-green"><h4>盈利改善扩散</h4><p>博通 AI 芯片交付超过此前预计，谷歌云营业利润率由上年同期约 23.7% 升至 36.2%。若其他行业停止下调利润，云业务的现金回报也开始改善，盈利就能获得更广泛的支撑。</p></div><div class="box-red"><h4>投入快于回报</h4><p>剔除能源与信息技术后，其他行业合计利润预测仍在下调。若云服务商继续增加投资，利润率和现金流同时走弱，即使芯片销售增长，指数盈利预测也可能难以兑现。</p></div></div>
+<p>三个观察角度指向同一个检验。按巴菲特重视的现金回报，云收入增长要能覆盖新增设备投入。按格雷厄姆的价格与盈利比较方法，需要检验 16.6 倍市盈率所依赖的盈利预测。再按达利欧的宏观框架拆开利率和汇率，才能判断这些盈利有多少会转化为人民币回报。</p>
+<h3>8.2 下一次验证</h3>
+<div class="table-wrap"><table class="macro"><caption>跟踪顺序与可验证条件</caption><thead><tr><th scope="col">时间</th><th scope="col">观察什么</th><th scope="col">什么情况会改变判断</th></tr></thead><tbody><tr><td>每个共同交易日</td><td>十年期美债、期限溢价、美元兑人民币</td><td>若美元兑人民币持续走低，人民币净值可能落后于对应美元资产。利率下行时若预期倍数仍降，需继续查盈利与风险补偿。</td></tr><tr><td>每次净值更新</td><td>A 类与合同基准、目标 ETF 净值、收盘 IOPV</td><td>若只有场内溢价回落，底层盈利判断不变。若净值持续落后基准，再查期货、现金和交易成本。</td></tr><tr><td>下一期盈利周报</td><td>四季度各行业预计利润、等权相对回报</td><td>若上调行业仍只有三个左右，等权跑赢只能支持相对表现改善。若多数行业上调且其余九个行业合计转正，再上调对盈利扩散的判断。</td></tr><tr><td>12 月 21 日美股开盘前</td><td><a href="https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261204-1485929/1485929_shuffle546-december2026.pdf">标普季度调整</a></td><td>按 12 月 4 日公告，拟纳入 Cheniere Energy（LNG）、Roivant Sciences（ROIV），调出 ARE、MOS。生效后重算集中度。</td></tr><tr><td>12 月 23 日与后续披露</td><td>美国证监会回复、英伟达整改进度</td><td>核实是否有公开回复或正式决定。议员所提回复日期不代表监管调查结案时间。</td></tr><tr><td>下一轮财报</td><td>微软云毛利率、博通 AI 芯片收入、云厂商现金流</td><td>若微软云毛利率低于约 65% 的指引且资本开支后现金流继续下滑，客户回报改善的判断减弱。若博通未达 260 亿美元指引，另需检验交付节奏。</td></tr></tbody></table></div>
+</section>
+<section class="card" id="notes">
+<h2>九、数据说明</h2>
+<h3>9.1 数据口径与方法论</h3>
+<p><b>份额与仓位。</b>人民币 A 类 050025 与美元 A 类 013425 分开。9 月末联接 A、C、E 三类净资产相加约 100.33 亿元。目标 ETF 在联接总资产中占 92.09%，在净资产中占 92.35%，穿透采用后者。92.35% × 96.19% ≈ 88.83%。英伟达和信息技术分别按 92.35% × 8.12%、92.35% × 38.45% 估算。费用示例为 7.65% × 0.80% 和 92.35% × 0.80%，未计渠道折扣与申赎费。</p>
+<p><b>净值与价差。</b>区间变动为期末值除以期初值再减一。区间内未见分红或份额折算。12 月 16 日腾讯行情截面为北京时间 16:00:34。收盘参考溢价为 2.511 ÷ 2.1860 − 1，若回到参考值则为 2.1860 ÷ 2.511 − 1。12 月 9 日参照 2.546 ÷ 2.3010 − 1。IOPV 为盘中参考估算，同日期净值则包含境内收盘后才发生的美股交易。</p>
+<p><b>基准与相关性。</b>五年年化收益按累计净值增长倍数开五次方后减一。2025 年 12 月 12 日至 2026 年 12 月 11 日，取两只基金、沪深 300 和标普 500 都有数据的每个自然周最后一个共同日期。52 个观测值形成 51 段简单收益，以皮尔逊相关系数比较。春节跨周的一段从 2 月 13 日到 27 日，剔除后 A 类与沪深 300 的相关系数约 0.494。两只基金均以人民币计，沪深 300 以人民币、标普 500 以美元计，两个价格指数均未计股息。</p>
+<p><b>盈利与估值。</b>FactSet 金额换算为亿美元后，剔除能源和信息技术，季初为 8,328 − 507 − 2,961 ＝ 4,860，最新为 8,445 − 618 − 3,076 ＝ 4,751，约降 2.24%。行业按披露数四舍五入，权重合计可能差 0.01 个百分点。前瞻市盈率采用未来十二个月滚动盈利，未与道富按财年计算的倍数拼接。050025 按持有资产净值计价，没有独立经营现金流，故不设企业现金流折现模型。</p>
+<h3>9.2 与上期报告的变化</h3>
+<p>12 月 9 日的待验证事项包括 A 类申购、盈利上调面、联储决议和英伟达季报。A 类仍暂停申购，较季初上修利润的行业数仍为三个。联储已加息，英伟达已报送季报。新增 12 月 14 日等权对照以及 15 至 16 日 T 类业务变化。5 月和 11 月的申购公告、三季末仓位与云厂商财报属于历史证据。</p>
+<h3>9.3 取数更正记录</h3>
+<p>12 月 4 日 FactSet 封面预测四季度盈利增速为 29.5%，12 月 11 日封面为 29.4%，后者第 10 页却以 29.2% 为周内比较起点。报告保留两个版本的封面值，不据此判断单周上修或下修。四季度预测与 9 月末的对照采用第 10 页明确标注的期间与金额。</p>
+<p>招募说明书明确，可取得人民币中间价的币种原则上按估值日中间价折算。未对冲情景的人民币回报为（1 ＋ 美元资产回报）×（1 ＋ 美元兑人民币变动率）− 1。直接用美元价格指数乘汇率仍会遗漏税后分红、现金和复制偏差，因此只作方向对照。人民币 A 类计价也不代表已对冲美元风险。</p>
+<h3>9.4 已知局限</h3>
+<p>截至本次核查，尚无可用的 12 月 15 日与 16 日管理人净值，也没有同期完整的人民币净总收益基准日序列、逐笔成交成本、期货名义头寸或产品剩余额度。最近一次持仓披露与指数权重相隔两个多月，不能将两者相乘当作当前个股仓位。中美收盘时差、节假日和样本长度也会影响相关性。</p>
+<p>以北京时间 12 月 16 日 16:00 为界，按标普 500、SPY 与核心公司检索。近 7 天和此前 30 天经网址去重分别有 83 条、17 条候选，其中包含其他市场新闻，订阅窗口滚动。华尔街日报、<a href="https://seekingalpha.com/api/sa/combined/SPY.xml">Seeking Alpha 的 SPY 订阅</a>与 CNBC 视频订阅各返回 61、30、15 条，CNBC 科技订阅返回 403，<a href="https://www.reddit.com/r/stocks+investing/.rss">Reddit 两个投资社区合并订阅</a>返回 404。华尔街日报 12 月 15 日关于<a href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e">纽约州调查英伟达</a>的报道仅核到标题与转述，未取得州方原件，故与公司已披露的州级调查合并看待。视频标题和未核实全文的作者意见只作线索，未用返回量推断情绪。</p>
+</section>
+<footer class="footnote"><p><strong>原始资料与复算入口</strong></p>
+<p><a href="https://www.bosera.com/fund/050025.html">博时 050025</a> · <a href="https://www.bosera.com/fund/513500.html">博时 513500</a> · <a href="https://pdf.dfcfw.com/pdf/H2_AN202610271830984284_1.pdf">联接三季报原文</a> · <a href="https://pdf.dfcfw.com/pdf/H2_AN202612151832745313_1.pdf">12 月 16 日停复牌公告原文</a> · <a href="https://qt.gtimg.cn/q=sh513500">腾讯收盘行情</a> · <a href="https://qdiilens.com/fund/513500">QDII Lens 参考净值</a></p>
+<p><a href="https://fund.eastmoney.com/pingzhongdata/050025.js">A 类历史净值</a> · <a href="https://fund.eastmoney.com/pingzhongdata/513500.js">目标 ETF 历史净值</a> · <a href="https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20data=/CN_MarketDataService.getKLineData?symbol=sh513500&amp;scale=240&amp;ma=no&amp;datalen=30">513500 日线</a> · <a href="https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20data=/CN_MarketDataService.getKLineData?symbol=sh000300&amp;scale=240&amp;ma=no&amp;datalen=300">沪深 300 日线</a> · <a href="https://fred.stlouisfed.org/series/SP500">标普 500 历史点位</a> · <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">人民币中间价</a></p>
+<p><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">标普指数说明</a> · <a href="https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-daily-global-markets.pdf">标普每日指数报告</a> · <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy">道富指数权重</a> · <a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf">FactSet 12 月 4 日</a> · <a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf">FactSet 12 月 11 日</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">英伟达 10-Q 原文</a></p>
+<p>滚动网页会随日期更新。本文仅供公开信息研究，不构成投资建议。实际交易安排以基金管理人和交易所公告为准。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20%E5%8D%9A%E6%97%B6%E6%A0%87%E6%99%AE500%E8%81%94%E7%BB%93A%EF%BC%88050025%EF%BC%89%20%7C%202026-12-16&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%8D%9A%E6%97%B6%E6%A0%87%E6%99%AE500%E8%81%94%E7%BB%93A%EF%BC%88050025%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-16%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
