@@ -1,0 +1,51 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "十亿元",
+  "price": 301.2416,
+  "shares": 9.092644829,
+  "net_debt": -477.5849999999999,
+  "cash_flows": [
+    100,
+    140,
+    180,
+    220,
+    250
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 802.95,
+    "Q3x4": 829.344
+  },
+  "steady_margins": [
+    0.2,
+    0.25,
+    0.3
+  ],
+  "market_snapshot": {
+    "close_hkd": 352,
+    "close_date": "2026-11-27",
+    "exchange": "HKEX",
+    "hkd_to_cny": 0.8558,
+    "shares_date": "2026-10-31",
+    "accounts_date": "2026-09-30",
+    "shares_definition": "10月末已发行普通股，不含库存股，两个交易柜台系同一股份类别"
+  },
+  "bridge_cny_billion": {
+    "sep_net_debt": 13.702,
+    "minority_book_proxy": 86.363,
+    "listed_investments": 505.4,
+    "listed_value_fraction": 0.75,
+    "unlisted_investments": 397.2,
+    "unlisted_value_fraction": 0.5
+  },
+  "sources": {
+    "financials": "https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf",
+    "price": "https://markets.ft.markitdigital.com/data/equities/tearsheet/historical?s=700%3AHKG",
+    "fx": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2",
+    "shares": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110501130.pdf"
+  },
+  "limitations": "显式现金流为研究情景。以少数股东账面值代理权利要求。经营FCFF排除扣除的非经营投资贡献，投资折扣为情景；未完成现金逐项分类及10月票据后的资产负债桥。",
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}

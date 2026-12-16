@@ -1,0 +1,42 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "billion",
+  "price": 299.6105,
+  "shares": 9.092644829,
+  "net_debt": -477.5849999999999,
+  "cash_flows": [
+    100,
+    140,
+    180,
+    220,
+    250
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 802.95,
+    "Q3x4": 829.344
+  },
+  "steady_margins": [
+    0.2,
+    0.25
+  ],
+  "quote_hkd": 350,
+  "quote_at": "2026-12-01T16:08:24+08:00",
+  "quote_source": "https://qt.gtimg.cn/q=hk00700",
+  "fx_cny_per_hkd": 0.85603,
+  "fx_source": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2",
+  "shares_as_of": "2026-10-31",
+  "financials_as_of": "2026-09-30",
+  "bridge": {
+    "net_debt": 13.702,
+    "minority": 86.363,
+    "listed_value": 505.4,
+    "listed_fraction": 0.75,
+    "unlisted_value": 397.2,
+    "unlisted_fraction": 0.5
+  },
+  "financial_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf",
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}

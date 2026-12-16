@@ -1,0 +1,48 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "十亿元",
+  "price": 292.36519200000004,
+  "shares": 9.092644829,
+  "net_debt": -477.5849999999999,
+  "cash_flows": [
+    100,
+    140,
+    180,
+    220,
+    250
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 802.95,
+    "Q3x4": 829.344
+  },
+  "steady_margins": [
+    0.2,
+    0.25,
+    0.3
+  ],
+  "market_snapshot": {
+    "close_hkd": 341.6,
+    "close_date": "2026-11-24",
+    "exchange": "HKEX",
+    "hkd_to_cny": 0.85587,
+    "shares_date": "2026-10-31",
+    "accounts_date": "2026-09-30"
+  },
+  "bridge_cny_billion": {
+    "sep_net_debt": 13.702,
+    "minority_book_proxy": 86.363,
+    "listed_investments": 505.4,
+    "listed_value_fraction": 0.75,
+    "unlisted_investments": 397.2,
+    "unlisted_value_fraction": 0.5
+  },
+  "sources": {
+    "financials": "https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf",
+    "price": "https://hk.finance.yahoo.com/quote/0700.HK/history/",
+    "fx": "https://www.zhunshangshi.com/huilv/?cur=CNYHKD&r=5"
+  },
+  "limitations": "显式现金流为研究情景。以少数股东账面值代理权利要求。经营FCFF排除扣除的非经营投资贡献，投资折扣为情景；未完成现金逐项分类及10月票据后的资产负债桥。"
+}
