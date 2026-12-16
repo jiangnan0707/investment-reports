@@ -1,0 +1,47 @@
+{
+  "model": "reverse_discounted_dividends",
+  "currency": "CNY",
+  "amount_unit": "每股人民币元",
+  "date": "2026-11-28",
+  "market_date": "2026-11-27",
+  "report_period": "2026-09-30",
+  "price": 1472.36,
+  "shares": 1250081601,
+  "five_year_dividends_per_share": [
+    52,
+    52,
+    52,
+    52,
+    52
+  ],
+  "terminal_growth_rates": [
+    0.02,
+    0.03,
+    0.04
+  ],
+  "equity_return_requirements": [
+    0.07,
+    0.08,
+    0.09
+  ],
+  "steady_payout_ratios": [
+    0.65,
+    0.75,
+    0.85
+  ],
+  "sources": [
+    "https://qt.gtimg.cn/q=sh600519",
+    "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+    "https://static.cninfo.com.cn/finalpage/2024-08-09/1220825191.PDF"
+  ],
+  "formula": "D6=(price-sum(Dt/(1+r)^t))*(1+r)^5*(r-g), profit=D6*shares/payout/1e8",
+  "assumptions": "前五年每年末 52 元税前股东现金股息是取整后的情景输入。仅模拟普通股现金股利，不单列回购和超额现金。",
+  "base_case": {
+    "equity_return": 0.08,
+    "terminal_growth": 0.03,
+    "steady_payout": 0.75,
+    "required_year6_dividend_per_share": 92.91583186186244,
+    "required_year6_net_income_cny_100m": 1548.698291361651
+  },
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}
