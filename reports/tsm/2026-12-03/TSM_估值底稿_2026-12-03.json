@@ -1,0 +1,39 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 370.61,
+  "shares": 5.186473,
+  "net_debt": -89.11745627595405,
+  "cash_flows": [
+    58,
+    75,
+    93,
+    111,
+    130
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.035,
+  "revenue_bases": {
+    "TTM": 150.3,
+    "Q3x4": 186.88
+  },
+  "steady_margins": [
+    0.25,
+    0.3,
+    0.35
+  ],
+  "quote_date": "2026-12-02",
+  "reporting_period": "2026-Q3",
+  "ordinary_shares_billion": 25.932365,
+  "ordinary_per_ads": 5,
+  "twd_per_usd": 32.991,
+  "cash_and_securities_twd_billion": 4016.98,
+  "interest_bearing_debt_twd_billion": 1031.58,
+  "minority_interest_twd_billion": 45.326,
+  "sources": [
+    "https://finance.yahoo.com/quote/TSM/history/",
+    "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+    "https://www.cbc.gov.tw/en/mp-2.html"
+  ]
+}

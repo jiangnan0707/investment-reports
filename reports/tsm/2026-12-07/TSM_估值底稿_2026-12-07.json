@@ -1,0 +1,124 @@
+{
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "billion",
+  "price": 358.41,
+  "shares": 5.186472994,
+  "net_debt": -89.144476941,
+  "cash_flows": [
+    58,
+    75,
+    93,
+    111,
+    130
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.035,
+  "revenue_bases": {
+    "TTM_reported_USD": 156.55,
+    "Q3x4": 186.88
+  },
+  "steady_margins": [
+    0.25,
+    0.3,
+    0.35
+  ],
+  "研究截止": "2026-12-07T16:12:25+08:00",
+  "常规收盘": "2026-12-04T16:00:02-05:00",
+  "财报基准": "2026-09-30",
+  "计价": "每份 ADS 的美元常规收盘价乘全公司按每五股折为一份的 ADS 等值股数，代表按美国挂牌价格折算的全公司权益价值。两地挂牌价有差，未对两地市值求和。",
+  "股本": {
+    "流通普通股_股": 25932364970,
+    "股本确认日": "2026-11-26",
+    "每ADS代表普通股": 5,
+    "说明": "MOPS 资本变更登记确认，收回限制型员工股份后流通在外股数维持。按实际流通股进行期末估值；EPS 采用会计稀释口径。"
+  },
+  "净权利要求_十亿新台币": {
+    "计息债务": 1031.58,
+    "少数股东权益": 45.326006,
+    "现金及有价证券": 4016.98,
+    "换算汇率_12月4日央行": 32.981,
+    "局限": "采用最近一份已核实的季度资产负债表。假设可全额抵扣现金及有价证券，必要营运现金、租赁调整和少数股权的公允价值未单列。"
+  },
+  "收入基数_十亿美元": {
+    "2025Q4": 33.73,
+    "2026Q1": 35.9,
+    "2026Q2": 40.2,
+    "2026Q3": 46.72,
+    "说明": "逐季加总公司原文披露的美元收入。财报期后汇率不改写过往各单季美元营收。Q3×4 是经营运行率。"
+  },
+  "显式期研究假设": {
+    "说明": "为对照上期，在下一至第五个估值年度年末沿用同一 FCFF 序列。以下收入与现金流率给出生成序列的一条假设路径，并非公司逐年指引。第一年假设销售200十亿美元，接近Q4收入指引中点乘四的213.2；近四季经营现金流扣厂房设备及无形资产支出占同期收入29.7%，仅用作现金转化参照。",
+    "收入_十亿美元": [
+      200,
+      250,
+      310,
+      370,
+      430
+    ],
+    "FCFF率": [
+      0.29,
+      0.3,
+      0.3,
+      0.3,
+      0.3023255813953488
+    ],
+    "美元名义折现率": "研究设定10%，用9%和11%检验敏感性。以12月3日美国财政部10年期国债收益率5.08%为无风险参照，考虑股票现金流、制程投入与政策风险。",
+    "永续增速": "研究设定3.5%名义美元增长。"
+  },
+  "行情核对": {
+    "2026-12-04常规": {
+      "TSM_USD": 358.41,
+      "2330_TWD": 2260,
+      "汇率_TWD每USD": 32.981,
+      "溢价": 0.04608143451327451
+    },
+    "截止前美台跨时点": {
+      "TSM_USD": 350.68,
+      "成交时间": "2026-12-07T03:11:46-05:00",
+      "场所": "Blue Ocean ATS，隔夜",
+      "2330_TWD": 2140,
+      "台北交易时间": "2026-12-07T14:30:00+08:00",
+      "台股时段": "盘后整股定价，91千股。与13:30常规收盘相同。",
+      "盘后零股另报_TWD": 2155,
+      "汇率_TWD每USD": 32.983,
+      "汇率时间与口径": "Yahoo Finance USD/TWD，台北16:11分钟的收值；截至16:12:25最后一个完整分钟，属报价商即期参考。",
+      "溢价": 0.08097929345794386
+    }
+  },
+  "主要出处": {
+    "FY2025 20-F ADS条款": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+    "Q3损益、现金和债务": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+    "Q1管理报告含2025Q4": "https://investor.tsmc.com/english/quarterly-results/2026/q1",
+    "Q2管理报告": "https://investor.tsmc.com/english/quarterly-results/2026/q2",
+    "合并财务6-K（单位千新台币）": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+    "11月26日股本": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=1&spoke_date=20261126&spoke_time=155156",
+    "ADS收盘及Blue Ocean ATS隔夜成交": "https://finance.yahoo.com/quote/TSM/",
+    "Nasdaq参考时序": "https://api.nasdaq.com/api/quote/TSM/chart?assetclass=stocks",
+    "台湾现货": "https://wwwc.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261207&stockNo=2330&response=html",
+    "台湾盘后整股成交": "https://wwwc.twse.com.tw/rwd/zh/afterTrading/BFT41U?date=20261207&selectType=24&response=html",
+    "台湾盘后零股成交": "https://wwwc.twse.com.tw/rwd/zh/afterTrading/TWT53U?date=20261207&response=html",
+    "台湾央行外汇收盘": "https://www.cbc.gov.tw/en/lp-700-2-1-40.html",
+    "盘中即期分钟线": "https://finance.yahoo.com/quote/TWD%3DX/",
+    "美国财政部国债利率": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "Nasdaq常规收盘原表": "https://api.nasdaq.com/api/quote/TSM/historical?assetclass=stocks&fromdate=2026-12-03&todate=2026-12-04"
+  },
+  "台股普通股五年本益比": {
+    "span": [
+      "2021-12-07",
+      "2026-12-07"
+    ],
+    "coverage_days": 1212,
+    "monthly_errors": [],
+    "min": 12.54,
+    "max": 34.87,
+    "number_at_or_below": 542,
+    "quantile_method": "ECDF，收盘 PE 不高于 21.78 的交易日数量除以全部有数值的交易日",
+    "first": "2021-12-07",
+    "last": "2026-12-07",
+    "source_template": "https://wwwc.twse.com.tw/rwd/zh/afterTrading/BWIBBU?date=YYYYMM01&stockNo=2330&response=html",
+    "current_source": "https://wwwc.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=html",
+    "current_pe": 21.78,
+    "daily_ecdf_percent": 44.71947
+  }
+}
