@@ -1,0 +1,91 @@
+{
+  "mode": "finite_equity",
+  "currency": "CNY",
+  "amount_unit": "billion",
+  "price": 24.85,
+  "shares": 26.590798241,
+  "discount_rate": 0.09,
+  "years": [
+    20,
+    30
+  ],
+  "annual_cash": {
+    "谨慎": 42.48843346500657,
+    "基准": 53.84209758180329,
+    "乐观": 73.89320856214675
+  },
+  "evidence": {
+    "ticker": "601899",
+    "research_date": "2026-11-30",
+    "price_date": "2026-11-27",
+    "financial_period": "2026-01-01/2026-09-30",
+    "price_source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601899,day,2026-11-19,2026-11-27,15,",
+    "share_count_source": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671841.PDF",
+    "financial_source": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+    "volume_price_table": "2026 三季报第 7 页，产品销售表为内部销售抵销前口径；非控股公司的利润按基期未变处理。",
+    "sales": [
+      {
+        "name": "金锭",
+        "unit": "kg, RMB/g",
+        "sold": 40663,
+        "factor": 1e-06,
+        "price_25": 746.43,
+        "price_26": 995.77
+      },
+      {
+        "name": "金精矿",
+        "unit": "kg, RMB/g",
+        "sold": 26130,
+        "factor": 1e-06,
+        "price_25": 685.21,
+        "price_26": 903.25
+      },
+      {
+        "name": "铜精矿",
+        "unit": "t, RMB/t",
+        "sold": 547769,
+        "factor": 1e-09,
+        "price_25": 60878,
+        "price_26": 84545
+      },
+      {
+        "name": "电积铜",
+        "unit": "t, RMB/t",
+        "sold": 69930,
+        "factor": 1e-09,
+        "price_25": 67108,
+        "price_26": 91828
+      },
+      {
+        "name": "电解铜",
+        "unit": "t, RMB/t",
+        "sold": 87208,
+        "factor": 1e-09,
+        "price_25": 68545,
+        "price_26": 92327
+      }
+    ],
+    "price_cases": {
+      "谨慎": "2025 年前九月实现价",
+      "基准": "2025、2026 年前九月实现价的中点",
+      "乐观": "2026 年前九月实现价的 110%"
+    }
+  },
+  "notes": {
+    "share_unit": "十亿股，A、H 合计，股权估值均用 A 股 24.85 元作为每股价格基准。",
+    "parent_net_income_9m_billion": 57.525672087,
+    "tax_rate_proxy": 0.21469191247723923,
+    "parent_share_of_group_net_income_proxy": 0.7825476362881166,
+    "annualization": 1.3333333333333333,
+    "cash_conversion_proxy": 0.85,
+    "lower_cash_conversion_proxy": 0.75,
+    "aggregate_price_sensitivity": "全部五类产品实现价相对 2026 年前九月同幅调整，销量、成本、汇率和融资安排不变。",
+    "formula": "股东现金代理＝(九个月归母盈利＋Σ销量×(情景实现价－2026年前三季实现价)×单位换算×(1−有效税率)×归母占比)×4/3×现金转化率。",
+    "lifetime": "年末等额支付，第20年或第30年后无残值。未单独估入复垦支出、赤峰新增经营贡献与未开发资源。"
+  },
+  "primary_case": {
+    "years": 20,
+    "scenario": "基准"
+  },
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}

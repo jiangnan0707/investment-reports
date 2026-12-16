@@ -1,0 +1,25 @@
+{
+  "mode": "finite_equity",
+  "currency": "CNY",
+  "amount_unit": "亿元（股数以亿股计）",
+  "price": 24.75,
+  "shares": 265.90798241,
+  "discount_rate": 0.09,
+  "years": [
+    20,
+    30
+  ],
+  "annual_cash": {
+    "2025前三季实现价": 425,
+    "两年价格中点": 538,
+    "2026前三季实现价再升10%": 739
+  },
+  "market_date": "2026-12-01",
+  "financial_period": "2026-09-30",
+  "assumptions": "零残值、每年末等额归母现金。三档现金为上期价格情景取整输入，不代表预测。",
+  "sources": [
+    "https://qt.gtimg.cn/q=sh601899,hk02899",
+    "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF"
+  ],
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}

@@ -1,0 +1,167 @@
+{
+  "mode": "finite_equity",
+  "currency": "CNY",
+  "amount_unit": "billion",
+  "price": 23.73,
+  "shares": 26.590798241,
+  "discount_rate": 0.09,
+  "years": [
+    20,
+    30
+  ],
+  "annual_cash": {
+    "谨慎": 42.48843346500657,
+    "基准": 53.84209758180329,
+    "乐观": 73.89320856214675
+  },
+  "evidence": {
+    "ticker": "601899",
+    "research_date": "2026-11-22",
+    "price_date": "2026-11-20",
+    "financial_period": "2026-01-01/2026-09-30",
+    "price_source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601899,day,2026-11-19,2026-11-20,5,",
+    "share_count_source": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671841.PDF",
+    "financial_source": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+    "volume_price_table": "2026 三季报第 7 页，产品销售表为内部销售抵销前口径；非控股公司的利润按基期未变处理。",
+    "sales": [
+      {
+        "name": "金锭",
+        "unit": "kg, RMB/g",
+        "sold": 40663,
+        "factor": 1e-06,
+        "price_25": 746.43,
+        "price_26": 995.77
+      },
+      {
+        "name": "金精矿",
+        "unit": "kg, RMB/g",
+        "sold": 26130,
+        "factor": 1e-06,
+        "price_25": 685.21,
+        "price_26": 903.25
+      },
+      {
+        "name": "铜精矿",
+        "unit": "t, RMB/t",
+        "sold": 547769,
+        "factor": 1e-09,
+        "price_25": 60878,
+        "price_26": 84545
+      },
+      {
+        "name": "电积铜",
+        "unit": "t, RMB/t",
+        "sold": 69930,
+        "factor": 1e-09,
+        "price_25": 67108,
+        "price_26": 91828
+      },
+      {
+        "name": "电解铜",
+        "unit": "t, RMB/t",
+        "sold": 87208,
+        "factor": 1e-09,
+        "price_25": 68545,
+        "price_26": 92327
+      }
+    ],
+    "price_cases": {
+      "谨慎": "2025 年前九月实现价",
+      "基准": "2025、2026 年前九月实现价的中点",
+      "乐观": "2026 年前九月实现价的 110%"
+    }
+  },
+  "notes": {
+    "share_unit": "十亿股，A、H 合计，股权估值均用 A 股 23.73 元作为每股价格基准。",
+    "parent_net_income_9m_billion": 57.525672087,
+    "tax_rate_proxy": 0.21469191247723923,
+    "parent_share_of_group_net_income_proxy": 0.7825476362881166,
+    "annualization": 1.3333333333333333,
+    "cash_conversion_proxy": 0.85,
+    "lower_cash_conversion_proxy": 0.75,
+    "aggregate_price_sensitivity": "全部五类产品实现价相对 2026 年前九月同幅调整，销量、成本、汇率和融资安排不变。",
+    "formula": "股东现金代理＝(九个月归母盈利＋Σ销量×(情景实现价－2026年前三季实现价)×单位换算×(1−有效税率)×归母占比)×4/3×现金转化率。",
+    "lifetime": "年末等额支付，第20年或第30年后无残值。未单独估入复垦支出、赤峰新增经营贡献与未开发资源。"
+  },
+  "primary_case": {
+    "years": 20,
+    "scenario": "基准"
+  },
+  "valuation_model_input": {
+    "schema_version": "valuation.v1",
+    "mode": "standard",
+    "route": "sector_adaptive",
+    "units": {
+      "model_currency": "CNY",
+      "quote_currency": "CNY",
+      "amount_unit": "billion",
+      "fx_to_quote": 1.0
+    },
+    "market": {
+      "as_of": "2026-11-22",
+      "price_as_of": "2026-11-20",
+      "current_price": 23.73,
+      "diluted_shares": 26.590798241
+    },
+    "sector_dcf_unsuitable_reason": "Use finite 20-year nominal equity cash proxy for a group of depleting mines; no final perpetual value and no new-project NAV. Input share count uses period-end basic issued shares as a proxy for diluted shares. Credit to residual non-mining assets and future exploration is excluded.",
+    "primary_method_id": "finite_life_equity",
+    "methods": [
+      {
+        "id": "finite_life_equity",
+        "name": "20年等额归母现金代理现值",
+        "kind": "intrinsic",
+        "value_basis": "equity_value",
+        "value": 491.5000466948721,
+        "note": "Same base shareholder cash and 9% cost of equity as rollingSirius; no terminal value or debt deduction."
+      },
+      {
+        "id": "constant_pe",
+        "name": "当期滚动市盈率乘基准盈利",
+        "kind": "relative",
+        "value_basis": "per_share",
+        "value": 21.040841252780524,
+        "note": "Price-dependent multiple, 2025 full-year net profit 51.77733bn minus 2025 9M actual plus 2026 9M actual. Stress comparison, not independent market evidence."
+      }
+    ],
+    "reverse_multiple": {
+      "metric_name": "基准年度可分配股东现金代理（元/股）",
+      "metric_per_share": 2.0248394611480625
+    },
+    "scenarios": {
+      "horizon": 3,
+      "items": {
+        "bear": {
+          "probability": 0.25,
+          "exit_value": 16.527698387896685,
+          "dividends": [
+            0.6391449114076497,
+            0.6391449114076497,
+            0.6391449114076497
+          ]
+        },
+        "base": {
+          "probability": 0.5,
+          "exit_value": 20.94419296810872,
+          "dividends": [
+            0.8099357844592251,
+            0.8099357844592251,
+            0.8099357844592251
+          ]
+        },
+        "bull": {
+          "probability": 0.25,
+          "exit_value": 28.743932511302283,
+          "dividends": [
+            1.1115605916367235,
+            1.1115605916367235,
+            1.1115605916367235
+          ]
+        }
+      }
+    },
+    "margin_of_safety": {
+      "required": 0.2,
+      "high_conviction": 0.35
+    }
+  }
+}

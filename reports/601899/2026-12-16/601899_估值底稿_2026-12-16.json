@@ -1,0 +1,330 @@
+{
+  "schema_version": "valuation-thresholds.v1",
+  "mode": "finite_equity",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "price": 24.65,
+  "shares": 265.94698241,
+  "discount_rate": 0.09,
+  "years": [
+    20,
+    30
+  ],
+  "annual_cash": {
+    "上年同期售价": 424.88433465006574,
+    "两期售价中点": 538.4209758180328,
+    "本年前三季售价": 651.957616986,
+    "本年前三季售价加一成": 738.9320856214676
+  },
+  "research_date": "2026-12-16",
+  "close_date": "2026-12-16",
+  "financial_period": "2026-01-01/2026-09-30",
+  "share_unit": "亿股",
+  "price_unit": "人民币元/股",
+  "sources": {
+    "三季报": "../Filings/601899_2026年_三季报_2026-10-24.pdf",
+    "2025年报": "../Filings/601899_2025年_年报_2026-03-21.pdf",
+    "上交所日线": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/601899?select=date,open,high,low,close,volume&begin=4478&end=4487",
+    "H股日线": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=hk02899,day,2026-12-09,2026-12-16,10",
+    "人民币中间价": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+    "估值序列": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&columns=TRADE_DATE%2CPE_TTM%2CPB_MRQ&filter=%28SECURITY_CODE%3D%22601899%22%29%28TRADE_DATE%3E%3D%272021-12-16%27%29%28TRADE_DATE%3C%3D%272026-12-16%27%29&pageSize=500&sortTypes=-1&sortColumns=TRADE_DATE&source=WEB&client=WEB&pageNumber=1",
+    "11月股本": "../Filings/02899_2026-11-30_证券变动月报表.pdf",
+    "期权条款": "../Filings/601899_2026-12-03_股票期权第二个行权期自主行权实施公告.pdf",
+    "行权及库存": [
+      "../Filings/02899_2026-12-10_翌日披露报表.pdf",
+      "../Filings/02899_2026-12-11_翌日披露报表.pdf",
+      "../Filings/02899_2026-12-14_翌日披露报表.pdf",
+      "../Filings/02899_2026-12-15_翌日披露报表.pdf"
+    ],
+    "Au99.99": [
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-07-01&end_date=2026-07-31&inst_ids=Au99.99&p=1",
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-08-01&end_date=2026-08-31&inst_ids=Au99.99&p=1",
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-09-01&end_date=2026-09-30&inst_ids=Au99.99&p=1",
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-10-01&end_date=2026-10-31&inst_ids=Au99.99&p=1",
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-11-01&end_date=2026-11-30&inst_ids=Au99.99&p=1",
+      "https://www.sge.com.cn/sjzx/quotation_daily_new?start_date=2026-12-01&end_date=2026-12-16&inst_ids=Au99.99&p=1"
+    ]
+  },
+  "capital": {
+    "as_of": "2026-12-15",
+    "A_issued": 20605693140,
+    "H_issued_at_2026_11_30": 5989005101,
+    "A_treasury": 41049770,
+    "A_issue_by_exercise": [
+      1700000,
+      2000000,
+      200000
+    ],
+    "second_period_available_before_exercise": 13100000,
+    "second_period_balance_by_subtraction": 9200000,
+    "potential_H_from_convertibles_at_November": [
+      836031904,
+      189723618
+    ],
+    "basis": "A 股价乘两地含库存已发行股数。H 股取 11 月末数，后续已核变动均为 A 股。仅纳入已发行股份，不模拟未来行权、转股、库存转让和对应现金。"
+  },
+  "financial_inputs_CNY_100m": {
+    "2025_parent": 517.77327785,
+    "2025_9M_parent": 378.63620974,
+    "2026_9M_parent": 575.25672087,
+    "2026_9M_pretax": 936.07543261,
+    "2026_9M_tax": 200.96782485,
+    "2026_9M_net": 735.10760776,
+    "2026_9M_CFO": 842.76321162,
+    "2026_9M_purchases_long_lived_assets": 189.6961785,
+    "2026_Q3_equity_parent": 2124.73843949,
+    "2026_Q3_other_equity": 38.98960381
+  },
+  "products": [
+    {
+      "name": "金锭",
+      "unit": "kg, RMB/g",
+      "sold": 40663,
+      "factor": 1e-05,
+      "price_25": 746.43,
+      "price_26": 995.77,
+      "unit_cost_26": 356.96
+    },
+    {
+      "name": "金精矿",
+      "unit": "kg, RMB/g",
+      "sold": 26130,
+      "factor": 1e-05,
+      "price_25": 685.21,
+      "price_26": 903.25,
+      "unit_cost_26": 207.6
+    },
+    {
+      "name": "铜精矿",
+      "unit": "t, RMB/t",
+      "sold": 547769,
+      "factor": 1e-08,
+      "price_25": 60878,
+      "price_26": 84545,
+      "unit_cost_26": 25075
+    },
+    {
+      "name": "电积铜",
+      "unit": "t, RMB/t",
+      "sold": 69930,
+      "factor": 1e-08,
+      "price_25": 67108,
+      "price_26": 91828,
+      "unit_cost_26": 37904
+    },
+    {
+      "name": "电解铜",
+      "unit": "t, RMB/t",
+      "sold": 87208,
+      "factor": 1e-08,
+      "price_25": 68545,
+      "price_26": 92327,
+      "unit_cost_26": 38870
+    }
+  ],
+  "prices_by_case_in_product_order": {
+    "上年同期售价": [
+      746.43,
+      685.21,
+      60878,
+      67108,
+      68545
+    ],
+    "两期售价中点": [
+      871.0999999999999,
+      794.23,
+      72711.5,
+      79468.0,
+      80436.0
+    ],
+    "本年前三季售价": [
+      995.77,
+      903.25,
+      84545,
+      91828,
+      92327
+    ],
+    "本年前三季售价加一成": [
+      1095.347,
+      993.575,
+      92999.50000000001,
+      101010.8,
+      101559.70000000001
+    ]
+  },
+  "annual_parent_earnings_100m": {
+    "上年同期售价": 499.8639231177244,
+    "两期售价中点": 633.4364421388622,
+    "本年前三季售价": 767.00896116,
+    "本年前三季售价加一成": 869.3318654370208
+  },
+  "formula": "三季报第7页，销量乘售价变动再乘 factor 折为亿元。归母盈利代理＝[前三季归母＋五项税前变动合计×(1−所得税/利润总额)×归母/合并净利润]×4/3，乘现金转化假设即年末等额归母现金。产品表未抵销内部交易且不含非控股企业。按人民币计算，销量、汇率、单位销售成本和其他业务固定。",
+  "assumptions": {
+    "cash_conversion": 0.85,
+    "sensitivity_conversion": 0.75,
+    "basis": "两期实现价中点仅作正常化压力测试。9% 为人民币名义股权要求回报，20/30 年取组合经营期情景，期末残值为零。年度利润到股东现金的折减概括净维持投入、复垦及营运资金等，未逐矿预测，未另计赤峰、新增矿量、储量发现和融资安排。"
+  },
+  "checks": {
+    "model": {
+      "mode": "finite_equity",
+      "currency": "CNY",
+      "amount_unit": "亿元",
+      "equity_value": 6555.593116406499,
+      "terminal_value": 0,
+      "lifetimes": [
+        {
+          "years": 20,
+          "annuity_factor": 9.12854566908592,
+          "required_annual_equity_cash": 718.1421174905441,
+          "per_share_by_case": {
+            "上年同期售价": 14.584019783886333,
+            "两期售价中点": 18.481128916783334,
+            "本年前三季售价": 22.37823804968033,
+            "本年前三季售价加一成": 25.36360905027828
+          }
+        },
+        {
+          "years": 30,
+          "annuity_factor": 10.273654043021741,
+          "required_annual_equity_cash": 638.0975151542414,
+          "per_share_by_case": {
+            "上年同期售价": 16.413476937913607,
+            "两期售价中点": 20.799449517847396,
+            "本年前三季售价": 25.18542209778119,
+            "本年前三季售价加一成": 28.545285756466726
+          }
+        }
+      ]
+    },
+    "annual_cash_20y_by_rate": {
+      "0.07": 618.8016142399566,
+      "0.09": 718.1421174905439,
+      "0.11": 823.2227807001555
+    },
+    "required_earnings_at_85pct": 844.8730794006402,
+    "required_price_change_vs_2026_9M": 0.0760964700824335,
+    "mid_cash_at_75pct": 475.0773316041466,
+    "conversion_needed_at_9M": 0.9362890837734787
+  },
+  "five_year_history": {
+    "from": "2021-12-16",
+    "to": "2026-12-16",
+    "n": 1212,
+    "query_pages": [
+      1,
+      2,
+      3
+    ],
+    "fields": [
+      "latest",
+      "min",
+      "median",
+      "max",
+      "count_at_or_below_latest"
+    ],
+    "PE_TTM": [
+      9.17644193,
+      8.54977528,
+      15.517179225,
+      25.36009565,
+      13
+    ],
+    "PB_MRQ": [
+      3.14304053,
+      2.42583014,
+      3.45849642,
+      6.28110911,
+      298
+    ]
+  },
+  "gold_stress_not_in_annual_cash": {
+    "calendar_months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "last_day": "2026-12-16",
+    "Au99.99_daily_close_sums": [
+      20431.5,
+      20024.08,
+      19679.73,
+      15026.06,
+      17309.3,
+      9543.02
+    ],
+    "days": [
+      23,
+      21,
+      21,
+      17,
+      21,
+      12
+    ],
+    "pages": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "delta_CNY_per_g": -87.59101538461539,
+    "Q3_ingot_kg": 13239,
+    "Q3_realized": 916.39,
+    "Q3_unit_cost": 376.99,
+    "assumption": "国内现货收盘价算术均值的变动同额传递至金锭单价，成本固定，独立于年度模型。",
+    "stressed_gross_per_g": 451.8089846153846,
+    "same_volume_change_CNY_100m": -11.596174526769232,
+    "kg_to_hold_gross_profit": 15805.60998821013
+  },
+  "buyback_ledger": {
+    "periods": [
+      "2026-11-30累计",
+      "12-01",
+      "12-04",
+      "12-07",
+      "12-09按12-10重报",
+      "12-11",
+      "12-15"
+    ],
+    "shares": [
+      30711978,
+      800000,
+      600000,
+      1000000,
+      1400000,
+      500000,
+      1500000
+    ],
+    "paid_CNY": [
+      726346496.7,
+      19576830,
+      14424622,
+      24270000,
+      34359195,
+      12233000,
+      36951738
+    ],
+    "sources": [
+      "../Filings/601899_2026-12-02_A股回购进展公告.pdf",
+      "../Filings/02899_2026-12-01_翌日披露报表_A股回购.pdf",
+      "../Filings/02899_2026-12-04_翌日披露报表_A股回购.pdf",
+      "../Filings/02899_2026-12-07_翌日披露报表_A股回购.pdf",
+      "../Filings/02899_2026-12-10_翌日披露报表.pdf",
+      "../Filings/02899_2026-12-11_翌日披露报表.pdf",
+      "../Filings/02899_2026-12-15_翌日披露报表.pdf"
+    ]
+  },
+  "market": {
+    "A_price_CNY": 24.65,
+    "A_quote_at": "2026-12-16T16:08:14+08:00",
+    "H_price_HKD": 24.48,
+    "H_quote_at": "2026-12-16T16:08:31+08:00",
+    "CNY_per_HKD_central_parity": 0.85603,
+    "AH_premium": 0.17629574249085245,
+    "equity_two_prices_100m": 6334.336174371891
+  }
+}
