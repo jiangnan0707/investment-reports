@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-16T15:36:22+08:00"><meta name="report-schema" content="research.v2"><title>TransMedics 2026-12-16 · 移动版 · 投资研究档案</title>
+<style>
+  .main-content { min-width:0; overflow-wrap:anywhere; }
+  .report-brief p { margin-bottom: 8px; }
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+.main-content {width:100%}
+.card {scroll-margin-top:16px}
+.card p {margin:.65em 0}
+.card a {color:#245b43;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.table-wrap {overflow-x:auto;max-width:100%;margin:18px 0}
+.table-wrap table {margin:0}
+.table-wrap th {white-space:normal;text-align:left}
+.table-wrap td {vertical-align:top}
+.data-svg {display:block;width:100%;height:auto;font-size:16px;font-variant-numeric:tabular-nums}
+.chart-source {font-size:12px;color:var(--text-muted);line-height:1.65}
+.summary-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.evidence {border:1px solid var(--border);border-radius:6px;padding:12px 16px}
+.evidence summary,.mobile-toc summary {cursor:pointer;font-weight:650;color:var(--accent)}
+pre {max-height:22em;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.market-mobile-summary {padding:14px 18px;background:#eff7f1;border-left:3px solid var(--accent)}
+.mobile-toc {display:none}
+@media(max-width:900px) {.main-content{width:100%}.sidebar{display:none}.mobile-toc{display:block}.mobile-toc a{display:block;margin:.4em 0}}
+@media(max-width:768px) {.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.table-wrap table{display:table;min-width:480px}.data-svg{font-size:17px}.chart{padding:12px 8px}.two-col{grid-template-columns:1fr}}
+@media print {.mobile-toc{display:none}.table-wrap{overflow:visible}.table-wrap table{min-width:0}}
+
+header {padding:40px 24px 35px;margin:0}
+header .meta {opacity:.86;font-variant-numeric:tabular-nums}
+header .subtitle {opacity:1;font-size:19px;line-height:1.55}
+header h1 {letter-spacing:.01em}
+.container {padding-top:28px}
+.main-content {min-width:0;max-width:100%}
+.sidebar {width:275px;padding:23px 17px}
+.sidebar-group-title {color:#536857}
+.card p {margin:.85em 0}
+.card strong {color:#1a4733}
+.card h3 {line-height:1.55}
+.card h3:not(h2 + h3) {margin-top:26px}
+.card .chart-source,.summary-item .label {color:#516455}
+.card .chart-source {font-size:12.5px;line-height:1.75}
+.card .chart-source a,.brief-links a {text-decoration:underline;text-decoration-color:#acc9b9}
+.report-brief {border-left:4px solid var(--accent);padding:16px 22px;background:#f1f8f3}
+.report-brief p {margin:0 0 9px}
+.report-brief .brief-judgment {font-size:19px;line-height:1.6;font-weight:700;color:#123d2d}
+.brief-risk {color:#77502f}
+.brief-links {display:flex;flex-wrap:wrap;gap:3px 15px;font-size:12.5px}
+.summary-item .label {font-size:12px}
+.table-wrap {border-radius:6px}
+.table-wrap td:first-child {font-weight:600;color:#204534}
+.table-wrap tr td,.table-wrap th {word-break:normal;overflow-wrap:break-word}
+#policy .table-wrap td:first-child,#market-expectations .table-wrap td:first-child,#conclusion td:first-child {min-width:100px}
+#valuation .table-wrap td,#financials .table-wrap td {font-variant-numeric:tabular-nums}
+.chart {overflow:auto}
+.chart .data-svg {max-width:760px;margin:auto}
+@media (max-width:900px){.container{padding-top:16px}.mobile-toc{padding:12px 17px}.mobile-toc a{margin:0;padding:9px 0;border-bottom:1px solid var(--border-light);text-decoration:none}.page-layout{display:block}}
+@media (max-width:768px){header{padding:28px 15px 26px}header .subtitle{font-size:16px}header .meta{font-size:12px}.report-brief{padding:14px}.report-brief .brief-judgment{font-size:16.5px}.card h2{margin-bottom:16px}.chart .data-svg{min-width:430px;font-size:17px}.table-wrap.narrow table{min-width:310px}.table-wrap:not(.narrow)::before{content:"左右滑动查看全表";display:block;color:#536857;font-size:11px;margin-bottom:4px}.summary-grid{gap:8px}.summary-item .value{font-size:19px}.summary-item{padding:10px 6px}.chart-source{line-height:1.7}.market-mobile-summary{padding:12px}.chart{padding:12px 9px}.chart-legend{flex-wrap:wrap}}
+@media print{.table-wrap::before{display:none!important}.chart .data-svg{min-width:0}.mobile-toc{display:none}.table-wrap{overflow:visible}.table-wrap table{min-width:0}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=ecf28f77a3">
+</head><body class="research compact"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/tmdx/index.html">披露资料</a><a href="index.html">PC 完整版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20TransMedics%EF%BC%88TMDX%EF%BC%89%20%7C%202026-12-16&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ATransMedics%EF%BC%88TMDX%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-16%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">TMDX <span>·</span> 2026-12-16 <span>·</span> 移动精简版</div><h1>TransMedics</h1></header><main class="mobile-report"><section><h2>研究速读</h2><div aria-label="研究速读" class="report-brief">
+<p class="brief-judgment">公开预测指向四季度收入接近公司指引中点，但要支撑现价，常规肝移植增长还得带来更高的现金回报。</p>
+<p class="brief-change">12 月 15 日收盘回落至 93.89 美元，Canaccord 的目标价仍为 122 美元，未见新的病例预测支持再次上调。</p>
+<p class="brief-metric" data-metric-ref="q4-comparison">按汇总预测倒算，四季度合并收入约为 2.001 亿美元，比公司指引隐含中点低 203 万美元。</p>
+<p class="brief-risk">如果新增收入主要来自包机和运输，或总部工程付款碰上医院回款延迟，收入达标也可能伴随融资压力。</p>
+<div class="brief-links"><a class="brief-source" href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">[1] 公司业绩公告</a><a class="brief-source" href="https://stockanalysis.com/stocks/tmdx/forecast/">[2] 盈利预测汇总</a><a class="brief-source" href="https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm">[3] SEC 季报</a><a class="brief-source" href="https://canaccordgenuity.bluematrix.com/charts/large/TMDX.US.png">[4] Canaccord 评级图</a><a class="brief-source" href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-15">[5] 交易所收盘</a></div></div></section><section aria-labelledby="key-data"><h2 id="key-data">关键数字</h2><div class="key-numbers"><div><span>12/15 收盘 · 美元/股</span><strong>93.89</strong></div><div><span>基本股权市值 · 美元</span><strong>32.61 亿</strong></div><div><span>市价 ÷ 近四季稀释每股收益之和</span><strong>25.44×</strong></div><div><span>第三季度收入 · 美元</span><strong>2.03 亿</strong></div><div><span>2025 年美国 OCS 移植</span><strong>5,139 例</strong></div><div><span>前三季度自由现金流 · 美元</span><strong>2,570 万</strong></div></div></section><section><h2>核心图表</h2><figure class="mobile-chart"><figcaption>收入</figcaption><div class="measure-chart"><div class="measure-row"><span>2025 Q3</span><div class="measure-track " aria-hidden="true"><i class="" style="left:0.00%;width:70.85%"></i></div><strong>143.823</strong></div><div class="measure-row"><span>2026 Q3</span><div class="measure-track " aria-hidden="true"><i class="" style="left:0.00%;width:100.00%"></i></div><strong>203.005</strong></div></div></figure><figure class="mobile-chart"><figcaption>2022–2025 年美国 OCS 年度移植例数（例）</figcaption><figure class="chart">
+<figcaption class="chart-title">2022–2025 年美国 OCS 年度移植例数（例）</figcaption>
+<svg class="data-svg" role="img" viewbox="0 0 640 255"><title id="chart-title-1">2022–2025 年美国 OCS 年度移植例数</title><desc id="chart-desc-1">完成例数依次为 986、2,356、3,735 和 5,139 例。</desc>
+<g fill="var(--text-muted)"><line stroke="var(--border-light)" x1="60" x2="608" y1="216.00" y2="216.00"></line><text text-anchor="end" x="52" y="221.00">0</text><line stroke="var(--border-light)" x1="60" x2="608" y1="154.67" y2="154.67"></line><text text-anchor="end" x="52" y="159.67">2,000</text><line stroke="var(--border-light)" x1="60" x2="608" y1="93.33" y2="93.33"></line><text text-anchor="end" x="52" y="98.33">4,000</text><line stroke="var(--border-light)" x1="60" x2="608" y1="32.00" y2="32.00"></line><text text-anchor="end" x="52" y="37.00">6,000</text></g>
+<polyline fill="none" points="60.00,185.76 242.50,143.75 425.50,101.46 608.00,58.40" stroke="var(--accent)" stroke-linejoin="round" stroke-width="3"></polyline>
+<g fill="var(--text-muted)"><circle cx="60.00" cy="185.76" fill="var(--accent)" r="4.2"><title>2022-12-31 · 986</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="start" x="60.00" y="173.76">986</text><text text-anchor="start" x="60.00" y="245">2022</text><circle cx="242.50" cy="143.75" fill="var(--accent)" r="4.2"><title>2023-12-31 · 2,356</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="middle" x="242.50" y="131.75">2,356</text><text text-anchor="middle" x="242.50" y="245">2023</text><circle cx="425.50" cy="101.46" fill="var(--accent)" r="4.2"><title>2024-12-31 · 3,735</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="middle" x="425.50" y="89.46">3,735</text><text text-anchor="middle" x="425.50" y="245">2024</text><circle cx="608.00" cy="58.40" fill="var(--accent)" r="4.2"><title>2025-12-31 · 5,139</title></circle><text fill="var(--accent)" font-weight="700" text-anchor="end" x="608.00" y="46.40">5,139</text><text text-anchor="end" x="608.00" y="245">2025</text></g>
+</svg><p class="chart-source"><a href="https://investors.transmedics.com/static-files/e36cdd38-8ec5-4324-aa2b-726daf96580d#page=12">公司经营数据演示 · 第 12 页</a> · <a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a></p>
+</figure></figure></section><section><h2>市场预期发生了什么变化</h2><p class="market-mobile-summary">12 月 15 日的评级汇总显示 Canaccord 维持 122 美元，最近一次调价仍是 12 月 9 日。按全年市场预测倒算，四季度合并收入约 2.00 亿美元，接近公司指引中点。反面证据是 Stifel 按航班估计的核心收入约 1.90 亿美元，但航班覆盖不全。下一次核对美国常规肝 OCS 例数、剔除 PAD 包机后收入能否达到 1.925–2.025 亿美元，以及服务毛利率。犹他大学仍处采购公示期，器官获取组织的分层结果也未带来可确认订单。<a href="https://canaccordgenuity.bluematrix.com/charts/large/TMDX.US.png">机构原图</a> · <a href="https://stockanalysis.com/stocks/tmdx/forecast/">市场预测</a> · <a href="https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978">Stifel 报道</a> · <a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">公司指引</a></p></section><section><h2>估值复算</h2><p class="valuation-replay">模型输入价格 <span data-valuation="price">93.8900</span> USD/股 · 所需稳态企业自由现金流 <span data-valuation="required_steady_fcff">394.2667</span> 百万 USD</p></section><section><h2>资料与出处</h2><ul class="source-list"><li><a href="https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm">SEC · 三季度 10-Q</a></li><li><a href="https://www.sec.gov/edgar/browse/?CIK=0001756262&amp;owner=include">EDGAR 发行人清单</a></li><li><a href="https://investors.transmedics.com/sec-filings">公司申报清单</a></li><li><a href="https://investors.transmedics.com/news-releases/">公司新闻</a></li><li><a href="https://investors.transmedics.com/investor-calendar/">公司会议日历</a></li><li><a href="https://api.nasdaq.com/api/quote/TMDX/historical?assetclass=stocks&amp;fromdate=2026-12-03&amp;todate=2026-12-15">Nasdaq 常规收盘</a></li><li><a href="../../../reports/tmdx/2026-12-16/TMDX_%E4%BC%B0%E5%80%BC%E5%BA%95%E7%A8%BF_2026-12-16.json">估值底稿与复算输入</a></li><li><a href="https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results">[1] 公司业绩公告</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm">Q3 季报</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm">2025 年报</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2025_8-K_Ex99.1_Earnings_2026-02-24.htm">2025 全年业绩附件</a></li><li><a href="../../../sources/tmdx/Filings/Nasdaq_TMDX_%E5%B8%B8%E8%A7%84%E6%94%B6%E7%9B%98_2026-12-15.json">交易所日线存档</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_Q3-2026_8-K_Ex99.1_Earnings_2026-11-05.htm">8-K 业绩附件</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-Q2_10-Q_2026-08-04.htm">Q2 季报</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_2025-Q3_10-Q_2025-10-29.htm">上年同期季报</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-11-09_Form144_%E9%98%85%E8%AF%BB%E7%89%88.html">董事 11/9 Form 144</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_2026-11-12_Form4_%E9%98%85%E8%AF%BB%E7%89%88.html">董事 11/12 Form 4</a></li><li><a href="../../../sources/tmdx/Filings/LifeCenter_Northwest_%E5%88%86%E5%B1%82%E5%A3%B0%E6%98%8E_2026-12-11.json">声明存档</a></li><li><a href="../../../sources/tmdx/Filings/CMS_QSO-27-01-OPO_Revised_2026-12-11.pdf">CMS 12/11 备忘录存档</a></li><li><a href="../../../sources/tmdx/Filings/TMDX_CMS3409P_%E6%84%8F%E8%A7%81%E5%87%BD_2026-03-31.pdf">公司规则意见存档</a></li><li><a href="../../../sources/tmdx/Filings/Gosar_%E8%87%B4CMS_TransMedics%E7%9B%91%E7%9D%A3%E5%87%BD_2026-10-28.pdf">Gosar 署名函存档</a></li><li><a href="../../../sources/tmdx/Filings/FDA_TransMedics_%E5%99%A8%E6%A2%B0%E5%8F%AC%E5%9B%9E%E6%98%8E%E7%BB%86_2026-12-16.json">12/16 查询存档</a></li><li><a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E5%85%AC%E5%8F%B8%E7%89%B9%E5%AE%9A%E7%A0%94%E7%A9%B6%E6%8A%AB%E9%9C%B2_2026-12-15.htm">Canaccord 估值方法存档</a></li><li><a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E8%AF%84%E7%BA%A7%E5%8E%86%E5%8F%B2%E5%9B%BE_2026-12-16.png">截至 12/15 的原图</a></li><li><a href="../../../sources/tmdx/Filings/Utah_Sole_Source_SS12112026KIF_2026-12-11.html">采购公示原件</a></li><li><a href="../../../sources/tmdx/Filings/CMS_3409_F_2026-11-03.pdf">CMS 最终规则存档</a></li><li><a href="../../../sources/tmdx/Filings/FDA_TransMedics_%E5%8F%AC%E5%9B%9E%E5%85%AC%E5%BC%80%E8%AE%B0%E5%BD%95_2026-12-09.json">FDA 12/9 查询存档</a></li><li><a href="../../../sources/tmdx/Filings/Canaccord_TMDX_%E8%AF%84%E7%BA%A7%E5%8E%86%E5%8F%B2%E5%9B%BE_2026-12-15.png">Canaccord 原始评级历史图</a></li><li><a href="../../../sources/tmdx/SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm">2024 年报</a></li></ul><a href="../../../sources/tmdx/index.html">披露资料</a></section><a class="read-complete" href="index.html">查看完整报告 <span aria-hidden="true">→</span></a></main><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20TransMedics%EF%BC%88TMDX%EF%BC%89%20%7C%202026-12-16&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9ATransMedics%EF%BC%88TMDX%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-16%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
