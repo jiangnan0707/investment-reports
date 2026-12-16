@@ -1,0 +1,467 @@
+{
+  "schema_version": "valuation-thresholds.v1",
+  "mode": "enterprise",
+  "ticker": "DASH",
+  "currency": "USD",
+  "amount_unit": "亿元",
+  "share_unit": "亿股",
+  "price": 167.88,
+  "shares": 4.36002349,
+  "net_debt": -40.49,
+  "cash_flows": [
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 170.61,
+    "2026Q3x4": 184.64
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "research_cutoff": "2026-12-16T15:32:33+08:00",
+  "quotation_date": "2026-12-15",
+  "close_session": "2026-12-15T16:00:00-05:00",
+  "fiscal_period_end": "2026-09-30",
+  "share_count_date": "2026-11-15",
+  "share_counts_in_individual_shares": {
+    "A": 412052719,
+    "B": 23949630,
+    "C": 0,
+    "definition": "12月14日 Form S-4、Security Ownership of Certain Beneficial Owners and Management/ DoorDash，11月15日已发行在外股数。A 与 B 经济权益按每股同价估算。无潜在交易发行股、未归属股权激励和可转换票据潜在股数。"
+  },
+  "sources": {
+    "DASH 日线": "https://stockanalysis.com/stocks/dash/history/",
+    "DASH 历史价格核对": "https://finance.yahoo.com/quote/DASH/history/",
+    "2026年12月14日 Form S-4": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/ny20084575x1_s4.htm",
+    "DoorDash 2026 Q3 10-Q": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+    "DoorDash 2025 10-K": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
+    "DoorDash 2026 Q3 公司业绩公告": "https://s22.q4cdn.com/280253921/files/content_files/Q3-2026-Earnings-Press-Release.pdf",
+    "Uber 10-Q": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm",
+    "Uber FY2025": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+    "Uber 价格": "https://stockanalysis.com/stocks/uber/history/",
+    "行情交叉核对": "https://qt.gtimg.cn/q=usDASH,usCART,usUBER",
+    "CART 日线": "https://stockanalysis.com/stocks/cart/history/",
+    "DoorDash 2026 Q2 10-Q": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000050/dash-20260630.htm",
+    "DoorDash 2025 10-K/A": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000035/dash-20251231.htm",
+    "DoorDash IR": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Third-Quarter-2026-Financial-Results/default.aspx",
+    "美国财政部": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "SEC 交易文件接收时间": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm"
+  },
+  "basis": [
+    "金额为亿美元，股数为亿股，每股美元。字段名另标单位时从其标示。各期于年末折现。",
+    "独立公司的假设，不计尚未交割的现金对价、股份、协同、提贷和目标公司资产。股权激励按持续性经济成本对待。经营租赁计在经营成本中。",
+    "10% 为名义美元资本成本假设，用美国十年期收益率 4.84% 加约 5.16 个百分点作为风险情景，3% 为成熟期名义增长假设。",
+    "五年现金路径固定以区分价格变动和假设变化。另一组情景从首年 15 亿美元起让现金流率逐年等差改善，求解同一企业价值所需第六年现金流率。"
+  ],
+  "net_claims_2026Q3": {
+    "convertible_notes_book": 27.28,
+    "redeemable_noncontrolling_interest": 0.1,
+    "cash_equivalents": 50.53,
+    "short_term_investments": 9.29,
+    "long_term_investments": 8.05,
+    "excluded_restricted_cash": 3.01,
+    "excluded_processor_funds": 6.6,
+    "note": "现金及投资先按全额可用处理。营业所需最低现金未单列，另测保留10亿美元的影响。"
+  },
+  "periods": [
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "quarterly": {
+    "revenue": [
+      39.55,
+      40.36,
+      44.54,
+      46.16
+    ],
+    "marketplace_gov": [
+      296.83,
+      316.04,
+      330.78,
+      339.41
+    ],
+    "net_income_to_common": [
+      2.13,
+      1.84,
+      2,
+      4.66
+    ],
+    "adjusted_ebitda": [
+      7.8,
+      7.54,
+      9.14,
+      10.6
+    ],
+    "company_free_cash_flow": [
+      2.54,
+      4.2,
+      7.42,
+      7.87
+    ]
+  },
+  "ttm": {
+    "revenue": 170.61,
+    "marketplace_gov": 1283.06,
+    "net_income_to_common": 10.63,
+    "adjusted_ebitda": 35.08,
+    "company_free_cash_flow": 22.03,
+    "operating_cash_flow": 29.53,
+    "cash_ppe": 2.62,
+    "capitalized_software": 4.88
+  },
+  "q3_operating_cash_bridge": {
+    "2025": {
+      "total_orders_100m": 7.76,
+      "operating_profit": 2.58,
+      "reported_cfo": 8.71,
+      "ppe": 0.63,
+      "software": 0.85,
+      "operating_changes_9m_million": [
+        74,
+        -162,
+        -195,
+        -193,
+        -60,
+        496,
+        -87,
+        -39
+      ],
+      "operating_changes_6m_million": [
+        128,
+        -90,
+        -47,
+        -142,
+        25,
+        10,
+        -58,
+        -43
+      ],
+      "net_operating_changes_q3": 0.51,
+      "cfo_before_changes": 8.2,
+      "op_per_order_usd": 0.332474,
+      "fcf_per_order_usd": 0.931701
+    },
+    "2026": {
+      "total_orders_100m": 9.93,
+      "operating_profit": 4.42,
+      "reported_cfo": 9.94,
+      "ppe": 0.9,
+      "software": 1.17,
+      "operating_changes_9m_million": [
+        -79,
+        -134,
+        -47,
+        -66,
+        -57,
+        320,
+        -122,
+        -38
+      ],
+      "operating_changes_6m_million": [
+        68,
+        -12,
+        16,
+        -68,
+        -99,
+        84,
+        -79,
+        -23
+      ],
+      "net_operating_changes_q3": -1.1,
+      "cfo_before_changes": 11.04,
+      "op_per_order_usd": 0.445116,
+      "fcf_per_order_usd": 0.792548
+    }
+  },
+  "cash_bridge_row_order": "两期10-Q现金流表顺序，百万美元。支付机构款、应收、预付及其他流动资产、其他资产、应付、应计及其他流动负债、租赁付款、其他负债。",
+  "merger_spread": [
+    {
+      "date": "2026-12-08",
+      "dash": 174.04,
+      "cart": 56.51,
+      "cash_option": 65,
+      "stock_option": 58.686288,
+      "mixed_option": 63.421572,
+      "discount": 0.108978251
+    },
+    {
+      "date": "2026-12-09",
+      "dash": 172.51,
+      "cart": 56.67,
+      "cash_option": 65,
+      "stock_option": 58.170372,
+      "mixed_option": 63.292593,
+      "discount": 0.104634566
+    },
+    {
+      "date": "2026-12-10",
+      "dash": 166.38,
+      "cart": 56.36,
+      "cash_option": 65,
+      "stock_option": 56.103336,
+      "mixed_option": 62.775834,
+      "discount": 0.10220229
+    },
+    {
+      "date": "2026-12-11",
+      "dash": 172.37,
+      "cart": 56.6,
+      "cash_option": 65,
+      "stock_option": 58.123164,
+      "mixed_option": 63.280791,
+      "discount": 0.105573759
+    },
+    {
+      "date": "2026-12-14",
+      "dash": 172.4,
+      "cart": 56.44,
+      "cash_option": 65,
+      "stock_option": 58.13328,
+      "mixed_option": 63.28332,
+      "discount": 0.108137816
+    },
+    {
+      "date": "2026-12-15",
+      "dash": 167.88,
+      "cart": 56.0,
+      "cash_option": 65,
+      "stock_option": 56.609136,
+      "mixed_option": 62.902284,
+      "discount": 0.10973026
+    }
+  ],
+  "pro_forma_9m_2026": {
+    "source": "S-4 第 121–122 页、注 4 和注 5。现金余额按 9 月底。损益及股数按前九个月。",
+    "standalone_net_income": 8.5,
+    "standalone_diluted_shares": 4.40658,
+    "incremental_equity_awards_diluted": 0.05575,
+    "cash": {
+      "net_income": 0.46,
+      "diluted_shares": 4.46233,
+      "ending_cash": 26.3,
+      "gross_borrowings": 130,
+      "financing_costs": 1,
+      "cash_uses_including_transaction_fees": 160.23,
+      "utilized_existing_cash": 31.23,
+      "net_interest_expense_adjustment": -5.86,
+      "additional_net_income_to_match_eps": 8.147538
+    },
+    "max_stock": {
+      "net_income": 0.83,
+      "diluted_shares": 4.6617,
+      "ending_cash": 56.57,
+      "gross_borrowings": 121.8,
+      "financing_costs": 0.96,
+      "cash_uses_including_transaction_fees": 121.8,
+      "utilized_existing_cash": 0.96,
+      "net_interest_expense_adjustment": -5.49,
+      "additional_net_income_to_match_eps": 8.1621095
+    }
+  },
+  "benchmarks": {
+    "DASH_year_end_retrospective_PE": {
+      "2024": [
+        167.75,
+        4.19677,
+        1.23
+      ],
+      "2025": [
+        226.48,
+        4.34247,
+        9.35
+      ]
+    },
+    "order": "股价、股数、财年归母净利。采用后来公布的实绩回看。",
+    "UBER": {
+      "price": 57.61,
+      "shares": 20.4189807,
+      "as_of": "2026-10-30",
+      "net_income_TTM": 34.65,
+      "bridge": "100.53 − 97.57 + 31.69",
+      "as_of_price": "2026-12-15"
+    }
+  },
+  "year6_fcff_by_discount": {
+    "9%": 55.1661988,
+    "10%": 67.6752333,
+    "11%": 81.2753791
+  },
+  "year6_if_operating_cash_10": 68.8025903,
+  "prior_date_bridge": {
+    "prior_close_2026_12_14": 172.4,
+    "prior_shares": 4.36002349,
+    "prior_net_debt": -40.59,
+    "prior_required_fcff": 69.8856767,
+    "new_price_prior_net_debt": 67.6639597
+  },
+  "smooth_margin_scenarios": [
+    {
+      "revenue_growth": 0.12,
+      "revenue": [
+        191.0832,
+        214.013184,
+        239.6947661,
+        268.458138,
+        300.6731146,
+        336.7538883
+      ],
+      "fcff_margin": [
+        0.07849984,
+        0.10153437,
+        0.12456891,
+        0.14760344,
+        0.17063798,
+        0.19367251
+      ],
+      "fcff": [
+        15.0,
+        21.72969428,
+        29.85851518,
+        39.6253455,
+        51.30625249,
+        65.21997217
+      ]
+    },
+    {
+      "revenue_growth": 0.15,
+      "revenue": [
+        196.2015,
+        225.631725,
+        259.4764837,
+        298.3979563,
+        343.1576498,
+        394.6312972
+      ],
+      "fcff_margin": [
+        0.07645201,
+        0.09431976,
+        0.11218751,
+        0.13005525,
+        0.147923,
+        0.16579075
+      ],
+      "fcff": [
+        15.0,
+        21.28153046,
+        29.11002005,
+        38.80822209,
+        50.76090929,
+        65.42621766
+      ]
+    },
+    {
+      "revenue_growth": 0.18,
+      "revenue": [
+        201.3198,
+        237.557364,
+        280.3176895,
+        330.7748736,
+        390.3143509,
+        460.570934
+      ],
+      "fcff_margin": [
+        0.07450832,
+        0.08809154,
+        0.10167476,
+        0.11525798,
+        0.1288412,
+        0.14242442
+      ],
+      "fcff": [
+        15.0,
+        20.92679389,
+        28.50123357,
+        38.12444342,
+        50.28856885,
+        65.59654747
+      ]
+    }
+  ],
+  "evidence_scope": {
+    "dates": "北京时间，以研究截止时刻向前 7 天，再向前 30 天，左闭右开。",
+    "sources": {
+      "baseline-feeds": {
+        "coverage": {
+          "CNBC Technology": {
+            "status": "ok",
+            "items": 30,
+            "skipped": {}
+          },
+          "WSJ Markets": {
+            "status": "ok",
+            "items": 61,
+            "skipped": {}
+          },
+          "Seeking Alpha": {
+            "status": "ok",
+            "items": 30,
+            "skipped": {}
+          },
+          "CNBC YouTube": {
+            "status": "unavailable",
+            "error": "HTTPError",
+            "items": 0,
+            "http": 503
+          },
+          "Reddit r/stocks+investing": {
+            "status": "unavailable",
+            "error": "HTTPError",
+            "items": 0,
+            "http": 404
+          }
+        },
+        "last_7_days": 80,
+        "preceding_30_days": 14
+      },
+      "candidates": {
+        "coverage": {
+          "CNBC Technology": {
+            "status": "ok",
+            "items": 30,
+            "skipped": {}
+          },
+          "WSJ Markets": {
+            "status": "ok",
+            "items": 61,
+            "skipped": {}
+          },
+          "Seeking Alpha": {
+            "status": "ok",
+            "items": 30,
+            "skipped": {}
+          },
+          "CNBC YouTube": {
+            "status": "ok",
+            "items": 15,
+            "skipped": {}
+          },
+          "Reddit r/stocks+investing+doordash": {
+            "status": "unavailable",
+            "error": "HTTPError",
+            "items": 0,
+            "http": 404
+          }
+        },
+        "last_7_days": 87,
+        "preceding_30_days": 22
+      }
+    },
+    "deduplication": "两次采集按原文 URL 合并，窗口内 88 和 22 条，含无关候选。"
+  },
+  "dasher_and_merchant_payable": {
+    "2025-12-31": 17.03,
+    "2026-06-30": 17.14,
+    "2026-09-30": 18.51,
+    "source": "DoorDash 2026 Q2 和 Q3 10-Q，附注 7"
+  }
+}
