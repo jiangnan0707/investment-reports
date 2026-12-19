@@ -1,0 +1,35 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "price": 41.38,
+  "shares": 678.84099077,
+  "share_unit": "亿股",
+  "quote_date": "2026-12-18",
+  "quote_source": "https://qt.gtimg.cn/q=sh688825",
+  "financial_period": "2026-09-30",
+  "net_debt": -444.0784324261,
+  "cash_flows": [
+    1000,
+    1100,
+    1200,
+    1300
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.025,
+  "revenue_bases": {
+    "TTM": 2987.39,
+    "Q3x4": 4748.56
+  },
+  "steady_margins": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "schema_version": "valuation-thresholds.v1",
+  "sources": [
+    "2026三季报及正式招股书，见正文链接",
+    "超额配售结果及12月16日回购报告书"
+  ],
+  "assumptions": "四年收入均4000亿元，现金流率25%、27.5%、30%、32.5%。净债务含少数权益，详见第十三节。"
+}

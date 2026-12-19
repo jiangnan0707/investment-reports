@@ -1,0 +1,30 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "price": 36.93,
+  "shares": 678.84099077,
+  "share_unit": "亿股",
+  "quote_date": "2026-11-27",
+  "quote_source": "腾讯未复权日 K",
+  "financial_period": "2026-09-30",
+  "net_debt": -444.0784329999999,
+  "cash_flows": [
+    1000,
+    1100,
+    1200,
+    1300
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.025,
+  "revenue_bases": {
+    "TTM": 2987.397599,
+    "Q3x4": 4748.56119
+  },
+  "steady_margins": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}

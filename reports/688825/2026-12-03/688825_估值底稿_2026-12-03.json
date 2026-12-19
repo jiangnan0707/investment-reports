@@ -1,0 +1,30 @@
+{
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "price": 39.1,
+  "shares": 678.84099077,
+  "share_unit": "亿股",
+  "quote_date": "2026-12-03",
+  "quote_source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688825,day,2026-11-27,2026-12-04,15,",
+  "financial_period": "2026-09-30",
+  "net_debt": -444.0784324261,
+  "cash_flows": [
+    1000,
+    1100,
+    1200,
+    1300
+  ],
+  "discount_rate": 0.1,
+  "terminal_growth": 0.025,
+  "revenue_bases": {
+    "TTM": 2987,
+    "Q3x4": 4749
+  },
+  "steady_margins": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "复原说明": "按本期留存的生成记录及正文复原计算输入，非原文件的逐字节备份。原始研究结论与日期不变。"
+}
