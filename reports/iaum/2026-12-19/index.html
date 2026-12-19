@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-19T20:53:04+08:00"><meta name="report-schema" content="research.v2"><title>iShares 微型黄金信托 2026-12-19 · 投资研究档案</title>
+<style>
+  .main-content { min-width:0; overflow-wrap:anywhere; }
+  .report-brief p { margin-bottom: 8px; }
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+header{margin-bottom:0;padding:42px 24px 38px}header h1{line-height:1.36}header .subtitle{font-size:20px;font-weight:550;opacity:1;color:#f5f4dc}header .meta{opacity:.92}
+body{font-variant-numeric:tabular-nums}html{scroll-padding-top:16px}.card p+p{margin-top:13px}.card p+h3,.card table+h3,.card figure+h3{margin-top:25px}
+.card a,.footnote a,.mobile-toc a{color:#216047;text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #a55a11;outline-offset:3px}
+.refs{font-size:11px;font-weight:550;margin-left:4px;vertical-align:super;line-height:1.2}.refs a{text-decoration:none;display:inline-block}.refs a:hover{text-decoration:underline}
+.report-brief{border-left:4px solid var(--accent);padding:2px 0 2px 18px}.report-brief .brief-judgment{font-size:19px;font-weight:700;color:#1d5039;line-height:1.55}
+.report-brief p+p{margin-top:6px}.brief-links{font-size:12px;line-height:2}.brief-links a{display:inline-block}.grades{font-size:12.5px;color:var(--text-secondary);line-height:2.1}
+.summary-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.summary-item{padding:14px 6px}.summary-item .value{font-size:clamp(19px,1.9vw,25px);line-height:1.4}.summary-item .label,.caveat-inline,.chart-legend,.footnote{color:#506557}.summary-item .label{font-size:12px}
+.market-mobile-summary{background:#f2f8f3;border-left:3px solid #548967;padding:14px 16px}.card .box-green h4,.card .box-red h4{margin-top:0}.box-green,.box-red{font-size:14px;padding:18px}
+caption{padding:0 0 9px;font-size:13px;font-weight:620;color:#405f4d;text-align:left}thead th{text-align:left;white-space:normal}td,th{vertical-align:top;overflow-wrap:break-word}th:first-child,td:first-child{font-weight:600}table{line-height:1.62}tr:last-child td{border-bottom:none}
+.chart-legend{flex-wrap:wrap;justify-content:flex-start;gap:8px 18px}.chart-title{font-size:15px}.caveat-inline{font-size:12.5px;font-style:normal}.footnote ul{margin:14px 0;list-style:none;columns:2;column-gap:24px}.footnote li{break-inside:avoid;margin-bottom:6px}.mobile-toc{display:none}
+@media(max-width:1100px){.sidebar{width:246px;padding:22px 15px}.page-layout{gap:20px}.card{padding:24px}.summary-item .value{font-size:19px}}
+@media(max-width:900px){.sidebar{display:none}.mobile-toc{display:block;background:white;border:1px solid var(--border);border-radius:10px;padding:12px 16px;width:100%}.mobile-toc summary{font-weight:650;cursor:pointer;color:var(--accent)}.mobile-toc a{display:block;padding:7px 0}.main-content{width:100%}.container{padding-top:20px}}
+@media(max-width:640px){header{padding:30px 15px 26px}header h1{font-size:22px}header .subtitle{font-size:17px}header .meta{font-size:12px}.card{padding:20px 14px}.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary-item .value{font-size:clamp(16px,4.7vw,20px)}.report-brief .brief-judgment{font-size:17px}.report-brief{padding-left:12px}.chart{padding:12px 6px}.chart-title,.chart-legend,.chart .caveat-inline{padding-inline:5px}.chart svg{min-width:0}.footnote ul{columns:1}.card table{display:table;table-layout:fixed;font-size:12.5px;width:100%}thead th,tbody td{padding:8px 5px;overflow-wrap:anywhere}th{font-size:12px}.market-constituents th:nth-child(1){width:25%}.market-constituents th:nth-child(2){width:24%}tbody td:first-child{font-weight:550}.page-layout{gap:16px}.card h2{font-size:18px;margin-bottom:16px}.card .two-col{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.page-layout{display:block}.sidebar,.mobile-toc{display:none}.card{break-inside:auto}tr,figure{break-inside:avoid}.footnote ul{columns:1}}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=ecf28f77a3">
+</head><body class="research full"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/iaum/index.html">披露资料</a><a href="mobile.html">手机精简版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20iShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%20%7C%202026-12-19&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9AiShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-19%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">IAUM <span>·</span> 2026-12-19 <span>·</span> PC 完整版</div><h1>iShares 微型黄金信托</h1><p>2026 年 12 月 19 日分析报告 · NYSE Arca · 美元 · 截至 12 月 18 日收盘</p></header><div class="research-layout"><aside class="report-toc"><h2>目录</h2><ul><li><a href="#reliability">一、数据可靠性声明</a></li><li><a href="#snapshot">二、公司速览</a></li><li><a href="#business">三、谁保管黄金，谁能提取金条</a></li><li><a href="#core-metric">四、核心指标与实物核验</a></li><li><a href="#financials">五、最新财务与跟踪效果</a></li><li><a href="#policy">六、黄金供需与政策风险</a></li><li><a href="#valuation">七、收盘溢价与金价敏感度</a></li><li><a href="#bull-bear">八、多空分歧与分散效果</a></li><li><a href="#market-expectations">九、市场预期发生了什么变化</a></li><li><a href="#conclusion">十、判断与下一次验证</a></li><li><a href="#notes">十一、数据说明</a></li></ul></aside><main class="main-content report-body">
+<section class="card" id="reliability"><h2>一、数据可靠性声明</h2>
+<p>研究截至上海时间 2026 年 12 月 19 日 20:53:04。最近完整交易日为纽约 12 月 18 日。iShares 产品页与腾讯收盘价一致，净值取贝莱德六位小数日表。全球资金流只核实至 12 月 11 日当周，实物权重取 9 月末财务报表。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm">[4]</a> <a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20">[9]</a> <a href="https://qt.gtimg.cn/q=usIAUM">[28]</a></sup></p>
+<p class="grades"><span class="src-badge src-s">一手</span> 监管文件、发行人及机构原文　<span class="src-badge src-2">二手</span> 行情转发及媒体　<span class="src-badge src-3">三方</span> 社区意见　<span class="src-badge src-e">推算</span> 按原始数据计算　<span class="src-badge src-t">时效</span> 截止日不同或仍可修订</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">存档原件</th><th scope="col">核对内容</th><th scope="col">官网</th></tr></thead><tbody><tr><td><a href="../../../sources/iaum/SEC_Filings/IAUM_2026Q3_10-Q_2026-11-06.htm">2026 年三季报</a></td><td>资产、费用与申赎</td><td><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4] 原文</a></td></tr><tr><td><a href="../../../sources/iaum/SEC_Filings/IAUM_FY2025_10-K_2026-02-27.htm">2025 年报</a></td><td>信托协议与持有人权利</td><td><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5] 原文</a></td></tr><tr><td><a href="../../../sources/iaum/SEC_Filings/IAUM_2026_8-K_2026-11-13.htm">11 月 13 日临时公告</a></td><td>发起人董事任命</td><td><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926036921/iaum20261112_8k.htm" title="SEC · 11 月 13 日董事及审计委员会任命">[6] 原文</a></td></tr><tr><td><a href="../../../sources/iaum/Filings/IAUM_%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E9%87%91%E6%9D%A1%E6%B8%85%E5%8D%95_2026-12-18.pdf">12 月 18 日金条清单</a></td><td>伦敦金库逐根重量</td><td><a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf" title="J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新">[7] 原文</a></td></tr><tr><td><a href="../../../sources/iaum/Filings/IAUM_%E9%87%91%E6%9D%A1%E7%9B%98%E7%82%B9%E6%A3%80%E6%9F%A5%E5%87%BD_2026-06-18.pdf">6 月 18 日检查函</a></td><td>6 月 5 日实物盘点</td><td><a href="https://www.ishares.com/us/literature/inspection-letters/iaum-inspection.pdf" title="Bureau Veritas · 6 月 18 日盘点检查函">[8] 原文</a></td></tr></tbody></table></div>
+</section>
+<section class="card" id="snapshot"><h2>二、公司速览</h2>
+<div class="report-brief">
+<p class="brief-judgment">IAUM 仍能以较低费用跟踪实物黄金，但近期申购停滞，尚不足以支持追涨。</p>
+<p class="brief-change">12 月 15 日至 18 日，份额维持在 1.9275 亿份，净值随金价下跌 1.82%，收盘价下跌 1.46%。</p>
+<p class="brief-metric" data-metric-ref="gold-unit">每份对应约 0.30985 克黄金。</p>
+<p class="brief-risk">实际利率回升提高了持金成本，若北美和亚洲基金继续缺少买盘，欧洲的回流可能难以支撑金价。</p>
+<div class="brief-links"><a class="brief-source" href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1] iShares 产品资料</a>　<a class="brief-source" href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2] 每日净值和份额</a>　　<a class="brief-source" href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9] 全球 ETF 周报</a></div>
+</div>
+<div class="summary-grid"><div class="summary-item"><div class="value">36.34</div><div class="label">纽约收盘 · 美元/份</div></div><div class="summary-item"><div class="value">36.144545</div><div class="label">每份净值 · 美元</div></div><div class="summary-item"><div class="value">+0.54%</div><div class="label">收盘溢价 · 推算</div></div><div class="summary-item"><div class="value">3,628.45</div><div class="label">伦敦金价 · 美元/盎司</div></div><div class="summary-item"><div class="value">59.72</div><div class="label">信托持金 · 吨</div></div><div class="summary-item"><div class="value">0.07%</div><div class="label">减免后年费率上限</div></div></div>
+<p>iShares Gold Trust Micro（IAUM）是纽约州设立的实物黄金信托，2021 年 6 月成立，份额在 NYSE Arca 以美元交易。信托直接持有金条，按美国联邦税务规则归为委托人信托（grantor trust），未按美国《1940 年投资公司法》注册。持有人承担国际金价和交易价格波动，无法从金条本身取得利息或股息。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+<p>12 月 18 日成交 2,298,871 份，净资产约 69.66 亿美元。30 日买卖价差中位数为 0.03%。持有成本主要看费用，短线交易还要看报价和金价的时间差。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://qt.gtimg.cn/q=usIAUM">[28]</a></sup></p>
+</section>
+<section class="card" id="business"><h2>三、谁保管黄金，谁能提取金条</h2>
+<p>贝莱德旗下 iShares Delaware Trust Sponsor LLC 担任发起人并收取费用。纽约梅隆银行担任受托人，计算净值、管理份额。摩根大通银行伦敦分行负责保管黄金。每份代表信托净资产中不可分割的受益权益。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+<h3>3.1 一篮份额怎样换成黄金</h3>
+<p>只有签约的授权参与人可以直接向信托申赎，每篮 <strong>50,000 份</strong>。申购时，托管行确认金条已经分配给信托，受托人才交付新增份额。赎回时流程反向进行。12 月 18 日发行人列示每篮对应 498.07 金衡盎司。普通持有人在交易所买卖份额，无法凭一份证券直接提取指定金条。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+<p>当交易价格偏离同期黄金价值，授权参与人可借申赎缩小价差。实物调拨、交易费用和报价风险会限制套利。若交易受限，或黄金交付与估值在紧急情况下无法正常开展，赎回可能暂停。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+<h3>3.2 每年的费用由谁承担</h3>
+<p>合约年费率为 <strong>0.09%</strong>。发起人自愿减免部分费用，减免后年费率上限为 <strong>0.07%</strong>，约定至 2027 年 6 月 30 日。若在此之前上调，须至少提前 30 天通过招股书补充文件或 8-K 书面通知。按全年净资产不变计算，两档费用每万美元相差 2 美元。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></p>
+<p>发起人承担协议约定的多数日常费用，信托定期出售少量黄金支付发起人费用，长期每份对应的黄金因而缓慢减少。遇到协议未覆盖的额外开支，实际损耗可能上升。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+</section>
+<section class="card" id="core-metric"><h2>四、核心指标与实物核验</h2>
+<p id="gold-unit"><strong>每份对应约 0.30985 克黄金。</strong>按 12 月 18 日交易日数据，每份代表 0.00996178 金衡盎司。以伦敦金银市场协会下午黄金基准价（LBMA Gold Price PM）每盎司 3,628.45 美元计，毛金值约 36.14581 美元，扣除信托净负债后的净值为 36.144545 美元。<span class="src-badge src-e">推算</span><sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></p>
+<h3>4.1 托管清单与交易日数据为何有差异</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">12 月 18 日</th><th scope="col">纯金重量（金衡盎司）</th><th scope="col">用途</th></tr></thead><tbody><tr><td>iShares 交易日数据</td><td>1,920,132.38</td><td>与同日份额配对，计算每份含金量。</td></tr><tr><td>摩根大通分配清单</td><td>1,920,422.699</td><td>伦敦金库 4,806 根金条逐根加总。</td></tr><tr><td>清单高出的部分</td><td>290.319</td><td>约占交易日报数的 0.0151%。</td></tr></tbody></table></div>
+<p>摩根大通清单的 4,806 条明细与首页总数和纯金重量相符。发行人说明，网站按交易日活动统计，金条清单按会计记录列示，交易处理时点可造成小额差异。现有资料未把这 290.319 盎司逐笔对应到具体申赎，不能据此认定实物短缺，也不能认定差异已经全部结清。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf" title="J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新">[7]</a></sup></p>
+<p>独立检验机构 Bureau Veritas 的检查函覆盖 6 月 5 日当时的 3,921 根金条，完成全数清点并从清单中随机抽取 20% 双向核对。12 月这份重量清单提供的是托管行记录，独立检查的结论只适用于当次盘点。<sup class="refs"><a href="https://www.ishares.com/us/literature/inspection-letters/iaum-inspection.pdf" title="Bureau Veritas · 6 月 18 日盘点检查函">[8]</a></sup></p>
+<h3>4.2 规模减少了多少，是否发生净赎回？</h3><div class="table-scroll"><table><caption>贝莱德日表与美国财政部实际收益率 <sup class="refs"><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612">[14]</a></sup></caption><thead><tr><th>交易日</th><th>在外份额（万）</th><th>每份净值（美元）</th><th>十年实际收益率</th></tr></thead><tbody><tr><td>12/15</td><td>19,275</td><td>36.814684</td><td>2.77%</td></tr><tr><td>12/16</td><td>19,275</td><td>36.199972</td><td>2.81%</td></tr><tr><td>12/17</td><td>19,275</td><td>36.471361</td><td>2.86%</td></tr><tr><td>12/18</td><td>19,275</td><td>36.144545</td><td>2.84%</td></tr></tbody></table></div><p>期末与期初净值相差 0.670139 美元，乘以 1.9275 亿份，净资产减少约 1.29 亿美元。三天均无净份额变化，规模下降可由持有资产重估和费用解释。日末数据不能排除当天有等量申购和赎回。</p></section>
+<section class="card" id="financials"><h2>五、最新财务与跟踪效果</h2>
+<p>三季度申购和赎回合计净交入 337,271 盎司黄金，远高于支付费用卖出的 289 盎司。信托总持金量随申赎变化，持有人每份回报主要随金价变化。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></p><div class="table-scroll"><table><caption>信托持金量变动 · SEC 三季报附注 2</caption><thead><tr><th scope="col">黄金变动（金衡盎司）</th><th scope="col">2025 年三季度</th><th scope="col">2026 年三季度</th></tr></thead><tbody><tr><td>期初余额</td><td>924,926</td><td>1,566,559</td></tr><tr><td>申购交入</td><td>+309,586</td><td>+351,221</td></tr><tr><td>赎回交出</td><td>0</td><td>−13,950</td></tr><tr><td>支付费用卖出</td><td>−163</td><td>−289</td></tr><tr><td>期末余额</td><td>1,234,349</td><td>1,903,541</td></tr></tbody></table></div>
+<p>9 月末黄金公允价值 7,949,759,682 美元，减去应付发起人费用 458,768 美元，净资产为 7,949,300,914 美元。三季度应计费用 1,644,837 美元，减免 365,509 美元，实际计入费用 1,279,328 美元，约占当季平均加权资产的 0.02%。卖金所得与当季费用受结算时间影响。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></p>
+<h3>5.1 净值与黄金基准的差距</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">美元收益区间</th><th scope="col">每份净值</th><th scope="col">伦敦金 PM</th><th scope="col">相差基点</th></tr></thead><tbody><tr><td>2026 年三季度</td><td>+3.71%</td><td>+3.73%</td><td>约 −2</td></tr><tr><td>9 月 30 日至 12 月 18 日</td><td>−13.13%</td><td>−13.12%</td><td>−1.37</td></tr><tr><td>上年末至 12 月 18 日</td><td>−15.83%</td><td>−15.77%</td><td>−5.78</td></tr></tbody></table></div>
+<p>年初以来，净值回报落后黄金约 5.78 个基点，与减免后费用的量级相近。按期初金价与期末金价复算，期间净值相对黄金的比例损耗约 6.87 个基点。若跨季度偏离持续扩大，应分别排查计价时点、费率和额外负债。<span class="src-badge src-e">推算</span><sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></p>
+</section>
+<section class="card" id="policy"><h2>六、黄金供需与政策风险</h2>
+<p>资金回流对金价的影响要和其他需求同时看。世界黄金协会（WGC）统计，2026 年三季度全球央行及其他官方机构净买入 321.2 吨，同比增加 42%。同期金条金币需求降至 267.8 吨，同比减少 19%，金饰消费降至 312.9 吨，同比减少 17%。<sup class="refs"><a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026" title="世界黄金协会 · 三季度供需平衡表，11 月 3 日">[11]</a></sup></p>
+<p>矿产金同比增加约 30 吨至 1,070.9 吨，回收金减少约 28 吨至 314.5 吨。计入矿商净套保后，总供应为 1,368.6 吨，同比下降约 1%。供给总体变化有限，金融投资者的申赎仍能明显改变边际需求。<sup class="refs"><a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026" title="世界黄金协会 · 三季度供需平衡表，11 月 3 日">[11]</a></sup></p>
+<h3>6.1 政策风险</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">变量</th><th scope="col">已披露的变化</th><th scope="col">对黄金的影响</th></tr></thead><tbody><tr><td>美国政策利率</td><td>美联储 12 月 9 日加息 25 个基点至 4.00%–4.25%。与会者对 2027 年末政策利率的预测中位数由 9 月的 4.1% 升至 4.6%。<sup class="refs"><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" title="美联储 · 12 月 9 日货币政策声明">[16]</a> <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" title="美联储 · 12 月经济预测表 1">[17]</a></sup></td><td>较高。利率预期可影响美元和持金的机会成本，预测也会调整。</td></tr><tr><td>长期实际利率</td><td>美国 10 年期通胀保值国债（TIPS）实际收益率从 12 月 4 日的 2.90% 降至 9 日的 2.81%，15 日降至 2.77%，18 日回升至 2.84%。<sup class="refs"><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612" title="美国财政部 · 12 月每日实际收益率曲线">[14]</a></sup></td><td>较高。无息黄金面临的机会成本再度上升，绝对水平仍为正。</td></tr><tr><td>广义美元</td><td>美联储 H.10 所列广义美元指数从 12 月 9 日的 124.5577 升至 11 日的 125.1602，涨约 0.48%。<sup class="refs"><a href="https://www.federalreserve.gov/releases/h10/20261214/" title="美联储 · 12 月 14 日 H.10 外汇周表">[15]</a></sup></td><td>较高。美元走强使部分非美元买家的购金成本上升。</td></tr><tr><td>官方储备管理</td><td>澳大利亚储备银行把黄金纳入定期再平衡安排，基准为未对冲组合的 10%。<sup class="refs"><a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html" title="澳大利亚储备银行 · Christopher Kent，12 月 15 日">[13]</a></sup></td><td>中等。金价上涨使权重超标时可能减持，反向变化也可能带来购买。</td></tr></tbody></table></div>
+<p>15 日至 18 日实际收益率回升 7 个基点，方向上对金价不利。但 17 日收益率与净值同步上涨，18 日又同步回落，利率只能解释部分波动。广义美元周表滞后，下文用欧洲央行汇率单独衡量人民币折算影响。</p>
+<h3>6.2 央行的购买方向出现分化</h3>
+<p>中国官方黄金储备从 10 月末的 7,830 万盎司增至 11 月末的 7,894 万盎司，增约 19.9 吨。世界黄金协会 12 月 14 日指出，同月中国黄金 ETF 减持 8.5 吨，12 月前两周仍有温和流出。同一市场的官方储备和民间基金可以方向相反。<sup class="refs"><a href="https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf" title="国家外汇管理局 · 11 月官方储备资产，12 月 7 日">[12]</a> <a href="https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november" title="世界黄金协会 · Ray Jia、Hanyang Ye，12 月 14 日中国市场月报">[25]</a></sup></p>
+<p>澳大利亚储备银行助理行长 Christopher Kent 于 12 月 15 日披露，央行出售约 36 吨黄金以调整储备流动性及分散程度。交易从 9 月下旬开始，11 月中旬市场波动加剧前完成，12 月初交割。不能把 36 吨全算作公告当天的卖盘，也不能拿它直接抵减中国 11 月的增量。<sup class="refs"><a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html" title="澳大利亚储备银行 · Christopher Kent，12 月 15 日">[13]</a></sup></p>
+</section>
+<section class="card" id="valuation"><h2>七、收盘溢价与金价敏感度</h2>
+<p><strong>收盘价少跌了 0.13 美元。</strong>从 15 日到 18 日，净值减少 0.670139 美元，收盘价与净值之差却由 0.065316 扩大到 0.195455 美元，两者相加使市价净跌 0.54 美元。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://api.nasdaq.com/api/quote/IAUM/historical?assetclass=etf&amp;fromdate=2026-09-30&amp;todate=2026-12-18&amp;limit=80">[3]</a> <a href="https://qt.gtimg.cn/q=usIAUM">[28]</a></sup></p>
+<div class="table-scroll"><table><caption>同日不同报价的折溢价，按报价除以净值减一计算</caption><thead><tr><th>日期与口径</th><th>报价（美元）</th><th>净值（美元）</th><th>溢价</th></tr></thead><tbody><tr><td>12/15 收盘</td><td>36.88</td><td>36.814684</td><td>0.18%</td></tr><tr><td>12/18 收盘</td><td>36.34</td><td>36.144545</td><td>0.54%</td></tr><tr><td>12/18 买卖中间价</td><td>36.33</td><td>36.144545</td><td>0.51%</td></tr></tbody></table></div>
+<p>官网两处溢价分别与上表两种报价吻合。伦敦下午定价在纽约时间约 10 点开始，距纽约收盘约六小时。期间黄金仍在交易，不能把 0.54% 全部视为可套利的高估。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm">[4]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm">[5]</a></sup></p>
+<h3>7.1 收盘价隐含的黄金价格</h3><p>按 36.144545 ÷ 3,628.45 折算每份净黄金敞口，36.34 美元相当于金价约 3,648.07 美元/盎司。若交易时同步金价接近该水平，表面溢价就可能大致消失。下单前应核对实时金价和买卖报价。</p>
+<div class="table-scroll"><table><caption>固定每份净敞口，假设折溢价归零，不计新增费用</caption><thead><tr><th>金价变化</th><th>美元/盎司</th><th>净值（美元）</th><th>相对 36.34 美元</th></tr></thead><tbody><tr><td>-10%</td><td>3,265.61</td><td>32.53</td><td>-10.48%</td></tr><tr><td>+0%</td><td>3,628.45</td><td>36.14</td><td>-0.54%</td></tr><tr><td>+10%</td><td>3,991.30</td><td>39.76</td><td>+9.41%</td></tr></tbody></table></div><p>每盎司金价变动 100 美元，净值约变动 1 美元。上述情景用于衡量风险，不赋予发生概率。</p></section>
+<section class="card" id="bull-bear"><h2>八、多空分歧与分散效果</h2>
+<h3>能分散股票风险吗？</h3><p>12 月 15 日至 18 日，跟踪标普 500 的 SPY 从 688.57 升至 727.39 美元，涨 5.64%，IAUM 同期跌 1.46%。两者短期走向不同，但上期统计的 9 月 30 日至 12 月 15 日两者分别下跌 9.71% 和 10.96%。这两个区间均用未复权收盘价，未计分红。黄金可以分散盈利周期风险，却无法保证在股市下跌时获利。<sup class="refs"><a href="https://api.nasdaq.com/api/quote/IAUM/historical?assetclass=etf&amp;fromdate=2026-09-30&amp;todate=2026-12-18&amp;limit=80">[3]</a> <a href="https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&amp;fromdate=2026-09-30&amp;todate=2026-12-18&amp;limit=80">[21]</a> <a href="https://qt.gtimg.cn/q=usIAUM">[28]</a> <a href="https://qt.gtimg.cn/q=usSPY">[32]</a></sup></p>
+<p><strong>看多依据</strong>　央行储备多元化与印度逢低买入提供独立需求。若欧洲以外的基金也持续增持，实物需求与证券投资就有可能共同支撑金价。<sup class="refs"><a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20">[9]</a> <a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026">[11]</a> <a href="https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers">[31]</a></sup></p>
+<p><strong>看空依据</strong>　实际收益率回升，黄金没有利息收入。若基金重新赎回、储备管理者同时减仓，实物买盘未必能吸收卖压。反过来，实际利率高企时金价仍能持续上涨，将削弱这一判断。<sup class="refs"><a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html">[13]</a> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612">[14]</a></sup></p>
+<h3>人民币计价的结果</h3><p>按欧洲央行同日欧元参考价交叉折算，12 月 15 日至 18 日每美元从 6.69859 元升至 6.70376 元人民币（7.1757 ÷ 1.0704）。按美元价格倍数乘以汇率倍数，人民币计价约跌 1.39%。参考汇率和美股收盘不同步，未计换汇成本。<sup class="refs"><a href="https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261215.pdf">[20]</a> <a href="https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261218.pdf">[33]</a></sup></p></section>
+<section class="card" id="market-expectations"><h2>九、市场预期发生了什么变化</h2>
+<p class="market-mobile-summary">上期观察到的申购回升暂时停下。12 月 15 日至 18 日，IAUM 份额不变，十年期实际收益率升至 2.84%。反向证据来自印度，11 月低价带动实物买盘。下一期看全球黄金 ETF 持金能否超过 4,264 吨，并核对北美和亚洲流向。<sup class="refs"><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20">[9]</a> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612">[14]</a> <a href="https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers">[31]</a></sup></p>
+<div class="table-scroll"><table class="market-constituents"><caption>权重日 2026-09-30 · IAUM 三季报资产负债表及投资明细 <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4] SEC 原文</a></caption><thead><tr><th scope="col">底层资产</th><th scope="col">敞口占比</th><th scope="col">具体跟踪指标</th></tr></thead><tbody><tr><td>实物金条（Gold bullion）</td><td>100.00%（占总资产）</td><td>跟踪 LBMA 下午金价、每份含金量和全球黄金 ETF 增减吨数。12 月 18 日金价为 3,628.45 美元/盎司，每份约含 0.30985 克黄金。</td></tr></tbody></table></div>
+<p>三季报列示的黄金公允价值等于总资产。若改用扣除应付费用的净资产作分母，占比为 100.01%。这是分母差异，信托没有用衍生品放大这笔敞口。12 月 18 日的金条清单进一步验证了实物持有情况。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a> <a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf" title="J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新">[7]</a></sup></p>
+<p><strong>12 月 16 日报告之后的新证据。</strong>上期把基金份额增加和实际利率回落视为潜在支撑。其后两项条件分别停滞和逆转。同期伦敦金跌 1.82%，净值收益只落后约 0.06 个基点，短期更应关注黄金需求，尚未看到跟踪失效。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612">[14]</a></sup></p><p>12 月 17 日，世界黄金协会印度研究主管 Kavita Chacko 披露，11 月卢比升值加深当地金价跌幅，首饰和投资金需求增强，当地黄金 ETF 流入为 1 月以来最强。她预计婚季仍有支撑。新公布的是 11 月数据，不能据此认定 12 月亚洲已经转为净流入。下次要核对印度进口、当地基金增持和亚洲合计流量。<sup class="refs"><a href="https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers">[31]</a></sup></p><h3>9.1 上期已知的资金流与政策背景</h3>
+<p>截至 12 月 11 日当周，全球实物黄金 ETF 净流入 <strong>7.275 亿美元</strong>，欧洲约占全球净额的 91%。同期 IAUM 份额从 18,985 万增至 19,165 万份。逐日用净新增份额乘当日净值，合计约 6,778 万美元，与世界黄金协会的 6,780 万美元相符。两组数据反映同一批申赎，不能相加。<sup class="refs"><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9]</a></sup></p>
+<div class="table-scroll"><table><thead><tr><th scope="col">已公开的判断</th><th scope="col">可以检验它的证据</th><th scope="col">如何更新判断</th></tr></thead><tbody><tr><td>11 月基金赎回可能延续。12 月 8 日世界黄金协会公布，全球实物黄金 ETF 在 11 月净流出 16 亿美元，持金减少 21 吨至 4,254 吨。<sup class="refs"><a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12" title="世界黄金协会 · 12 月 8 日发布的 11 月资金流">[10]</a></sup></td><td>12 月 14 日周报显示，至 11 日当周增持 4.1 吨至 4,264.0 吨。IAUM 流入 6,780 万美元，另一只实物黄金信托 GLD 流出 6,740 万美元。<sup class="refs"><a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9]</a></sup></td><td>持续赎回判断减弱。欧洲流入 6.611 亿美元，亚洲流出 5,160 万美元。下次看回流是否扩展至更多地区。</td></tr><tr><td>12 月 9 日会议前，萨克索银行商品策略主管 Ole Hansen 认为金融环境已收紧，若美联储信号比市场预期温和，贵金属或反弹。<sup class="refs"><a href="https://www.home.saxo/content/articles/commodities/gold-and-silver-ahead-of-the-fomc-has-the-market-already-done-the-feds-job-09122026" title="萨克索银行 · Ole Hansen，12 月 9 日议息前评论">[22]</a></sup></td><td>美联储如期加息，2027 年末利率预测中位数上调。至 15 日，长期实际收益率回落，但信托净值较 9 日跌 2.53%。<sup class="refs"><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612" title="美国财政部 · 12 月每日实际收益率曲线">[14]</a> <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" title="美联储 · 12 月 9 日货币政策声明">[16]</a> <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" title="美联储 · 12 月经济预测表 1">[17]</a></sup></td><td>反弹条件尚未同时满足。下次对照实际收益率、美元与资金流，避免从一次议息推断金价方向。</td></tr><tr><td>部分央行仍有补充储备的需求。11 月中国增持约 19.9 吨。<sup class="refs"><a href="https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf" title="国家外汇管理局 · 11 月官方储备资产，12 月 7 日">[12]</a></sup></td><td>12 月 15 日澳大利亚储备银行披露此前售金约 36 吨，并引入按权重再平衡的安排。<sup class="refs"><a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html" title="澳大利亚储备银行 · Christopher Kent，12 月 15 日">[13]</a></sup></td><td>官方需求仍有支持，但不能外推至所有央行。跟踪主要储备国的实物数量及全球季度净购买量。</td></tr></tbody></table></div>
+<p class="caveat-inline"><span class="src-badge src-t">时效</span> 世界黄金协会周报中，已完整披露的基金覆盖资产规模的 77.2%。4.1 吨为一周增量，4,264 吨与 11 月末相差约 10 吨，两个窗口长度不同，周度数值仍可能修订。<sup class="refs"><a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9]</a> <a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12" title="世界黄金协会 · 12 月 8 日发布的 11 月资金流">[10]</a></sup></p>
+<h3>9.2 机构对 2027 年的分歧</h3>
+<p><strong>分歧集中在高利率会持续多久。</strong>ING 大宗商品策略师 Ewa Manthey 在 12 月 9 日预计，次年 1 月可能加息，第四季度可能转向降息。她给出的 2027 年黄金全年均价约为每盎司 4,200 美元，若通胀持续或基金再度赎回，复苏可能推迟。这是本次补读的既有研究。<sup class="refs"><a href="https://think.ing.com/articles/hold-commodities-outlook-gold-recovery-to-build-through-2027" title="ING · Ewa Manthey，12 月 9 日黄金展望">[23]</a></sup></p>
+<p>世界黄金协会 12 月 10 日发布的情景分析以 11 月底为基准。更高利率叠加强美元可能使金价下降 10%–15%，经济转弱且收益率下行的情景则可能上升 10%–20%。这些是条件演算。<sup class="refs"><a href="https://www.gold.org/goldhub/research/gold-outlook-2027" title="世界黄金协会 · 12 月 10 日发布的 2027 年黄金展望">[26]</a></sup></p>
+<p>道富投资管理 Aakash Doshi 等于 12 月 11 日发布展望，其团队对截至 2027 年底的现货金价给出基准区间每盎司 4,000–4,750 美元，偏弱区间为 3,250–4,000 美元。测算日是 12 月 4 日，不能视为议息后上调。其区间与 ING 全年均价不同，也不能当作 IAUM 目标价。<sup class="refs"><a href="https://www.ssga.com/us/en/individual/insights/2027-gold-outlook-structural-support-amid-near-term-headwinds" title="道富投资管理 · Aakash Doshi 等，12 月 11 日展望">[24]</a></sup></p>
+<h3>9.3 媒体和社区的证据边界</h3>
+<p>12 月 1 日，Zacks 作者 Sanghamitra Saha 把亚洲实物需求及央行购买列为支持因素，也指出其他市场亏损时投资者可能卖金换取流动性。12 月 14 日世界黄金协会中国月报显示，批发需求和基金赎回可以同时出现。判断证券资金是否回来，应直接看份额和黄金数量。<sup class="refs"><a href="https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november" title="世界黄金协会 · Ray Jia、Hanyang Ye，12 月 14 日中国市场月报">[25]</a> <a href="https://www.zacks.com/stock/news/3037746/4-reasons-to-buy-gold-etfs-despite-fed-rate-hike-worries" title="Zacks · Sanghamitra Saha，12 月 1 日黄金 ETF 评论">[27]</a></sup></p>
+<p><span class="src-badge src-3">三方</span> r/stocks、r/investing 与黄金主题的 r/Gold 两组合并订阅均返回 404，本期未取得可核实的 Reddit 新帖样本，也未取得可比的 X 样本。不能据此判断个人投资者分歧消失。热点标题、转载和视频标题均不计作独立观点，具名机构原文反映各自假设，无法构成市场一致预期。</p>
+</section>
+<section class="card" id="conclusion"><h2>十、判断与下一次验证</h2>
+<p>对需要实物黄金敞口的投资者，IAUM 仍是低费率工具。若目的是捕捉短期反弹，先等跨地区申购恢复，并观察实际收益率是否回落。交易时用同步黄金报价校验限价。</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">复核时间</th><th scope="col">当前观察</th><th scope="col">什么会改变结论</th></tr></thead><tbody><tr><td>下一次周报及 12 月月报</td><td>全球 ETF 持金 4,264 吨，IAUM 为 19,275 万份，回流集中在欧洲。<sup class="refs"><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9]</a></sup></td><td>若全球持金连续两周增长且北美、亚洲共同流入，回暖更广泛。若回落至 11 月末的 4,254 吨以下，回流证据减弱。</td></tr><tr><td>每日及 2027 年 1 月 26–27 日议息会议</td><td>十年期实际收益率 2.84%，美联储广义美元指数最近读数为 125.1602。<sup class="refs"><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612" title="美国财政部 · 12 月每日实际收益率曲线">[14]</a> <a href="https://www.federalreserve.gov/releases/h10/20261214/" title="美联储 · 12 月 14 日 H.10 外汇周表">[15]</a> <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" title="美联储 · 议息会议日历">[18]</a></sup></td><td>若实际利率与美元共同回落而黄金仍走弱，应降低对单一利率解释的依赖，重查基金赎回及现货需求。</td></tr><tr><td>下次官方储备月报及全球四季度统计</td><td>中国仍增持，澳大利亚开始按权重调整。<sup class="refs"><a href="https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf" title="国家外汇管理局 · 11 月官方储备资产，12 月 7 日">[12]</a> <a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html" title="澳大利亚储备银行 · Christopher Kent，12 月 15 日">[13]</a></sup></td><td>若更多主要储备国净卖出且全球官方净购金连续放缓，官方需求支撑的判断下调。</td></tr><tr><td>下份年报及 2027 年 6 月 30 日前</td><td>年内净值落后伦敦金约 5.78 个基点，合约减免仍有期限。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4]</a></sup></td><td>若跟踪差持续超出费用量级，或清单差额持续放大，按公告、金条清单、应付费用和申赎记录重新核对。</td></tr></tbody></table></div>
+<p>以上吨数和连续周数是研究复核条件。若用途是降低股票风险，还需观察不同市场压力期的相关性。若用途是随时取用实物金条，普通份额持有人的直接提取权限是决定性限制。<sup class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5]</a></sup></p>
+</section>
+<section class="card" id="notes"><h2>十一、数据说明</h2>
+<h3>11.1 数据口径与方法论</h3>
+<p><strong>黄金与费用。</strong>以 1,920,132.38 盎司除以 192,750,000 份，再乘每金衡盎司 31.1034768 克，得每份约 0.30985 克。托管清单分列毛重与纯金重量。逐行加总毛重为 1,922,443.650 盎司，纯金为 1,920,422.699 盎司，对照只用纯金列。每份毛金值与净值的差额未逐项归因。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2]</a> <a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf" title="J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新">[7]</a></sup></p>
+<p>去年末、9 月末和 12 月 18 日的每份净值分别为 42.942826、41.608484 和 36.144545 美元，伦敦下午金价分别为 4,307.95、4,176.30 和 3,628.45 美元。跟踪差取两项收益率相减，比例损耗则把净值增长倍数除以金价增长倍数再减一。1 个基点等于 0.01 个百分点。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm">[4]</a></sup></p>
+<h3>11.2 与上期报告的变化</h3><p>上期截至 12 月 15 日。本期更新三个交易日，净值、规模同步下降，份额持平，收盘溢价扩大。印度月报属于本期新增披露，ING 和道富的预测沿用上期原文，未核实到两家在本窗口调整目标。</p>
+<h3>11.3 取数更正记录</h3><p>未发现上期净值需要更正。官网页首四舍五入至 36.14 美元，复算采用日表 36.144545 美元，并分列收盘与中间价。金条附件用 18 日新清单，<a href="../../../sources/iaum/Filings/IAUM_%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E9%87%91%E6%9D%A1%E6%B8%85%E5%8D%95_2026-12-15.pdf">15 日旧清单</a>保留供比较。</p>
+<h3>11.4 已知局限</h3><p>核对了 iShares 披露目录与已存 SEC 原件。SEC 在线索引和季报直连本次返回访问限制页，不能排除后续提交。Nasdaq 历史接口本次超时，15 日及以前价格沿用上期记录，18 日以发行人及腾讯行情核对。缺少纽约收盘同步现货报价、完整 12 月全球资金流以及可比社区样本。<sup class="refs"><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1]</a> <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm">[4]</a> <a href="https://qt.gtimg.cn/q=usIAUM">[28]</a> <a href="https://www.ishares.com/us/library/periodic-sec-reports">[29]</a></sup></p>
+<div class="table-scroll"><table><caption>截至上海时间 12 月 19 日 20:53:04 的滚动订阅，含非黄金题材</caption><thead><tr><th>来源</th><th>双论坛轮次</th><th>加入 Gold</th><th>去重近 7 天 / 此前 30 天</th></tr></thead><tbody><tr><td>CNBC Technology</td><td>30</td><td>403</td><td>30 / 0</td></tr><tr><td>WSJ Markets</td><td>61</td><td>61</td><td>54 / 5</td></tr><tr><td>Seeking Alpha</td><td>30</td><td>30</td><td>8 / 21</td></tr><tr><td>CNBC YouTube</td><td>15</td><td>15</td><td>6 / 9</td></tr><tr><td>Reddit</td><td>HTTP 404</td><td>HTTP 404</td><td>缺样本</td></tr></tbody></table></div><p>两个窗口分别从 12 月 12 日、11 月 12 日同一时刻起算。403 表示请求受限。成功订阅未报告跳过记录，按网址合并后再按事件核对。以 IAUM、iShares Gold Trust Micro、黄金 ETF 和实物黄金筛选，印度月报转载只计一次，未核实的标题及视频不用于推断立场。</p></section>
+<footer class="footnote"><p><strong>资料与出处</strong>　报告日期 2026 年 12 月 19 日，市场数据按各表所示时点。</p><ul><li><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro" title="iShares · IAUM 产品、金价、托管与交易数据">[1] iShares · IAUM 产品、金价、托管与交易数据</a></li><li><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual" title="BlackRock · IAUM 历史净值与在外份额">[2] BlackRock · IAUM 历史净值与在外份额</a></li><li><a href="https://api.nasdaq.com/api/quote/IAUM/historical?assetclass=etf&amp;fromdate=2026-09-30&amp;todate=2026-12-15&amp;limit=80" title="Nasdaq · IAUM 每日收盘价与成交量">[3] Nasdaq · IAUM 每日收盘价与成交量</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4] SEC · IAUM 2026 年三季报，11 月 6 日提交</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm" title="SEC · IAUM 2025 年报，2026 年 2 月 27 日提交">[5] SEC · IAUM 2025 年报，2026 年 2 月 27 日提交</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926036921/iaum20261112_8k.htm" title="SEC · 11 月 13 日董事及审计委员会任命">[6] SEC · 11 月 13 日董事及审计委员会任命</a></li><li><a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf" title="J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新">[7] J.P. Morgan · IAUM 伦敦金库重量清单，滚动更新</a></li><li><a href="https://www.ishares.com/us/literature/inspection-letters/iaum-inspection.pdf" title="Bureau Veritas · 6 月 18 日盘点检查函">[8] Bureau Veritas · 6 月 18 日盘点检查函</a></li><li><a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf#page=20" title="世界黄金协会 · 12 月 14 日周报，第 3、20 页">[9] 世界黄金协会 · 12 月 14 日周报，第 3、20 页</a></li><li><a href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12" title="世界黄金协会 · 12 月 8 日发布的 11 月资金流">[10] 世界黄金协会 · 12 月 8 日发布的 11 月资金流</a></li><li><a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026" title="世界黄金协会 · 三季度供需平衡表，11 月 3 日">[11] 世界黄金协会 · 三季度供需平衡表，11 月 3 日</a></li><li><a href="https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf" title="国家外汇管理局 · 11 月官方储备资产，12 月 7 日">[12] 国家外汇管理局 · 11 月官方储备资产，12 月 7 日</a></li><li><a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html" title="澳大利亚储备银行 · Christopher Kent，12 月 15 日">[13] 澳大利亚储备银行 · Christopher Kent，12 月 15 日</a></li><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202612" title="美国财政部 · 12 月每日实际收益率曲线">[14] 美国财政部 · 12 月每日实际收益率曲线</a></li><li><a href="https://www.federalreserve.gov/releases/h10/20261214/" title="美联储 · 12 月 14 日 H.10 外汇周表">[15] 美联储 · 12 月 14 日 H.10 外汇周表</a></li><li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" title="美联储 · 12 月 9 日货币政策声明">[16] 美联储 · 12 月 9 日货币政策声明</a></li><li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" title="美联储 · 12 月经济预测表 1">[17] 美联储 · 12 月经济预测表 1</a></li><li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" title="美联储 · 议息会议日历">[18] 美联储 · 议息会议日历</a></li><li><a href="https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261209.pdf" title="欧洲央行 · 12 月 9 日欧元参考汇率">[19] 欧洲央行 · 12 月 9 日欧元参考汇率</a></li><li><a href="https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261215.pdf" title="欧洲央行 · 12 月 15 日欧元参考汇率">[20] 欧洲央行 · 12 月 15 日欧元参考汇率</a></li><li><a href="https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&amp;fromdate=2026-09-30&amp;todate=2026-12-15&amp;limit=80" title="Nasdaq · SPY 每日收盘价">[21] Nasdaq · SPY 每日收盘价</a></li><li><a href="https://www.home.saxo/content/articles/commodities/gold-and-silver-ahead-of-the-fomc-has-the-market-already-done-the-feds-job-09122026" title="萨克索银行 · Ole Hansen，12 月 9 日议息前评论">[22] 萨克索银行 · Ole Hansen，12 月 9 日议息前评论</a></li><li><a href="https://think.ing.com/articles/hold-commodities-outlook-gold-recovery-to-build-through-2027" title="ING · Ewa Manthey，12 月 9 日黄金展望">[23] ING · Ewa Manthey，12 月 9 日黄金展望</a></li><li><a href="https://www.ssga.com/us/en/individual/insights/2027-gold-outlook-structural-support-amid-near-term-headwinds" title="道富投资管理 · Aakash Doshi 等，12 月 11 日展望">[24] 道富投资管理 · Aakash Doshi 等，12 月 11 日展望</a></li><li><a href="https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november" title="世界黄金协会 · Ray Jia、Hanyang Ye，12 月 14 日中国市场月报">[25] 世界黄金协会 · Ray Jia、Hanyang Ye，12 月 14 日中国市场月报</a></li><li><a href="https://www.gold.org/goldhub/research/gold-outlook-2027" title="世界黄金协会 · 12 月 10 日发布的 2027 年黄金展望">[26] 世界黄金协会 · 12 月 10 日发布的 2027 年黄金展望</a></li><li><a href="https://www.zacks.com/stock/news/3037746/4-reasons-to-buy-gold-etfs-despite-fed-rate-hike-worries" title="Zacks · Sanghamitra Saha，12 月 1 日黄金 ETF 评论">[27] Zacks · Sanghamitra Saha，12 月 1 日黄金 ETF 评论</a></li><li><a href="https://qt.gtimg.cn/q=usIAUM" title="腾讯财经 · IAUM 行情，随交易日更新">[28] 腾讯财经 · IAUM 行情，随交易日更新</a></li><li><a href="https://www.ishares.com/us/library/periodic-sec-reports" title="iShares · 定期报告与 SEC 临时公告目录">[29] iShares · 定期报告与 SEC 临时公告目录</a></li><li><a href="https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers">[31] 世界黄金协会 · Kavita Chacko，12 月 17 日印度市场月报</a></li><li><a href="https://qt.gtimg.cn/q=usSPY">[32] 腾讯财经 · SPY 收盘行情</a></li><li><a href="https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261218.pdf">[33] 欧洲央行 · 12 月 18 日参考汇率</a></li></ul><p><strong>免责声明</strong>　本文基于公开资料，情景仅用于展示敏感度，不构成投资建议。实际交易价格、费用和汇率均可能不同。</p></footer>
+</main></div><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20iShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%20%7C%202026-12-19&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9AiShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-19%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
