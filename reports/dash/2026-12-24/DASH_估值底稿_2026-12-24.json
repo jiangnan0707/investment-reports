@@ -26,9 +26,9 @@
     0.2,
     0.25
   ],
-  "research_cutoff": "2026-12-24T05:01:26+08:00",
+  "research_cutoff": "2026-12-24T05:23:00+08:00",
   "quotation_date": "2026-12-23",
-  "close_session": "2026-12-23T16:00:01-05:00",
+  "close_session": "2026-12-23T16:00:00-05:00",
   "fiscal_period_end": "2026-09-30",
   "share_count_date": "2026-11-15",
   "share_counts_in_individual_shares": {
@@ -53,7 +53,11 @@
     "DoorDash 2025 10-K/A": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000035/dash-20251231.htm",
     "DoorDash IR": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Third-Quarter-2026-Financial-Results/default.aspx",
     "美国财政部": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-    "SEC 交易文件接收时间": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm"
+    "SEC 交易文件接收时间": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm",
+    "UBER_close": "https://www.nasdaq.com/market-activity/stocks/uber",
+    "CART_close": "https://www.nasdaq.com/market-activity/stocks/cart",
+    "DASH_close": "https://www.nasdaq.com/market-activity/stocks/dash",
+    "grocery_ecommerce": "https://www.emarketer.com/content/doordash-instacart-acquisition-talks-grocery-delivery"
   },
   "basis": [
     "金额为亿美元，股数为亿股，每股美元。字段名另标单位时从其标示。各期于年末折现。",
@@ -285,6 +289,14 @@
     },
     "order": "股价、股数、财年归母净利。采用后来公布的实绩回看。",
     "UBER": {
+      "price": 61.22,
+      "shares": 20.4189807,
+      "as_of": "2026-10-30",
+      "net_income_TTM": 34.65,
+      "bridge": "100.53 − 97.57 + 31.69",
+      "as_of_price": "2026-12-23"
+    },
+    "UBER_2026_12_15": {
       "price": 57.61,
       "shares": 20.4189807,
       "as_of": "2026-10-30",
@@ -403,5 +415,71 @@
       52.28644936313541,
       68.54342122262473
     ]
+  },
+  "close_check": {
+    "DASH": {
+      "trading_date": "2026-12-23",
+      "session": "regular",
+      "final_close": 174.54,
+      "check_time": "2026-12-23T16:17:05-05:00",
+      "earlier_tencent": 174.54,
+      "earlier_nasdaq": 174.58,
+      "sources": [
+        "https://www.nasdaq.com/market-activity/stocks/dash",
+        "https://finance.yahoo.com/quote/DASH/history/",
+        "https://qt.gtimg.cn/q=usDASH"
+      ]
+    },
+    "CART": {
+      "final_close": 56.17,
+      "earlier_nasdaq": 56.165,
+      "source": "https://www.nasdaq.com/market-activity/stocks/cart"
+    }
+  },
+  "results": {
+    "mode": "enterprise",
+    "currency": "USD",
+    "amount_unit": "亿元",
+    "enterprise_value": 720.5084999445999,
+    "explicit_fcff_pv": 91.17080924676031,
+    "first_steady_year": 6,
+    "required_steady_fcff": 70.94882509720446,
+    "margins": [
+      {
+        "fcff_margin": 0.15,
+        "required_revenue": 472.9921673146964,
+        "cagr_by_base": {
+          "TTM": 0.18524530681024243,
+          "2026Q3x4": 0.1697364584405201
+        }
+      },
+      {
+        "fcff_margin": 0.2,
+        "required_revenue": 354.7441254860223,
+        "cagr_by_base": {
+          "TTM": 0.12975720979985805,
+          "2026Q3x4": 0.11497441913136774
+        }
+      },
+      {
+        "fcff_margin": 0.25,
+        "required_revenue": 283.79530038881785,
+        "cagr_by_base": {
+          "TTM": 0.0885125803858402,
+          "2026Q3x4": 0.07426947268421924
+        }
+      }
+    ]
+  },
+  "waiting_time_example": {
+    "annual_discount": 0.05,
+    "price_fixed": 174.54,
+    "mixed": 63.463722,
+    "present_value_12m": 60.44163999999999,
+    "present_value_18m": 58.985000885128976,
+    "change": -1.4566391148710167,
+    "synergy_discount_rate": 0.1,
+    "synergy_delay_only": -0.04653741075440776,
+    "units": "USD per CART share except rates and synergy change. Constant DASH price and mixed consideration, no fees or taxes."
   }
 }
