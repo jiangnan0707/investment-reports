@@ -1,0 +1,190 @@
+{
+  "schema_version": "valuation-thresholds.v1",
+  "mode": "enterprise",
+  "currency": "USD",
+  "amount_unit": "million",
+  "share_unit": "million",
+  "symbol": "TMDX",
+  "research_cutoff": "2026-12-24T05:01:23+08:00",
+  "regular_close": "2026-12-23T16:00:00-05:00",
+  "price_date": "2026-12-23",
+  "filing_period": "2026-09-30",
+  "share_date": "2026-11-02",
+  "price": 98.64,
+  "shares": 34.733883,
+  "net_debt": 373.567,
+  "net_debt_components": {
+    "bank_principal": 55,
+    "convertible_principal": 459.996,
+    "finance_lease_book_value": 351.533,
+    "cash_and_equivalents": 492.962
+  },
+  "cash_flows": [
+    65,
+    90,
+    120,
+    155,
+    195
+  ],
+  "discount_rate": 0.105,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "TTM": 727.65,
+    "Q3x4": 812.02
+  },
+  "steady_margins": [
+    0.15,
+    0.2,
+    0.25
+  ],
+  "sensitivity_rates": [
+    0.095,
+    0.105,
+    0.115
+  ],
+  "sources": [
+    "https://stockanalysis.com/stocks/tmdx/history/",
+    "https://qt.gtimg.cn/q=usTMDX",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/tmdx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/tmdx-20251231.htm",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526449729/tmdx-ex99_1.htm",
+    "https://investors.transmedics.com/news-releases/news-release-details/transmedics-reports-third-quarter-2026-financial-results",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "https://stockanalysis.com/stocks/tmdx/forecast/",
+    "https://canaccordgenuity.bluematrix.com/sellside/Disclosures.action?ajax=&page=ajax%2FcanaccordgenuityDisclosures.jsp&firmId=16975&companyList=9157",
+    "https://stockanalysis.com/stocks/tmdx/financials/ratios/",
+    "../SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm",
+    "../SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm",
+    "../SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm"
+  ],
+  "historical_inputs": {
+    "Q3_2026": {
+      "revenue": 203.005,
+      "equity": 550.712
+    },
+    "FY2025": {
+      "revenue": 605.494,
+      "net_income": 190.291,
+      "operating_cash": 192.84,
+      "cash_capex": 59.251,
+      "tax_valuation_allowance_release": 103.3
+    },
+    "9M2025": {
+      "revenue": 444.73,
+      "net_income": 84.908,
+      "operating_cash": 158.327,
+      "cash_capex": 43.737
+    },
+    "9M2026": {
+      "revenue": 566.886,
+      "net_income": 39.07,
+      "operating_cash": 77.846,
+      "cash_capex": 52.149
+    },
+    "quarterly_diluted_EPS_Q4_2025_through_Q3_2026": [
+      2.62,
+      0.2,
+      0.41,
+      0.46
+    ]
+  },
+  "year_end_comparables": [
+    {
+      "year": 2023,
+      "last_close": 78.93,
+      "end_shares_million": 32.670803,
+      "reported_sales_million": 241.623,
+      "diluted_eps": -0.77
+    },
+    {
+      "year": 2024,
+      "last_close": 62.35,
+      "end_shares_million": 33.617972,
+      "reported_sales_million": 441.54,
+      "diluted_eps": 1.01
+    },
+    {
+      "year": 2025,
+      "last_close": 121.65,
+      "end_shares_million": 34.267802,
+      "reported_sales_million": 605.494,
+      "diluted_eps": 4.87
+    }
+  ],
+  "operating_bridge": {
+    "years": [
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "revenue_scenario": [
+      903.9,
+      1037,
+      1220,
+      1440,
+      1700
+    ],
+    "ebit_margin_scenario": [
+      0.15,
+      0.17,
+      0.19,
+      0.2,
+      0.21
+    ],
+    "normalized_cash_tax_rate": 0.25,
+    "implied_net_reinvestment": [
+      36.68875,
+      42.2175,
+      53.85,
+      61.0,
+      72.75
+    ],
+    "comment": "沿用原有五年FCFF情景，以可观察的收入参照和假设的营业利润率反推允许的净再投资。2027年销售额取12月15日S&P Global汇总，2028年取Canaccord单家估计，其后三年为研究假设。各年均为情景，非同一套一致预测。净再投资=现金购建支出（含总部建设）减折旧摊销加营运资金净增加。未把股权薪酬加回。"
+  },
+  "smooth_transition": {
+    "method": "固定首年65，2028至2031按同一增速增长，2032起按3%永续增长。二分求解使现值等于企业价值的年增速。",
+    "growth_2028_2031": 0.5345196535218089,
+    "cash_flows_2027_to_2032": [
+      65.0,
+      99.74377747891758,
+      153.058786857905,
+      234.87171657766078,
+      360.4152651448245,
+      371.2277230991692
+    ]
+  },
+  "liquidity_stress": {
+    "date": "2026-09-30",
+    "lease_payment_assuming_purchase_2027": 374.59,
+    "bank_principal": 55,
+    "construction_estimate_through_2030": [
+      200,
+      240
+    ],
+    "committed": 57.5,
+    "incurred": 13.8,
+    "notes": "模拟已签未发生工程全部在购置窗口付款。排除期间经营现金、其余支出、利息和融资，仅作压力测试，不作为FCFF额外扣项。"
+  },
+  "market_snapshot": {
+    "date": "2026-12-15",
+    "treasury_10y": 0.0484,
+    "aggregate_2026_sales": 766.97,
+    "aggregate_2027_sales": 903.9,
+    "canaccord_2028_sales": 1037,
+    "guidance_2026": [
+      764,
+      774
+    ],
+    "ex_PAD_guidance": [
+      750,
+      760
+    ],
+    "9M_PAD": 9.385,
+    "Q3_transplant": 192.554,
+    "Q3_liver_US": 150.22,
+    "Q3_2025_liver_US": 107.883
+  },
+  "notes": "金额与股数单位为百万美元和百万股，价格为美元/股。2026年末近似为第0期，2027至2031年末显式期，第六年2032为稳态第一年。按11月2日基本在外股计价，可转债按本金留在债务内，未另计转股股份、封顶期权或激励稀释。融资租赁按账面值计入，FCFF在偿付其本息之前，购置与装修分开。全部非受限现金抵扣，未指定营运现金保留或少数权利估值。10.5%为名义美元情景回报要求，较12月15日美国十年期国债高5.66个百分点，不是拟合的WACC。3%为名义稳态增长假设。 采用腾讯美东16:00:01报价，另一日线为98.69美元。国债利率为上期定参参考。"
+}
