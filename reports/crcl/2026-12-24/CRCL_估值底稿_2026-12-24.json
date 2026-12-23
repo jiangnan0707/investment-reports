@@ -3,10 +3,10 @@
   "mode": "enterprise",
   "currency": "USD",
   "amount_unit": "million",
-  "research_cutoff": "2026-12-24T05:01:23+08:00",
-  "price": 46.81,
+  "research_cutoff": "2026-12-24T05:17:05+08:00",
+  "price": 46.82,
   "price_date": "2026-12-23",
-  "price_at": "2026-12-23T16:00:01-05:00",
+  "price_at": "2026-12-23T16:00:00-05:00",
   "shares": 256.553104,
   "shares_as_of": "2026-10-29",
   "financial_period": "2026-09-30",
@@ -346,8 +346,12 @@
     "2026-12-11": 44.08,
     "2026-12-14": 43.35,
     "2026-12-15": 40.77,
+    "2026-12-16": 40.71,
+    "2026-12-17": 44.86,
+    "2026-12-18": 45.58,
+    "2026-12-21": 46.18,
     "2026-12-22": 46.59,
-    "2026-12-23": 46.81
+    "2026-12-23": 46.82
   },
   "prior_scenario": {
     "price": 40.77,
@@ -369,53 +373,54 @@
     "December8K": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm",
     "VariationalRelease": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex991-final_circlexvaria.htm",
     "VariationalSlides": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex992-circlexvariational.htm",
-    "regular_close": "https://www.nasdaq.com/market-activity/stocks/crcl"
+    "regular_close": "https://www.nasdaq.com/market-activity/stocks/crcl",
+    "daily_prices": "https://www.nasdaq.com/market-activity/stocks/crcl/historical"
   },
   "results": {
     "mode": "enterprise",
     "currency": "USD",
     "amount_unit": "million",
-    "enterprise_value": 10810.678798240002,
+    "enterprise_value": 10813.244329280002,
     "explicit_fcff_pv": 1026.794321571488,
     "first_steady_year": 6,
-    "required_steady_fcff": 1318.9131460773267,
+    "required_steady_fcff": 1319.2589915974158,
     "margins": [
       {
         "fcff_margin": 0.12,
-        "required_revenue": 10990.942883977723,
+        "required_revenue": 10993.824929978466,
         "cagr_by_base": {
-          "TTM": 0.23951509385488223,
-          "Q3x4": 0.2124649179438609,
-          "TTM_ex_ARC": 0.2523613174089616,
-          "Q3x4_ex_ARC": 0.2611005563197808
+          "TTM": 0.23956925889651925,
+          "Q3x4": 0.21251790093139333,
+          "TTM_ex_ARC": 0.25241604381224514,
+          "Q3x4_ex_ARC": 0.26115566461533946
         }
       },
       {
         "fcff_margin": 0.16,
-        "required_revenue": 8243.207162983292,
+        "required_revenue": 8245.36869748385,
         "cagr_by_base": {
-          "TTM": 0.18148631839509743,
-          "Q3x4": 0.1557025155939078,
-          "TTM_ex_ARC": 0.19373113691117316,
-          "Q3x4_ex_ARC": 0.20206124217371357
+          "TTM": 0.18153794766201536,
+          "Q3x4": 0.15575301814541964,
+          "TTM_ex_ARC": 0.19378330125919518,
+          "Q3x4_ex_ARC": 0.20211377053545387
         }
       },
       {
         "fcff_margin": 0.2,
-        "required_revenue": 6594.565730386633,
+        "required_revenue": 6596.294957987079,
         "cagr_by_base": {
-          "TTM": 0.13835318772132132,
-          "Q3x4": 0.11351068751346283,
-          "TTM_ex_ARC": 0.1501509783294921,
-          "Q3x4_ex_ARC": 0.15817697214087012
+          "TTM": 0.1384029321319511,
+          "Q3x4": 0.11355934634226728,
+          "TTM_ex_ARC": 0.15020123828674392,
+          "Q3x4_ex_ARC": 0.15822758282260363
         }
       }
     ]
   },
   "sensitivity_fcff6": {
-    "r_10": 1098.8984485271458,
-    "r_12": 1557.326602616263,
-    "excess_cash_700": 1386.3154722813267
+    "r_10": 1099.1876754648122,
+    "r_12": 1557.7335234224834,
+    "excess_cash_700": 1386.6613178014159
   },
   "issuer_20261221": {
     "usdc-in-circulation": 67820,
@@ -460,9 +465,9 @@
     "amount_unit": "USD million",
     "preferred_cash": 100,
     "jv": 200,
-    "share_price_proxy": 46.81,
-    "max_shares_million": 4.272591326639606,
-    "shares_vs_preissue": 0.016653828232924463,
+    "share_price_proxy": 46.82,
+    "max_shares_million": 4.271678769756514,
+    "shares_vs_preissue": 0.016650271242699577,
     "issuance_note": "假设合资出资全用股票、交割前五个交易日的成交量加权平均收盘价等于模型收盘价。此为固定价格下全额发股情景，实际股数向上取整，股价变化会改变结果。",
     "omni_example_increment": 200,
     "usdc_outstanding": 67820,
@@ -471,7 +476,20 @@
     "net_reserve_margin": 0.37,
     "annual_extra_net_reserve": 2.5900000000000003,
     "stress_extra_fcff": 40.441395722400024,
-    "stress_total_fcff": 1359.3545417997268,
+    "stress_total_fcff": 1359.700387319816,
     "stress_note": "两项全用现金、立即支付且所得投资估值为零的压力测试，假设核心业务经营不变。基准情景未计该笔投入和对应资产。"
+  },
+  "close_check": {
+    "trading_date": "2026-12-23",
+    "session": "regular",
+    "final_close": 46.82,
+    "check_time": "2026-12-23T16:17:05-05:00",
+    "earlier_tencent": 46.81,
+    "earlier_nasdaq": 46.808,
+    "sources": [
+      "https://www.nasdaq.com/market-activity/stocks/crcl",
+      "https://finance.yahoo.com/quote/CRCL/history/",
+      "https://qt.gtimg.cn/q=usCRCL"
+    ]
   }
 }
