@@ -55,7 +55,11 @@
     "https://stockanalysis.com/stocks/tmdx/financials/ratios/",
     "../SEC_Filings/TMDX_2026-Q3_10-Q_2026-11-05.htm",
     "../SEC_Filings/TMDX_FY2025_10-K_2026-02-24.htm",
-    "../SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm"
+    "../SEC_Filings/TMDX_FY2024_10-K_2025-02-27.htm",
+    "https://investors.transmedics.com/static-files/bcc7a082-b31b-4914-97a7-86c04ff924e0",
+    "https://www.sec.gov/Archives/edgar/data/1756262/000119312526503539/0001193125-26-503539-index.htm",
+    "https://www.nasdaq.com/market-activity/stocks/tmdx",
+    "https://stockanalysis.com/stocks/tmdx/forecast/"
   ],
   "historical_inputs": {
     "Q3_2026": {
@@ -145,14 +149,14 @@
   },
   "smooth_transition": {
     "method": "固定首年65，2028至2031按同一增速增长，2032起按3%永续增长。二分求解使现值等于企业价值的年增速。",
-    "growth_2028_2031": 0.5345196535218089,
+    "growth_2028_2031": 0.5527175414381447,
     "cash_flows_2027_to_2032": [
       65.0,
-      99.74377747891758,
-      153.058786857905,
-      234.87171657766078,
-      360.4152651448245,
-      371.2277230991692
+      100.9266401934794,
+      156.71056462683157,
+      243.3272426247574,
+      377.8184779332362,
+      389.15303227123326
     ]
   },
   "liquidity_stress": {
@@ -168,6 +172,58 @@
     "notes": "模拟已签未发生工程全部在购置窗口付款。排除期间经营现金、其余支出、利息和融资，仅作压力测试，不作为FCFF额外扣项。"
   },
   "market_snapshot": {
+    "canaccord_2028_sales": 1037,
+    "guidance_2026": [
+      764,
+      774
+    ],
+    "ex_PAD_guidance": [
+      750,
+      760
+    ],
+    "9M_PAD": 9.385,
+    "Q3_transplant": 192.554,
+    "Q3_liver_US": 150.22,
+    "Q3_2025_liver_US": 107.883,
+    "date": "2026-12-23",
+    "aggregate_2026_sales": 767.01,
+    "aggregate_2027_sales": 903.86,
+    "average_target": 106.82,
+    "prior_average_target": 105.64,
+    "operating_reference": "经营情景和折现率仍用 12 月 15 日基准以保存可比性",
+    "source": "https://stockanalysis.com/stocks/tmdx/forecast/"
+  },
+  "notes": "金额与股数单位为百万美元和百万股，价格为美元/股。2026年末近似为第0期，2027至2031年末显式期，第六年2032为稳态第一年。按11月2日基本在外股计价，可转债按本金留在债务内，未另计转股股份、封顶期权或激励稀释。融资租赁按账面值计入，FCFF在偿付其本息之前，购置与装修分开。全部非受限现金抵扣，未指定营运现金保留或少数权利估值。10.5%为名义美元情景回报要求，较12月15日美国十年期国债高5.66个百分点，不是拟合的WACC。3%为名义稳态增长假设。 采用腾讯、Nasdaq 和 Yahoo 复核一致的常规收盘 98.64 美元。国债利率为上期定参参考。",
+  "fcf_yield": {
+    "ttm_fcf": 44.69600000000001,
+    "market_cap": 3426.1502191199997,
+    "ratio": 0.013045545916395953
+  },
+  "close_check": {
+    "trading_date": "2026-12-23",
+    "session": "regular",
+    "final_close": 98.64,
+    "check_time": "2026-12-23T16:17:05-05:00",
+    "earlier_tencent": 98.64,
+    "earlier_nasdaq": 98.76,
+    "sources": [
+      "https://www.nasdaq.com/market-activity/stocks/tmdx",
+      "https://finance.yahoo.com/quote/TMDX/history/",
+      "https://qt.gtimg.cn/q=usTMDX"
+    ]
+  },
+  "insider_transfer": {
+    "transaction": "2026-12-16",
+    "filing": "2026-12-18",
+    "annuity_transfer": 42208,
+    "gift_shares": [
+      16063,
+      16063
+    ],
+    "open_market_sales_in_these_two_transfers": 0,
+    "source": "https://investors.transmedics.com/static-files/bcc7a082-b31b-4914-97a7-86c04ff924e0"
+  },
+  "prior_market_snapshot": {
     "date": "2026-12-15",
     "treasury_10y": 0.0484,
     "aggregate_2026_sales": 766.97,
@@ -186,5 +242,39 @@
     "Q3_liver_US": 150.22,
     "Q3_2025_liver_US": 107.883
   },
-  "notes": "金额与股数单位为百万美元和百万股，价格为美元/股。2026年末近似为第0期，2027至2031年末显式期，第六年2032为稳态第一年。按11月2日基本在外股计价，可转债按本金留在债务内，未另计转股股份、封顶期权或激励稀释。融资租赁按账面值计入，FCFF在偿付其本息之前，购置与装修分开。全部非受限现金抵扣，未指定营运现金保留或少数权利估值。10.5%为名义美元情景回报要求，较12月15日美国十年期国债高5.66个百分点，不是拟合的WACC。3%为名义稳态增长假设。 采用腾讯美东16:00:01报价，另一日线为98.69美元。国债利率为上期定参参考。"
+  "results": {
+    "mode": "enterprise",
+    "currency": "USD",
+    "amount_unit": "million",
+    "enterprise_value": 3799.7172191199998,
+    "explicit_fcff_pv": 443.8004217533398,
+    "first_steady_year": 6,
+    "required_steady_fcff": 414.65207059406424,
+    "margins": [
+      {
+        "fcff_margin": 0.15,
+        "required_revenue": 2764.3471372937615,
+        "cagr_by_base": {
+          "TTM": 0.2491416069789305,
+          "Q3x4": 0.2265096670385509
+        }
+      },
+      {
+        "fcff_margin": 0.2,
+        "required_revenue": 2073.260352970321,
+        "cagr_by_base": {
+          "TTM": 0.1906621595012692,
+          "Q3x4": 0.1690897498300492
+        }
+      },
+      {
+        "fcff_margin": 0.25,
+        "required_revenue": 1658.608282376257,
+        "cagr_by_base": {
+          "TTM": 0.14719404166148675,
+          "Q3x4": 0.12640918708151894
+        }
+      }
+    ]
+  }
 }
