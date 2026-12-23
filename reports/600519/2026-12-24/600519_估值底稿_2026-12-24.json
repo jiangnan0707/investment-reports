@@ -1,0 +1,254 @@
+{
+  "schema_version": "valuation-thresholds.v1",
+  "asset": "贵州茅台 600519.SH 人民币普通股",
+  "mode": "enterprise",
+  "currency": "CNY",
+  "amount_unit": "亿元",
+  "shares_unit": "亿股",
+  "price_unit": "元/股",
+  "price_date": "2026-12-23",
+  "shares_basis": "2026-12-12 分派实施公告的分配前总股本，未另设潜在摊薄",
+  "financial_period_end": "2026-09-30",
+  "price": 1535.84,
+  "shares": 12.50081601,
+  "net_debt": 94.7899416523,
+  "cash_flows": [
+    685.42055403188,
+    685.42055403188,
+    685.42055403188,
+    685.42055403188,
+    685.42055403188
+  ],
+  "discount_rate": 0.08,
+  "terminal_growth": 0.03,
+  "revenue_bases": {
+    "滚动营业收入": 1713.5513850797,
+    "三季度营业收入乘四": 1610.6993073824
+  },
+  "steady_margins": [
+    0.4,
+    0.45
+  ],
+  "net_claims": {
+    "minority_book": 92.1687648122,
+    "lease": 1.9628970223,
+    "current_noncurrent_proxy": 0.6582798178,
+    "bank_borrowings_and_bonds": 0,
+    "excess_cash_deducted": 0,
+    "nonoperating_assets_deducted": 0
+  },
+  "model_notes": [
+    "人民币名义年末折现，基期为最近四季，前五年均为营业收入不变、自由现金流率40%的压力路径。",
+    "合并经营包含财务公司。存放同业和吸收存款视作营运，现金不整体抵减，扣减200亿元只作敏感性。",
+    "模型利率和增长为独立假设。FCFF率以营业收入为分母，包含正常经营、税费、营运资本和净投入。",
+    "第六年所需FCFF =（股价×股数 + 净权利要求 − 前五年FCFF现值）× (1+r)^5 × (r−g)。收入门槛除以基期后开六次方减一。"
+  ],
+  "accounting_CNY": {
+    "列序": [
+      "2025全年",
+      "2025年1—9月",
+      "2026年1—9月"
+    ],
+    "归母净利润": [
+      82320067101.68,
+      64626746712.18,
+      64467425981.95
+    ],
+    "营业收入": [
+      168838102514.79,
+      128453707655.86,
+      130970743649.04
+    ],
+    "合并经营净现金": [
+      61522204989.35,
+      38196802155.27,
+      84058979832.29
+    ],
+    "客户存款和同业存放净增加": [
+      -5099271966.87,
+      -8659745768.25,
+      -774901684.37
+    ],
+    "客户贷款及垫款净增加": [
+      -848113545.25,
+      358885355.55,
+      -1177564668.21
+    ],
+    "存放央行和同业净增加": [
+      12847265866.72,
+      12507272127.36,
+      -22715439598.84
+    ],
+    "拆出资金净增加": [
+      -900000000,
+      -2100000000,
+      200000000
+    ],
+    "购建长期资产": [
+      3127594916.41,
+      2282862269.89,
+      1449998414.96
+    ]
+  },
+  "cash": {
+    "formula": "经营净现金扣除四项资金流的净影响。四项为客户存款和同业存放增量，减贷款及垫款、存放央行和同业、拆出资金三个增量，按原表符号。余额仍含其他金融收支。",
+    "financial_contribution": [
+      -161.98424288340001,
+      -194.2590325116,
+      229.1810258268
+    ],
+    "cfo_minus_four": [
+      777.2062927769,
+      576.2270540643,
+      611.4087724960999
+    ],
+    "delta_fin_pct": 92.32881642045787,
+    "adjusted_cfo_growth": 0.06105530482064814,
+    "ttm_cfo": 1073.8438266637,
+    "ttm_capex": 22.9473106148,
+    "ttm_adjusted_cash_after_capex": 789.4407005938998,
+    "margin_reference_only": 0.4607044220953909
+  },
+  "stats": {
+    "market_cap": 19199.2532607984,
+    "ttm_parent": 821.6074637144998,
+    "ttm_sales": 1713.5513850797,
+    "ttm_eps": 65.72430656184818,
+    "pe": 23.36791486045938,
+    "pb": 7.07924692704673,
+    "ps": 11.204363888921494,
+    "parent_equity": 2712.0474054163,
+    "q3_sales": 402.6748268456,
+    "prior_q4_ni": 176.933203895,
+    "flat_q4": 178.52641119729992,
+    "growth_to_flat": 0.009004569335925305,
+    "q4_for_zhongxinjiantou": 188.5857401805,
+    "q4_for_huachuang_eps_proxy": 202.1310166978999,
+    "pe_window": [
+      "2021-12-23",
+      "2026-12-23"
+    ],
+    "daily_pe_ttm": 23.36791486,
+    "rank_lte": 536,
+    "n": 1212,
+    "quantile": 0.44224422442244227,
+    "min_median_p90_max": [
+      17.66162115,
+      24.89555167,
+      41.746187288,
+      54.97429952
+    ],
+    "total_return_since_dec16": 0.03132059021677369
+  },
+  "dividend": {
+    "paid": {
+      "2026-06-26": 28.02423,
+      "2026-12-18": 25.6
+    },
+    "paid_dps": 53.62423,
+    "gross_yield": 0.034915245077612254,
+    "interest_rate": 0.028,
+    "needed_ni_at_75": 716.7721217364737,
+    "record_date": "2026-12-17",
+    "ex_date": "2026-12-18",
+    "basis": "按实施公告发放日"
+  },
+  "results": {
+    "required_steady_fcff": 1216.4095256032924,
+    "enterprise_value": 19294.0432024507
+  },
+  "sensitivities": {
+    "资本成本 7%": 924.7687586988346,
+    "基准 8%": 1216.4095256032924,
+    "资本成本 9%": 1535.0540037683695,
+    "长期增速 2%": 1459.6914307239508,
+    "扣减 200 亿元现金": 1201.7162448352926,
+    "销量增 2%、吨价增 1%": 1198.4475459534654
+  },
+  "smooth": {
+    "growth": 0.09128638796922972,
+    "year6_sales": 2894.206809882672
+  },
+  "dividend_check": {
+    "years1_5_dps": 54,
+    "year6_dps": 96.99281908162563,
+    "r": 0.08,
+    "g": 0.03
+  },
+  "closes_unadjusted": {
+    "2026-11-30": 1465.5,
+    "2026-12-01": 1481.06,
+    "2026-12-02": 1481.78,
+    "2026-12-03": 1485.0,
+    "2026-12-04": 1513.0,
+    "2026-12-07": 1532.88,
+    "2026-12-08": 1502.0,
+    "2026-12-09": 1523.0,
+    "2026-12-10": 1525.52,
+    "2026-12-11": 1542.0,
+    "2026-12-14": 1539.8,
+    "2026-12-15": 1525.0,
+    "2026-12-16": 1514.02,
+    "2026-12-17": 1512,
+    "2026-12-18": 1516.44,
+    "2026-12-21": 1500.93,
+    "2026-12-22": 1530,
+    "2026-12-23": 1535.84
+  },
+  "peer_snapshot": {
+    "2026-12-23 PE_TTM": {
+      "茅台": 23.37,
+      "五粮液": 24.31,
+      "泸州老窖": 23.49,
+      "山西汾酒": 20.21
+    }
+  },
+  "quote_note": "腾讯行情字段时间为北京时间，盘后快照核对当日收盘。",
+  "price_checks": {
+    "san": {
+      "2026-12-09": 1670,
+      "2026-12-10": 1670,
+      "2026-12-11": 1670,
+      "2026-12-12": 1670,
+      "2026-12-13": 1675,
+      "2026-12-14": 1675,
+      "2026-12-15": 1675,
+      "2026-12-16": 1675
+    },
+    "yuan": {
+      "2026-12-09": 1680,
+      "2026-12-10": 1685,
+      "2026-12-11": 1690,
+      "2026-12-12": 1690,
+      "2026-12-13": 1700,
+      "2026-12-14": 1700,
+      "2026-12-15": 1700,
+      "2026-12-16": 1700
+    },
+    "2026-12-23 元/瓶": {
+      "百荣散瓶": 1680,
+      "百荣原箱": 1690,
+      "新浪飞天": 1753,
+      "新浪1935": 678
+    }
+  },
+  "sources": {
+    "line": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=sh600519,day,2026-11-30,2026-12-23,20",
+    "hist": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_VALUEANALYSIS_DET&columns=TRADE_DATE%2CPE_TTM&filter=%28SECURITY_CODE%3D%22600519%22%29%28TRADE_DATE%3E%3D%272021-12-23%27%29%28TRADE_DATE%3C%3D%272026-12-23%27%29&pageSize=2000&sortTypes=1&sortColumns=TRADE_DATE&source=WEB&client=WEB",
+    "quote": "https://qt.gtimg.cn/q=sh600519,sz000858,sz000568,sh600809",
+    "hc": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/849310980222/index.phtml",
+    "zx": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849297670589/index.phtml",
+    "san": "https://www.jiupaiming.com/bairong-jiujia/26feitian-san-53du",
+    "yuan": "https://www.jiupaiming.com/bairong-jiujia/26feitian-yuan-53du",
+    "stats": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+    "2026Q3": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+    "2025FY": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF",
+    "2025Interim": "https://static.cninfo.com.cn/finalpage/2025-12-11/1224867074.PDF",
+    "2025Final": "https://static.cninfo.com.cn/finalpage/2026-06-22/1225379934.PDF",
+    "2026Interim": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720858.PDF",
+    "dividend_plan": "https://www.moutai.com.cn/mtjt/2024-11/27/article_2024112721203337241.html",
+    "retail": "https://finance.sina.com.cn/chanjing/jync/2026-12-23/doc-inkfasik7721363.shtml",
+    "ms": "https://finance.sina.com.cn/stock/bxjj/2026-12-22/doc-inkezefv8230969.shtml",
+    "sse_dec": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-12/600519_20261212_MQD4.pdf"
+  }
+}
