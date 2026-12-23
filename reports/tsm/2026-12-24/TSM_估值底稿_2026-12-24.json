@@ -3,9 +3,9 @@
   "mode": "enterprise",
   "currency": "USD",
   "amount_unit": "billion",
-  "price": 349.84,
+  "price": 349.85,
   "shares": 5.186472994,
-  "net_debt": -88.96105764168355,
+  "net_debt": -88.9825971974214,
   "cash_flows": [
     58,
     75,
@@ -24,7 +24,7 @@
     0.3,
     0.35
   ],
-  "as_of": "2026-12-24T05:02:51+08:00",
+  "as_of": "2026-12-24T05:30:07+08:00",
   "quote_at": "2026-12-23T16:00:00-05:00",
   "security": "NYSE TSM, USD per ADS. TWSE 2330 ordinary, TWD. One ADS represents five shares.",
   "share_basis": "2026-11-26 shares outstanding divided by 5, in billions of ADS equivalents, no future dilution modelled.",
@@ -34,7 +34,7 @@
     "interest_bearing_debt": 1031.58,
     "non_controlling_interests": 45.326006,
     "cash_and_marketable_securities": 4016.98,
-    "TWD_per_USD_2026_12_24": 33.049
+    "TWD_per_USD_2026_12_24": 33.041
   },
   "quarterly_revenue_USD_billion": {
     "2025Q4": 33.73,
@@ -75,7 +75,7 @@
       533,
       543
     ],
-    "TWD_per_USD_simple_mean": 32.64780392156863,
+    "TWD_per_USD_simple_mean": 32.6948947368421,
     "daily_closes": {
       "2026/10/01": 31.842,
       "2026/10/02": 31.83,
@@ -127,20 +127,31 @@
       "2026/12/10": 33.008,
       "2026/12/11": 33.096,
       "2026/12/14": 33.04,
-      "2026/12/15": 33.118
+      "2026/12/15": 33.118,
+      "2026/12/16": 33.098,
+      "2026/12/17": 33.12,
+      "2026/12/18": 33.105,
+      "2026/12/21": 33.032,
+      "2026/12/22": 33.12,
+      "2026/12/23": 33.096
     },
     "source": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
-    "method": "四季度至12月15日的银行间收盘算术均值，只作情景。12月所需台币营收=季度美元目标×假设平均汇率−10月−11月。"
+    "method": "四季度截至12月23日共57个新台币银行间收盘价的算术平均数，仅为敏感性情景。12月所需台币营收=季度美元目标×假设平均汇率−10月−11月。所有结果基于未取整的均值。",
+    "december_required": [
+      5611.4613473684185,
+      5938.410294736841,
+      6265.35924210526
+    ]
   },
   "adr_crosscheck": {
-    "adr": 349.86,
+    "adr": 351.7,
     "local": 2065,
-    "fx": 33.049,
     "ratio": 5,
-    "adr_at": "2026-12-23T16:02:00-05:00",
+    "fx": 33.041,
+    "adr_at": "2026-12-23T16:30:00-05:00",
     "local_at": "2026-12-23T14:30:00+08:00",
-    "fx_at": "2026-12-24T05:02:47+08:00",
-    "premium": 0.11985696271186441
+    "fx_at": "2026-12-24T05:29:38+08:00",
+    "premium": 0.125474062953995
   },
   "sources": [
     "https://api.nasdaq.com/api/quote/TSM/info?assetclass=stocks",
@@ -166,6 +177,76 @@
     "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=1&spoke_date=20261217&spoke_time=65326",
     "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=2&spoke_date=20261217&spoke_time=65550",
     "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=1&spoke_date=20261223&spoke_time=163521",
-    "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=3&spoke_date=20261217&spoke_time=171817"
-  ]
+    "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=2330&seq_no=3&spoke_date=20261217&spoke_time=171817",
+    "https://udn.com/news/story/7251/9954218?from=udn-catebreaknews_ch2",
+    "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1m&range=1d&includePrePost=true"
+  ],
+  "close_check": {
+    "trading_date": "2026-12-23",
+    "session": "regular",
+    "final_close": 349.85,
+    "check_time": "2026-12-23T16:17:05-05:00",
+    "earlier_tencent": 349.74,
+    "earlier_nasdaq": 349.84,
+    "sources": [
+      "https://www.nasdaq.com/market-activity/stocks/tsm",
+      "https://finance.yahoo.com/quote/TSM/history/",
+      "https://qt.gtimg.cn/q=usTSM"
+    ]
+  },
+  "post_checks": {
+    "ndq_minute": "2026-12-23T16:30:00-05:00",
+    "ndq_price": 351.7,
+    "post_source": "https://api.nasdaq.com/api/quote/TSM/info?assetclass=stocks",
+    "y_price": 351.5,
+    "y_date": "2026-12-23T16:29:17-05:00",
+    "y_source": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1m&range=1d&includePrePost=true"
+  },
+  "results": {
+    "mode": "enterprise",
+    "currency": "USD",
+    "amount_unit": "billion",
+    "enterprise_value": 1725.5049797534787,
+    "explicit_fcff_pv": 341.11728582871257,
+    "first_steady_year": 6,
+    "required_steady_fcff": 144.92206462128044,
+    "margins": [
+      {
+        "fcff_margin": 0.25,
+        "required_revenue": 579.6882584851218,
+        "cagr_by_base": {
+          "TTM": 0.24381819439275154,
+          "Q3x4": 0.20764312435312227
+        }
+      },
+      {
+        "fcff_margin": 0.3,
+        "required_revenue": 483.07354873760147,
+        "cagr_by_base": {
+          "TTM": 0.20659085942816358,
+          "Q3x4": 0.17149850505856046
+        }
+      },
+      {
+        "fcff_margin": 0.35,
+        "required_revenue": 414.063041775087,
+        "cagr_by_base": {
+          "TTM": 0.17598621979519624,
+          "Q3x4": 0.1417839673611101
+        }
+      }
+    ]
+  },
+  "packaging_revision": {
+    "source": "https://udn.com/news/story/7251/9954218?from=udn-catebreaknews_ch2",
+    "reported_date": "2026-12-22",
+    "source_type": "经济日报转述摩根大通，未取得原研报",
+    "coverage": "全市场 CoWoS 消耗量估计相对旧预测的修订",
+    "revision": {
+      "2026": -0.04,
+      "2027": -0.05,
+      "2028": -0.06
+    },
+    "projected_yoy_2028": 0.37
+  }
 }
