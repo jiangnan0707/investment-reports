@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="report-updated-at" content="2026-12-24T05:12:05+08:00"><meta name="report-schema" content="research.v2"><title>iShares 微型黄金信托 2026-12-24 · 移动版 · 投资研究档案</title>
+<style>
+  .main-content { min-width:0; overflow-wrap:anywhere; }
+  .report-brief p { margin-bottom: 8px; }
+  :root {
+    --bg-page:       #f2f7f2;
+    --bg-card:       #ffffff;
+    --text-primary:  #1a2a1e;
+    --text-secondary:#4a5a4e;
+    --text-muted:    #6b7d6f;
+    --accent:        #2d6a4f;
+    --accent-light:  #40916c;
+    --accent-subtle: #d8f3dc;
+    --border:        #cfe0d2;
+    --border-light:  #e4efe6;
+    --green:         #2d6a4f;
+    --red:           #c1121f;
+    --amber:         #bc6c25;
+    --bg-hover:      #f6faf6;
+    --bg-stripe:     #f9fcf9;
+    --shadow-sm:     0 1px 2px rgba(26,42,30,0.04);
+    --shadow-md:     0 2px 8px rgba(26,42,30,0.06);
+    --shadow-lg:     0 4px 16px rgba(26,42,30,0.08);
+    --radius-sm:     6px;
+    --radius-md:     10px;
+    --radius-lg:     14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg-page); color: var(--text-primary); line-height: 1.72; font-size: 15px;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  
+  header {
+    background: linear-gradient(160deg, #143621 0%, #1b4d30 35%, #2d6a4f 70%, #1a3c2a 100%);
+    color: #fff; padding: 56px 32px 48px; text-align: center; margin-bottom: 36px;
+    position: relative; overflow: hidden;
+  }
+  header::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 80%, rgba(64,145,108,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 20%, rgba(45,106,79,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; position: relative; }
+  header .subtitle { font-size: 16px; opacity: 0.82; font-weight: 400; position: relative; }
+  header .meta { font-size: 13px; opacity: 0.55; margin-top: 12px; font-weight: 400; position: relative; }
+
+  
+  .page-layout { display: flex; gap: 36px; align-items: flex-start; }
+  .sidebar {
+    position: sticky; top: 28px; width: 300px; flex-shrink: 0;
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 28px 24px;
+    box-shadow: var(--shadow-sm); max-height: calc(100vh - 56px); overflow-y: auto; font-size: 13.5px;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .sidebar h3 {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 14px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border-light);
+  }
+  .sidebar-group { margin-bottom: 16px; }
+  .sidebar-group-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; padding: 4px 0;
+  }
+  .sidebar-group a {
+    display: block; padding: 5px 10px; margin: 1px 0; color: var(--text-secondary);
+    text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 460;
+    transition: all 0.15s ease; border-left: 2px solid transparent;
+  }
+  .sidebar-group a:hover,
+  .sidebar-group a.active { background: var(--accent-subtle); color: var(--accent); border-left-color: var(--accent); font-weight: 550; }
+  .main-content { flex: 1; min-width: 0; }
+
+  
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg); padding: 36px 38px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .card h2 {
+    font-size: 21px; font-weight: 700; color: var(--accent);
+    padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid var(--accent-subtle); position: relative;
+  }
+  .card h2::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 48px; height: 2px; background: var(--accent); }
+  .card h3 { font-size: 17px; font-weight: 650; margin: 28px 0 12px; color: var(--text-primary); letter-spacing: -0.2px; }
+  .card h3:first-of-type { margin-top: 0; }
+  .card h4 { font-size: 15px; font-weight: 600; margin: 18px 0 8px; color: var(--text-secondary); }
+
+  
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 20px 0; font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--border-light); border-radius: var(--radius-sm); overflow: hidden; }
+  thead th { background: var(--accent-subtle); color: #1a3c2a; font-weight: 650; font-size: 13px; letter-spacing: 0.2px; padding: 12px 14px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid var(--border-light); color: var(--text-primary); }
+  tbody tr:nth-child(even) td { background: var(--bg-stripe); }
+  tbody tr:hover td { background: var(--bg-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  
+  .metric-positive { color: var(--green); font-weight: 650; }
+  .metric-negative { color: var(--red); font-weight: 650; }
+  .metric-warn     { color: var(--amber); font-weight: 650; }
+
+  
+  .tag { display: inline-block; padding: 3px 11px; border-radius: 100px; font-size: 11.5px; font-weight: 650; letter-spacing: 0.3px; margin-right: 5px; line-height: 1.5; }
+  .tag-bull { background: #d8f3dc; color: #1b5e20; }
+  .tag-bear { background: #fce4e4; color: #8b0e18; }
+  .tag-hold { background: #fef3cd; color: #7a5a10; }
+
+  
+  .summary-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 20px 0; }
+  .summary-item { background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 18px 14px 16px; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .summary-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .summary-item .value { font-size: 22px; font-weight: 750; color: var(--text-primary); letter-spacing: -0.3px; font-variant-numeric: tabular-nums; }
+  .summary-item .label { font-size: 11.5px; color: var(--text-muted); margin-top: 6px; font-weight: 450; letter-spacing: 0.1px; }
+
+  
+  .quote { border-left: 3px solid var(--accent-light); padding: 14px 20px; margin: 18px 0; color: var(--text-secondary); font-size: 14px; background: var(--bg-stripe); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.65; }
+
+  
+  .src-badge { display: inline-block; padding: 1px 8px; border-radius: 100px; font-size: 10px; font-weight: 700; margin-left: 5px; vertical-align: middle; cursor: help; letter-spacing: 0.3px; }
+  .src-s { background: #d8f3dc; color: #1b5e20; }
+  .src-2 { background: #fff3cd; color: #7a5800; }
+  .src-3 { background: #ffcdd2; color: #880e10; }
+  .src-e { background: #dbeafe; color: #1e3a5f; }
+  .src-t { background: #f3e8f5; color: #5c007a; }
+  .caveat-inline { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; margin-top: 6px; line-height: 1.5; }
+
+  
+  .stale-warning { background: #fff8e1; border: 1px solid #ffcc02; border-radius: var(--radius-sm); padding: 12px 16px; margin: 14px 0; font-size: 13px; color: #6d4c00; line-height: 1.6; }
+
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
+  .box-green { background: #f2faf4; border: 1px solid #d8f3dc; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-green h4 { color: var(--accent); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-green ol, .box-green ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-green li { margin-bottom: 6px; line-height: 1.65; }
+  .box-red { background: #fef5f5; border: 1px solid #fce4e4; border-radius: var(--radius-md); padding: 22px 24px; }
+  .box-red h4 { color: var(--red); margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .box-red ol, .box-red ul { padding-left: 20px; font-size: 13.5px; color: var(--text-primary); }
+  .box-red li { margin-bottom: 6px; line-height: 1.65; }
+
+  
+  .footnote { font-size: 12px; color: var(--text-muted); margin-top: 36px; border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.8; }
+
+  
+  .chart { margin: 20px 0; padding: 16px 20px 12px; background: var(--bg-stripe); border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); margin: 0 0 10px; }
+  .chart-title small { font-weight: 450; color: var(--text-muted); margin-left: 6px; font-size: 11.5px; }
+  .chart-legend { display: flex; gap: 18px; font-size: 11.5px; color: var(--text-muted); margin: 0 0 8px; justify-content: flex-end; }
+  .chart-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 12.5px; }
+  .bar-label { flex: 0 0 165px; text-align: right; color: var(--text-secondary); }
+  .bar-label strong { color: var(--text-primary); }
+  .bar-track { flex: 1; height: 18px; background: #e9f1eb; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; }
+  .bar-value { flex: 0 0 96px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+  .c-main { background: var(--accent); }
+  .c-sub  { background: #9ec3ad; }
+  .c-neg  { background: #cf6f6f; }
+  .c-warn { background: var(--amber); }
+  .bar-group { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin: 10px 0 2px; letter-spacing: 0.5px; }
+  .stacked-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; font-size: 11.5px; color: #fff; font-weight: 650; }
+  .stacked-bar div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .stacked-bar + .stacked-bar { margin-top: 8px; }
+  
+
+  
+  .timeline { position: relative; margin: 18px 0 6px; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: var(--border-light); }
+  .tl-item { position: relative; margin-top: 30px; }
+  .tl-item:first-child { margin-top: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -29px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--accent); }
+  .tl-item.tl-future::before { border-color: var(--amber); border-style: dashed; }
+  .tl-date { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tl-item.tl-future .tl-date { color: var(--amber); }
+  .tl-text { font-size: 12.5px; color: var(--text-secondary); margin-top: 1px; }
+  .tl-text strong { color: var(--text-primary); }
+
+  
+  .col-chart { display: flex; align-items: flex-end; gap: 30px; height: 250px; margin: 18px 0 4px; padding: 0 6px; }
+  .col-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+  .col { display: flex; flex-direction: column; border-radius: 4px 4px 0 0; overflow: hidden; }
+  .col-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 650; color: #fff; white-space: nowrap; }
+  .col-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-top: 8px; }
+  .col-label small { display: block; font-weight: 450; color: var(--text-muted); font-size: 11px; }
+
+  
+  h2 svg.h2-ico { width: 18px; height: 18px; vertical-align: -3.5px; margin-right: 8px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  
+  
+  @media (max-width: 1100px) { .summary-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) {
+    .page-layout { flex-direction: column; }
+    .sidebar { position: static; width: 100%; max-height: none; padding: 18px 16px; margin-bottom: 20px; }
+    .sidebar-group a { display: inline-block; margin: 2px 4px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 14px; line-height: 1.65; }
+    .container { padding: 20px 14px 60px; }
+    .card { padding: 22px 16px; margin-bottom: 20px; }
+    .card h2 { font-size: 19px; }
+    .card h3 { font-size: 16px; }
+    .chart { padding: 12px 12px 8px; }
+    .bar-row { gap: 6px; font-size: 11px; }
+    .bar-label { flex: 0 0 84px; font-size: 10.5px; }
+    .bar-value { flex: 0 0 80px; font-size: 11px; }
+    .bar-track { height: 15px; }
+    .stacked-bar div { font-size: 10px; }
+    h2 svg.h2-ico { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
+    table { font-size: 13px; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    thead th, tbody td { padding: 9px 10px; }
+    header { padding: 36px 16px 32px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 14px; }
+    .two-col { grid-template-columns: 1fr; }
+    thead th { white-space: normal; }
+    .main-content { min-width: 0; max-width: 100%; }
+    code { overflow-wrap: anywhere; }
+    .quote { padding: 12px 14px; font-size: 13.5px; }
+    .summary-item { padding: 14px 10px 12px; }
+    .summary-item .value { font-size: 19px; }
+    table::-webkit-scrollbar { height: 4px; }
+    table::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  }
+  @media (max-width: 640px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  
+  @media print {
+    @page { size: A4; margin: 12mm 11mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { background: #fff; font-size: 12px; line-height: 1.6; }
+    .container { max-width: 100%; padding: 0; }
+    .sidebar { display: none; }
+    header { background: #1a3c2a !important; padding: 26px 20px 22px; margin-bottom: 16px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { font-size: 13px; }
+    header .meta { font-size: 11px; }
+    .card { box-shadow: none; border: 1px solid #cfcfcf; break-inside: auto; padding: 16px 18px; margin-bottom: 14px; }
+    .card h2 { font-size: 16.5px; break-after: avoid; }
+    .card h3 { font-size: 13.5px; break-after: avoid; }
+    table { font-size: 10.5px; margin: 12px 0; }
+    
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    thead th { white-space: normal; padding: 6px 7px; }
+    thead { display: table-header-group; }
+    tbody td { padding: 6px 7px; }
+    tr, td, th { break-inside: avoid; }
+    .summary-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .summary-item { padding: 10px 6px 8px; }
+    .summary-item .value { font-size: 15px; }
+    .two-col { gap: 14px; }
+    .box-green li, .box-red li { font-size: 11.5px; }
+    .quote { font-size: 11px; padding: 10px 14px; }
+    .stale-warning { font-size: 11px; }
+    .src-badge { font-size: 8px; padding: 1px 5px; }
+    .tag { font-size: 9px; }
+    .footnote { font-size: 10.5px; }
+    a { color: inherit; text-decoration: none; }
+    .chart { break-inside: avoid; padding: 10px 12px 8px; margin: 12px 0; }
+    .chart-title { font-size: 12px; }
+    .bar-row { font-size: 11px; margin: 4px 0; }
+    .bar-label { flex: 0 0 150px; }
+    .bar-track { height: 14px; }
+    .bar-value { flex: 0 0 84px; }
+    h2 svg.h2-ico { width: 14px; height: 14px; vertical-align: -2.5px; margin-right: 6px; }
+  }
+
+
+header{margin-bottom:0;padding:42px 24px 38px}header h1{line-height:1.36}header .subtitle{font-size:20px;font-weight:550;opacity:1;color:#f5f4dc}header .meta{opacity:.92}
+body{font-variant-numeric:tabular-nums}html{scroll-padding-top:16px}.card p+p{margin-top:13px}.card p+h3,.card table+h3,.card figure+h3{margin-top:25px}
+.card a,.footnote a,.mobile-toc a{color:#216047;text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #a55a11;outline-offset:3px}
+.refs{font-size:11px;font-weight:550;margin-left:4px;vertical-align:super;line-height:1.2}.refs a{text-decoration:none;display:inline-block}.refs a:hover{text-decoration:underline}
+.report-brief{border-left:4px solid var(--accent);padding:2px 0 2px 18px}.report-brief .brief-judgment{font-size:19px;font-weight:700;color:#1d5039;line-height:1.55}
+.report-brief p+p{margin-top:6px}.brief-links{font-size:12px;line-height:2}.brief-links a{display:inline-block}.grades{font-size:12.5px;color:var(--text-secondary);line-height:2.1}
+.summary-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.summary-item{padding:14px 6px}.summary-item .value{font-size:clamp(19px,1.9vw,25px);line-height:1.4}.summary-item .label,.caveat-inline,.chart-legend,.footnote{color:#506557}.summary-item .label{font-size:12px}
+.market-mobile-summary{background:#f2f8f3;border-left:3px solid #548967;padding:14px 16px}.card .box-green h4,.card .box-red h4{margin-top:0}.box-green,.box-red{font-size:14px;padding:18px}
+caption{padding:0 0 9px;font-size:13px;font-weight:620;color:#405f4d;text-align:left}thead th{text-align:left;white-space:normal}td,th{vertical-align:top;overflow-wrap:break-word}th:first-child,td:first-child{font-weight:600}table{line-height:1.62}tr:last-child td{border-bottom:none}
+.chart-legend{flex-wrap:wrap;justify-content:flex-start;gap:8px 18px}.chart-title{font-size:15px}.caveat-inline{font-size:12.5px;font-style:normal}.footnote ul{margin:14px 0;list-style:none;columns:2;column-gap:24px}.footnote li{break-inside:avoid;margin-bottom:6px}.mobile-toc{display:none}
+@media(max-width:1100px){.sidebar{width:246px;padding:22px 15px}.page-layout{gap:20px}.card{padding:24px}.summary-item .value{font-size:19px}}
+@media(max-width:900px){.sidebar{display:none}.mobile-toc{display:block;background:white;border:1px solid var(--border);border-radius:10px;padding:12px 16px;width:100%}.mobile-toc summary{font-weight:650;cursor:pointer;color:var(--accent)}.mobile-toc a{display:block;padding:7px 0}.main-content{width:100%}.container{padding-top:20px}}
+@media(max-width:640px){header{padding:30px 15px 26px}header h1{font-size:22px}header .subtitle{font-size:17px}header .meta{font-size:12px}.card{padding:20px 14px}.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary-item .value{font-size:clamp(16px,4.7vw,20px)}.report-brief .brief-judgment{font-size:17px}.report-brief{padding-left:12px}.chart{padding:12px 6px}.chart-title,.chart-legend,.chart .caveat-inline{padding-inline:5px}.chart svg{min-width:0}.footnote ul{columns:1}.card table{display:table;table-layout:fixed;font-size:12.5px;width:100%}thead th,tbody td{padding:8px 5px;overflow-wrap:anywhere}th{font-size:12px}.market-constituents th:nth-child(1){width:25%}.market-constituents th:nth-child(2){width:24%}tbody td:first-child{font-weight:550}.page-layout{gap:16px}.card h2{font-size:18px;margin-bottom:16px}.card .two-col{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.page-layout{display:block}.sidebar,.mobile-toc{display:none}.card{break-inside:auto}tr,figure{break-inside:avoid}.footnote ul{columns:1}}
+
+.gold-figure {margin:22px 0;padding:16px 15px 12px;background:#fafcfb;border:1px solid #d9e9df;border-radius:12px}
+.gold-plot {width:100%;height:auto;max-width:780px;display:block;margin:0 auto;font-family:inherit;font-variant-numeric:tabular-nums}
+.gold-figure figcaption,.gold-note,.gold-table caption {font-size:13px;line-height:1.65;color:#52695e;text-align:left;padding:8px 0}
+.gold-table {overflow-x:auto;width:100%;max-width:100%;margin:8px 0 15px}
+.gold-table table {margin:0;width:100%;font-variant-numeric:tabular-nums}
+.gold-table small {display:block;font-size:12px;font-weight:400;color:#53655d}
+.gold-table td,.gold-table th {vertical-align:middle;padding:10px 9px}
+.gold-prices td:not(:first-child),.gold-daily td:not(:first-child),.gold-timing td:nth-child(3),.gold-timing td:nth-child(4) {text-align:right;white-space:nowrap}
+.gold-prices td:nth-child(2),.gold-evidence td:nth-child(4) {font-weight:650;color:#17523d;background:#f0f7f1}
+.gold-prices td:first-child {min-width:154px}
+.gold-daily td {font-size:13px}
+.gold-drivers td:first-child {font-weight:650;color:#15583e}
+.gold-factor {padding-top:24px;margin-top:25px;border-top:1px solid #cbded3}
+.gold-factor h3 {line-height:1.65}
+.gold-factor .gold-read strong, .gold-read strong {color:#185c42}
+.gold-factor .gold-counter strong {color:#8d521f}
+.gold-evidence td:nth-child(2) {font-size:13px;color:#4f6558}
+.price-history {padding:12px 16px;margin:14px 0 26px;background:#f5f9f6;border-radius:8px}
+.price-history summary {color:#195d43;font-weight:650;cursor:pointer}
+.gold-note a {display:inline-block}
+@media (max-width:760px) {
+ .card .gold-figure,.gold-figure{padding:9px 0;margin:15px 0;background:white;border:0}
+ .gold-table table,.card .gold-table table {display:table;table-layout:auto;width:100%;min-width:565px}
+ .gold-table .gold-daily,.card .gold-table .gold-daily {min-width:760px}
+ .card .gold-table td,.card .gold-table th {padding:9px 7px;font-size:13px}
+ .card .gold-drivers td:first-child,.gold-drivers td:first-child {min-width:88px}
+ .card .gold-evidence td:first-child {min-width:108px}
+ .card .gold-plot {min-width:0;max-width:100%;height:auto}
+ .price-history {padding:10px 6px}
+}
+
+main table.gold-prices a {color:#11604a;text-decoration-color:#9dc3b8}
+main table.gold-prices th:not(:first-child) {text-align:right}
+main table.gold-prices td:first-child small {display:inline;font-size:12px;color:#54665d}
+main table.gold-prices caption,main table.gold-drivers caption {white-space:normal;text-align:left;line-height:1.65;color:#516b60;font-size:13px;padding:6px 0 12px}
+@media (max-width:760px) {
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) {
+  display:block!important; min-width:0!important; width:100%!important; max-width:100%!important;
+  overflow:visible; border:0; border-radius:0; table-layout:auto; margin:4px 0 12px;
+ }
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) caption {
+  display:block; padding:6px 0 12px; width:100%; font-size:12px; line-height:1.6; white-space:normal;
+ }
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) thead {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);
+ }
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody {display:block}
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:4px;
+  border-top:1px solid #c4dfd0; border-bottom:0; padding:10px 5px; background:#fff;
+ }
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr:nth-child(even) {background:#f4f9f6}
+ main table:is(.gold-prices,.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr td {
+  display:block;min-width:0!important;max-width:none;width:auto!important;line-height:1.48;
+  border:0; padding:1px 0!important; color:#233c32; background:transparent; word-break:normal; white-space:normal;
+  font-size:13px;font-weight:450;text-align:left;font-variant-numeric:tabular-nums;
+ }
+ main table.gold-prices tbody tr td:first-child {grid-column:1/3; margin-right:-31%;font-size:14px;font-weight:650}
+ main table.gold-prices tbody tr td:first-child br {display:none}
+ main table.gold-prices tbody tr td:first-child small {margin-left:5px;font-weight:400;font-size:11px;display:inline-block;white-space:nowrap}
+ main table.gold-prices tbody tr td:nth-child(2) {grid-column:3/5;grid-row:1;text-align:right;justify-self:end;white-space:nowrap;font-size:15px;font-weight:700;color:#144f3a}
+ main table.gold-prices tbody tr td:nth-child(n+3) {text-align:center;font-size:clamp(11px,3.3vw,14px);white-space:nowrap}
+ main table.gold-prices tbody td:nth-child(3)::before {content:"近一周"}
+ main table.gold-prices tbody td:nth-child(4)::before {content:"近一月"}
+ main table.gold-prices tbody td:nth-child(5)::before {content:"月内"}
+ main table.gold-prices tbody td:nth-child(6)::before {content:"年内"}
+ main table.gold-prices tbody td:nth-child(n+3)::before {display:block;font-size:11px;color:#5a7267}
+ main table:is(.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px 8px;padding:10px 8px}
+ main table:is(.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr td:first-child {color:#15583e;font-size:14px;font-weight:650}
+ main table:is(.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr td:nth-child(2) {font-size:12px;color:#4c6659;text-align:right}
+ main table:is(.gold-drivers,.gold-evidence,.gold-timing,.gold-stage,.gold-model,.gold-freq) tbody tr td:nth-child(5) {grid-column:1/-1;font-size:12px;color:#4d655a}
+ main table.gold-drivers tbody tr td:first-child {grid-column:1;grid-row:1}
+ main table.gold-drivers tbody tr td:nth-child(2) {grid-column:1/-1;grid-row:2;text-align:left;color:#203c32;font-size:14px}
+ main table.gold-drivers tbody tr td:nth-child(3) {grid-column:2;grid-row:1;text-align:right;font-weight:600;color:#355a4e}
+ main table.gold-drivers tbody tr td:nth-child(4) {grid-column:1/-1;color:#4c6559}
+ main table.gold-drivers tbody tr td:nth-child(4)::before {content:"复核　";color:#925222;font-weight:600}
+ main .gold-evidence tbody td:nth-child(3)::before {content:"前值  ";color:#597266}
+ main .gold-evidence tbody td:nth-child(4)::before {content:"本期  ";color:#597266}
+ main table.gold-evidence tbody tr td:nth-child(4) {font-weight:650;text-align:right}
+ main .gold-timing tbody td:nth-child(3)::before {content:"美元 "}
+ main .gold-timing tbody td:nth-child(4)::before {content:"人民币 "}
+ main .gold-stage tbody td:nth-child(2)::before {content:"伦敦金 "}
+ main .gold-stage tbody td:nth-child(3)::before {content:"DXY "}
+ main .gold-stage tbody td:nth-child(4)::before {content:"实际利率 "}
+ main .gold-model tbody td:nth-child(2)::before {content:"样本 / R²  "}
+ main .gold-model tbody td:nth-child(3)::before {content:"实际 / 拟合  "}
+ main .gold-model tbody td:nth-child(4)::before {content:"贡献  "}
+ main .gold-model tbody td:nth-child(5)::before {content:"残差  "}
+ main .gold-freq tbody td:nth-child(2)::before {content:"下跌次数 / 周数  "}
+ main .gold-freq tbody td:nth-child(3)::before {content:"下跌频率  "}
+ main .gold-freq tbody td:nth-child(4)::before {content:"平均收益  "}
+}
+@media (max-width:370px) {
+ main table.gold-prices tbody tr td:nth-child(2) {font-size:13px}
+ main table.gold-prices tbody tr td:first-child {font-size:13px;margin-right:-22%}
+ main table.gold-prices tbody tr td:nth-child(n+3) {white-space:normal}
+ main table.gold-prices tbody tr td:first-child small {display:block;margin-left:0}
+}
+</style><link rel="stylesheet" href="../../../assets/site.css?v=ecf28f77a3">
+</head><body class="research compact"><div class="archive-bar"><a class="archive-brand" href="../../../index.html"><span aria-hidden="true">∿</span> 投资研究档案</a><nav class="edition-switch"><a href="../../../sources/iaum/index.html">披露资料</a><a href="index.html">PC 完整版</a><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20iShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%20%7C%202026-12-24&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9AiShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-24%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a></nav></div><header class="report-heading"><div class="report-meta">IAUM <span>·</span> 2026-12-24 <span>·</span> 移动精简版</div><h1>iShares 微型黄金信托</h1></header><main class="mobile-report"><section><h2>研究速读</h2><div class="report-brief">
+<p class="brief-judgment">未来一至三个月黄金仍偏弱，IAUM 净值紧跟伦敦金，成交回报还受买卖时点影响。</p>
+<p class="brief-change">12 月 15 至 22 日伦敦金跌 2.38%，净值跌 2.39%，其中 18 至 22 日两者均跌 0.57%，收盘由溢价 0.54% 转为折价 0.19%。</p>
+<p class="brief-metric" data-metric-ref="gold-unit">每份对应约 0.30985 克黄金。</p>
+<p class="brief-risk">若十年实际利率跌破 2.77%、美元同步回落，且北美和亚洲连续两周共同流入，应上调短期判断。</p>
+<div class="brief-links"><a class="brief-source" href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">[1] iShares 金价</a> <a class="brief-source" href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">[2] IAUM 净值</a> <a class="brief-source" href="https://www.sge.com.cn/sjzx/shanghaiAuAuto?start_date=2026-12-22&amp;end_date=2026-12-22">[34] 上海金</a> <a class="brief-source" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">[14] 实际利率</a> <a class="brief-source" href="https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf#page=16">[9] 全球资金流</a></div>
+</div></section><section><h2>主要金价跟踪</h2><div class="table-scroll"><table class="gold-prices"><caption>2026-12-22 · 共同估值日。起点依次为 12/15、11/20（11/22 为周日）、11/30、2025/12/31。盎司指金衡盎司。伦敦历史价含估算。</caption><thead><tr><th>市场与单位</th><th>最新</th><th>近一周</th><th>近一月</th><th>月内</th><th>年内</th></tr></thead><tbody><tr><td><a href="https://www.ishares.com/us/products/306979/ishares-gold-trust-micro">伦敦金 LBMA PM</a><br/><small>美元/盎司</small></td><td>3,607.60</td><td>-2.38%</td><td>+1.06%</td><td>-1.25%</td><td>-16.26%</td></tr><tr><td><a href="https://www.sge.com.cn/sjzx/jzj">上海金 SHAU 早盘</a><br/><small>元/克</small></td><td>781.61</td><td>-1.24%</td><td>+2.60%</td><td>-0.33%</td><td>-20.32%</td></tr><tr><td><a href="https://www.sge.com.cn/sjzx/jzj">上海金 SHAU 午盘</a><br/><small>元/克</small></td><td>776.99</td><td>-2.68%</td><td>+1.47%</td><td>-0.87%</td><td>-20.17%</td></tr><tr><td><a href="https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-22&amp;start_date=2026-12-22">Au99.99 收盘</a><br/><small>元/克</small></td><td>778.27</td><td>-2.53%</td><td>+1.79%</td><td>-0.85%</td><td>-20.17%</td></tr><tr><td><a href="https://www.statmuse.com/money/ask/gold-price-in-december-2026">国际现货 XAU/USD</a><br/><small>美元/盎司</small></td><td>3,606.25</td><td>-2.41%</td><td>+2.27%</td><td>-0.68%</td><td>-16.43%</td></tr><tr><td><a href="https://finance.yahoo.com/quote/GCG27.CMX/history/">COMEX 2027 年 2 月</a><br/><small>美元/盎司</small></td><td>3,607.30</td><td>-3.50%</td><td>+1.78%</td><td>-1.60%</td><td>-20.30%</td></tr><tr><td><a href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml">USD/CNY</a><br/><small>元/美元</small></td><td>6.70645</td><td>+0.12%</td><td>+0.43%</td><td>+0.81%</td><td>-4.21%</td></tr><tr><td><a href="https://api.spdrgoldshares.com/api/v1/historical-archive?product=gld&amp;exchange=NYSE&amp;lang=en">伦敦金折人民币</a><br/><small>元/克，推算</small></td><td>777.86</td><td>-2.27%</td><td>+1.49%</td><td>-0.45%</td><td>-19.78%</td></tr><tr><td><a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">IAUM 净值</a><br/><small>美元/份</small></td><td>35.936566</td><td>-2.39%</td><td>+1.05%</td><td>-1.25%</td><td>-16.32%</td></tr><tr><td><a href="https://finance.yahoo.com/quote/IAUM/history/">IAUM 收盘</a><br/><small>美元/份</small></td><td>35.87</td><td>-2.74%</td><td>+2.11%</td><td>-0.69%</td><td>-16.56%</td></tr></tbody></table></div></section><section><h2>八组因子总览</h2><div class="table-scroll"><table class="gold-drivers"><caption>截至 2026-12-24 · 日期均为观测期，未标年份为 2026 年。点击因子查原文。</caption><thead><tr><th scope="col">因子</th><th scope="col">最新变化</th><th scope="col">对黄金的影响</th><th scope="col">反向信号或验证点</th></tr></thead><tbody><tr id="trend-usd"><td><a href="https://finance.yahoo.com/quote/DX-Y.NYB/history/">美元与汇率</a></td><td>12/16–23 DXY 106.62 → 106.33</td><td>美元略退，周内压力缓和</td><td>仍高于 12/9 的 104.65</td></tr><tr id="trend-rates"><td><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">实际利率</a></td><td>12/15–22 十年实际利率 2.77% → 2.86%</td><td>债券相对吸引力上升</td><td>跌破 2.77% 再看美元</td></tr><tr id="trend-inflation"><td><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">通胀</a></td><td>10–11 月核心 PCE 环比 0.3% → 0.2%</td><td>月度降温有利黄金</td><td>同比反升至 3.4%</td></tr><tr id="trend-risk"><td><a href="https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls">战争与流动性</a></td><td>12/14–21 地缘风险七日均值 146.58 → 158.39</td><td>避险需求可能增加</td><td>VIX 回落，油价也会推高利率</td></tr><tr id="trend-flows"><td><a href="https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf#page=16">资金与仓位</a></td><td>12/11–18 全球 ETF 净流入 7.275 → 5.359 亿美元</td><td>北美接力，流入减速</td><td>亚洲仍净流出，期货净多回落</td></tr><tr id="trend-reserves"><td><a href="https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october">央行与信用</a></td><td>9–10 月已报告净买入 61 → 40 吨</td><td>储备配置仍有支撑</td><td>买盘集中，观察中波两国</td></tr><tr id="trend-physical"><td><a href="https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november">中印实物</a></td><td>10–11 月上金所提金 94 → 144 吨</td><td>低价刺激补库</td><td>中国基金持金反而减少</td></tr><tr id="trend-supply"><td><a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/supply">供应与回收</a></td><td>2025 至 2026 三季度回收金 342.7 → 314.5 吨</td><td>回收减少抵消矿产增长</td><td>若回收反弹需重估供应压力</td></tr></tbody></table></div></section><section><h2>核心图表</h2><figure class="mobile-chart"><figcaption>二、伦敦金、上海金与 IAUM</figcaption><svg aria-label="11 月 20 日以来累计涨跌 · 绿线为伦敦 PM（含估算），橙线为上海午盘，按各自币种" role="img" viewbox="0 0 620 240" width="100%"><path d="M52 240H600" stroke="#c8d4d2"></path><text font-size="16" x="4" y="245">-4%</text><path d="M52 172H600" stroke="#c8d4d2"></path><text font-size="16" x="4" y="177">0%</text><path d="M52 104H600" stroke="#c8d4d2"></path><text font-size="16" x="4" y="109">4%</text><path d="M52 36H600" stroke="#c8d4d2"></path><text font-size="16" x="4" y="41">8%</text><polyline fill="none" points="52.0,172.0 78.1,125.4 104.2,146.4 130.3,221.3 156.4,141.2 182.5,132.3 208.6,142.5 234.7,130.8 260.8,79.0 286.9,97.8 313.0,70.5 339.0,68.4 365.1,66.5 391.2,89.4 417.3,114.0 443.4,118.7 469.5,112.0 495.6,141.4 521.7,128.4 547.8,144.1 573.9,148.5 600.0,154.0" stroke="#11604a" stroke-width="3"></polyline><polyline fill="none" points="52.0,172.0 78.1,141.5 104.2,145.4 130.3,194.0 156.4,130.9 182.5,131.9 208.6,138.4 234.7,156.0 260.8,119.0 286.9,137.1 313.0,78.9 339.0,68.3 365.1,82.4 391.2,70.5 417.3,123.6 443.4,99.5 469.5,99.5 495.6,107.1 521.7,105.0 547.8,112.5 573.9,119.7 600.0,147.1" stroke="#b3571b" stroke-width="3"></polyline><text font-size="15" x="31.0" y="221">11-20</text><text font-size="15" x="187.57142857142858" y="221">12-01</text><text font-size="15" x="344.14285714285717" y="221">12-09</text><text font-size="15" x="500.7142857142858" y="221">12-17</text><text font-size="15" x="579.0" y="221">12-22</text></svg></figure><figure class="mobile-chart"><figcaption>三、八组因子如何影响金价</figcaption><svg aria-label="伦敦下午价估算，美元/盎司" role="img" viewbox="0 0 620 137" width="100%"><text font-size="15" x="1" y="28">3791.4</text><text font-size="15" x="1" y="101">3466.3</text><path d="M60 23H580 M60 99H580" stroke="#cbd7d2"></path><polyline fill="none" points="60.0,74.8 86.0,52.0 112.0,62.3 138.0,99.0 164.0,59.7 190.0,55.3 216.0,60.3 242.0,54.6 268.0,29.2 294.0,38.4 320.0,25.0 346.0,23.9 372.0,23.0 398.0,34.3 424.0,46.4 450.0,48.6 476.0,45.4 502.0,59.8 528.0,53.4 554.0,61.1 580.0,63.3" stroke="#11604a" stroke-width="3"></polyline><text font-size="15" x="40.0" y="126">11-20</text><text font-size="15" x="196.0" y="126">12-01</text><text font-size="15" x="352.0" y="126">12-09</text><text font-size="15" x="508.0" y="126">12-17</text><text font-size="15" x="560.0" y="126">12-21</text></svg></figure></section><section><h2>市场预期发生了什么变化</h2><p class="market-mobile-summary">上期预计黄金偏弱，18 至 22 日伦敦金和 IAUM 净值再跌 0.57%。全球黄金 ETF 仍净流入，但主力从欧洲转到北美，亚洲继续流出。若十年实际利率低于 2.77% 且北美和亚洲连续两周共同流入，短期判断转强。<a href="https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf#page=16">世界黄金协会</a>　<a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">美债实际利率</a>　<a href="https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&amp;appSubType=ISHARES&amp;targetSite=us-ishares&amp;locale=en_US&amp;portfolioId=306979&amp;component=fundDownload&amp;userType=individual">净值</a></p></section><section><h2>底层资产与跟踪指标</h2><div class="table-scroll"><table class="market-constituents"><caption>权重日 2026-09-30 · IAUM 三季报资产负债表及投资明细 <a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm" title="SEC · IAUM 2026 年三季报，11 月 6 日提交">[4] SEC 原文</a></caption><thead><tr><th scope="col">底层资产</th><th scope="col">敞口占比</th><th scope="col">具体跟踪指标</th></tr></thead><tbody><tr><td>实物金条（Gold bullion）</td><td>100.00%（占总资产）</td><td>12 月 22 日每份含金约 0.30985 克，伦敦 PM 为 3,607.60 美元/盎司。跟踪实际利率、全球黄金基金净流量及每份克数。</td></tr></tbody></table></div></section><section><h2>资料与出处</h2><ul class="source-list"><li><a href="../../../sources/iaum/SEC_Filings/IAUM_2026Q3_10-Q_2026-11-06.htm">2026 年三季报</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926035537/iaum20260930_10q.htm">[4] 原文</a></li><li><a href="../../../sources/iaum/SEC_Filings/IAUM_FY2025_10-K_2026-02-27.htm">2025 年报</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926006057/iaum20251231_10k.htm">[5] 原文</a></li><li><a href="../../../sources/iaum/SEC_Filings/IAUM_2026_8-K_2026-11-13.htm">11 月 13 日临时公告</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1759124/000143774926036921/iaum20261112_8k.htm">[6] 原文</a></li><li><a href="../../../sources/iaum/Filings/IAUM_%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E9%87%91%E6%9D%A1%E6%B8%85%E5%8D%95_2026-12-23.pdf">12 月 23 日金条清单</a></li><li><a href="https://emea-markets.jpmorgan.com/metalicsWebAppJanus/publicUnauthenticated/BONY_IAUM.pdf">[7] 原文</a></li><li><a href="../../../sources/iaum/Filings/IAUM_%E9%87%91%E6%9D%A1%E7%9B%98%E7%82%B9%E6%A3%80%E6%9F%A5%E5%87%BD_2026-06-18.pdf">6 月 18 日检查函</a></li><li><a href="../../../sources/iaum/Filings/IAUM_%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E9%87%91%E6%9D%A1%E6%B8%85%E5%8D%95_2026-12-18.pdf">18 日存档</a></li></ul><a href="../../../sources/iaum/index.html">披露资料</a></section><a class="read-complete" href="index.html">查看完整报告 <span aria-hidden="true">→</span></a></main><footer class="research-footer"><a class="report-request" href="mailto:jiangnathen@gmail.com?subject=%E7%94%B3%E8%AF%B7%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A%20%7C%20iShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%20%7C%202026-12-24&amp;body=%E6%8A%A5%E5%91%8A%EF%BC%9AiShares%20%E5%BE%AE%E5%9E%8B%E9%BB%84%E9%87%91%E4%BF%A1%E6%89%98%EF%BC%88IAUM%EF%BC%89%0D%0A%E6%89%80%E8%AF%BB%E6%8A%A5%E5%91%8A%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-24%0D%0A%0D%0A%E5%B8%8C%E6%9C%9B%E6%9B%B4%E6%96%B0%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0D%0A" title="通过邮件申请更新">申请更新报告</a><p>点击可打开邮件应用，也可复制邮箱发送反馈：<span class="feedback-email">jiangnathen@gmail.com</span></p>基于公开资料的历史研究，仅供参考。投资决策请以独立尽调为准。</footer><a class="report-back-top" href="#"><span aria-hidden="true">↑</span> 回到顶部</a></body></html>
