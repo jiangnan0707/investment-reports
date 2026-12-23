@@ -365,7 +365,11 @@
     "proxy": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2",
     "FOMC": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
     "current_quote": "https://qt.gtimg.cn/q=usCRCL",
-    "treasury": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
+    "treasury": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+    "December8K": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm",
+    "VariationalRelease": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex991-final_circlexvaria.htm",
+    "VariationalSlides": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex992-circlexvariational.htm",
+    "regular_close": "https://www.nasdaq.com/market-activity/stocks/crcl"
   },
   "results": {
     "mode": "enterprise",
@@ -449,5 +453,25 @@
       "items": 0,
       "http": 404
     }
+  },
+  "vela_scenario": {
+    "agreement": "2026-12-21",
+    "disclosed": "2026-12-22",
+    "amount_unit": "USD million",
+    "preferred_cash": 100,
+    "jv": 200,
+    "share_price_proxy": 46.81,
+    "max_shares_million": 4.272591326639606,
+    "shares_vs_preissue": 0.016653828232924463,
+    "issuance_note": "假设合资出资全用股票、交割前五个交易日的成交量加权平均收盘价等于模型收盘价。此为固定价格下全额发股情景，实际股数向上取整，股价变化会改变结果。",
+    "omni_example_increment": 200,
+    "usdc_outstanding": 67820,
+    "increment_pct": 0.29489826010026543,
+    "yield_assumed": 0.035,
+    "net_reserve_margin": 0.37,
+    "annual_extra_net_reserve": 2.5900000000000003,
+    "stress_extra_fcff": 40.441395722400024,
+    "stress_total_fcff": 1359.3545417997268,
+    "stress_note": "两项全用现金、立即支付且所得投资估值为零的压力测试，假设核心业务经营不变。基准情景未计该笔投入和对应资产。"
   }
 }
